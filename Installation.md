@@ -18,6 +18,9 @@ Ones we are interested in are:
 Start by editing the variables at the top and work your way down.
 
 $config['table_name'] - Name of your log SQL Table
+
 $config['locator'] - Default locator we use this for storing a locator against a QSO and working out distances
+
 $config['display_freq'] - Display the ability to log the actual frequency else its just band.
+
 $config['google_maps_api'] - You need to get a Google Maps API key from http://code.google.com/apis/maps/signup.html
