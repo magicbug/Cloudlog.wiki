@@ -1,2 +1,2 @@
 ### ADIF Export
-Its possible to export your log in ADIF format this can either be the whole logbook or within a date range.
+Its possible to export your log in ADIF format this can either be the whole logbook or within a date range. once you've selected what you want the script will force a download of export_log.adi.
