@@ -5,4 +5,4 @@ Welcome to the HRD-Web-Frontend wiki!
 * [[Logging]]
 
 * [[Administration]]
-** [[Authentication]]
+    * [[Authentication]]
