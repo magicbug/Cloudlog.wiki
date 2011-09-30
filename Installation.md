@@ -23,6 +23,4 @@ $config['locator'] - Default locator we use this for storing a locator against a
 
 $config['display_freq'] - Display the ability to log the actual frequency else its just band.
 
-$config['google_maps_api'] - You need to get a Google Maps API key from http://code.google.com/apis/maps/signup.html
-
 $config['base_url'] - Actual URL to the logbook e.g. http://www.m3php.com/logger
