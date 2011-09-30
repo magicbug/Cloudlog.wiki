@@ -8,3 +8,4 @@ Welcome to the HRD-Web-Frontend wiki!
     * [[Authentication]]
 
 * [[Social-Media]]
+* [[KML-Files]]
