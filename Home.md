@@ -14,6 +14,8 @@ Welcome to the Cloudlog wiki!
 
 * [[DX Cluster]]
 
+* [[Notes]]
+
 * [[Administration]]
     * [[Backup]]
     * [[ADIF]]
