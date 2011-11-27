@@ -1,4 +1,4 @@
-Welcome to the HRD-Web-Frontend wiki!
+Welcome to the Cloudlog wiki!
 
 * [[Installation]]
 
