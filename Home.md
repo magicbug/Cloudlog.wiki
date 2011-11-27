@@ -10,6 +10,7 @@ Welcome to the HRD-Web-Frontend wiki!
 
 * [[Administration]]
     * [[Backup]]
+    * [[ADIF]]
     * [[Authentication]]
 
 * [[KML-Files]]
