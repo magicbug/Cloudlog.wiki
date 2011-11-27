@@ -6,6 +6,8 @@ Welcome to the Cloudlog wiki!
     * [[Add a QSO]]
     * [[Updating QSOs]]
 
+* [[Search]]
+
 * [[Statistics]]
 
 * [[DX Cluster]]
