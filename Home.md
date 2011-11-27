@@ -6,6 +6,8 @@ Welcome to the HRD-Web-Frontend wiki!
     * [[Add a QSO]]
     * [[Updating QSOs]]
 
+* [[Statistics]]
+
 * [[Administration]]
     * [[Backup]]
     * [[Authentication]]
