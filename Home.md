@@ -21,4 +21,6 @@ Welcome to the Cloudlog wiki!
     * [[ADIF]]
     * [[Authentication]]
 
-* [[KML-Files]]
+* Developers
+    * [[KML-Files]]
+    * [[API Interface]
