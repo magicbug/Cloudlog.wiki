@@ -4,7 +4,7 @@ Welcome to the Cloudlog wiki!
 
 * Logging
     * [[Add a QSO]]
-    * [[Updating QSOs]]
+    * [[Maintaining QSOs]]
 
 * [[Logbook]]
 
