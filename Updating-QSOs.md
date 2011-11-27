@@ -1,5 +1,4 @@
 ![Edit QSO Screenshot](http://cloudlog.co.uk/github/images/editqso.gif)
-
 ### Edit a QSO
 You'll want to edit a qso for a number of reasons like adding grid-square, or updating the QSLing information. This is possible by going to the "Logbook" section then clicking the icon on the right hand side of each QSO. 
 
