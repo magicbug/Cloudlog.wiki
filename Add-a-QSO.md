@@ -1,0 +1,1 @@
+Adding a QSO is simple from the menu bar select "Add QSO", you'll then be presented with a set of fields and your last worked qsos.
