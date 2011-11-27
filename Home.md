@@ -7,5 +7,4 @@ Welcome to the HRD-Web-Frontend wiki!
 * [[Administration]]
     * [[Authentication]]
 
-* [[Social-Media]]
 * [[KML-Files]]
