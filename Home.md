@@ -8,6 +8,8 @@ Welcome to the HRD-Web-Frontend wiki!
 
 * [[Statistics]]
 
+* [[DX Cluster]]
+
 * [[Administration]]
     * [[Backup]]
     * [[ADIF]]
