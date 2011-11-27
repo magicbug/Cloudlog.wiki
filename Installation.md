@@ -21,6 +21,4 @@ $config['table_name'] - Name of your log SQL Table
 
 $config['locator'] - Default locator we use this for storing a locator against a QSO and working out distances
 
-$config['display_freq'] - Display the ability to log the actual frequency else its just band.
-
 $config['base_url'] - Actual URL to the logbook e.g. http://www.m3php.com/logger
