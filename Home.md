@@ -2,10 +2,6 @@ Welcome to the Cloudlog wiki!
 
 * [[Installation]]
 
-* Logging
-    * [[Add a QSO]]
-    * [[Maintaining QSOs]]
-
 * [[Logbook]]
 
 * [[Search]]
