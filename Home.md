@@ -2,12 +2,6 @@ Welcome to the Cloudlog wiki!
 
 * [[Installation]]
 
-* [[Logbook]]
-
-* [[Search]]
-
-* [[Statistics]]
-
 * [[DX Cluster]]
 
 * [[Notes]]
