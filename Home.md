@@ -2,10 +2,6 @@ Welcome to the Cloudlog wiki!
 
 * [[Installation]]
 
-* [[DX Cluster]]
-
-* [[Notes]]
-
 * [[Administration]]
     * [[Backup]]
     * [[ADIF]]
