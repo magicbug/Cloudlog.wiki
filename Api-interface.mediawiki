@@ -17,7 +17,7 @@ The actual query that is passed to the backend database.
 
 The syntax for this can be a bit confusing for anything more than a simple query, but this belies the ability to perform complex queries if needed.
 
-The query string is heavily sanitised before being passed through to MySQL, so in theory any query which can be accomplished with the usual keywords, operators and brackets can be performed. The supported keywords are '''and''' and '''or''', and the supported operators are '''=''' (equals), '''~''' (like), '''>''' (greater than) and '''<''' (less than). Keywords must be enclosed in brackets (e.g. <code>(and)</code>).
+The query string is heavily sanitised before being passed through to MySQL, so in theory any query which can be accomplished with the usual keywords, operators and brackets can be performed. The supported keywords are '''and''' and '''or''', and the supported operators are '''=''' (equals), '''~''' (like), '''&gt;''' (greater than) and '''&lt;''' (less than). Keywords '''must''' be enclosed in brackets (e.g. <code>(and)</code>).
 
 Using the query <code>[Call~M0*(and)(Locator~I*(or)Locator~J*)]</code> as an example, it breaks down like this:-
 * <code>Call~M0*</code> - match rows where the '''Call''' field begins with '''M0''' (using <code>~</code> for '''like''')
@@ -38,10 +38,20 @@ This can be a single integer (e.g. 20) which will return the first 20 results, o
 
 ====fields====
 The fields to return.
+
+The fields specified are the same used by the '''query''' argument. This argument is analogous to the first part of a SQL '''SELECT''' query. Using it should be straightforward - all fields are separated by commas.
+
+=====Examples=====
+<code>fields[Call]</code> - Return just the call.
+<code>fields[Call,Locator,Mode]</code> - Return the call, locator and transmission mode.
+<code>fields[distinct(Call),Locator]</code> - Return the call and locator, but only once per call. This is equivalent to <code>SELECT DISTINCT(Call),Locator</code>.
+
 ====order==== 
-The fields to order by.
-===Syntax===
-<code>
+The fields to order the results by.
+
+As with the '''fields''' query, this argument should be straightforward, and is the equivalent of SQL's <code>ORDER BY</code>.
+======Examples=====
+<code>order[Call(asc)]</code> - Return results in ascending order of call.
 
 ==validate==
 ==add==
