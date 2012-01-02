@@ -1,3 +1,48 @@
-===search===
-===validate===
-===add===
+==Options==
+===Output===
+You can control the output format of API queries with the <code>format[]</code> argument.
+====XML====
+The default format is XML, and this is assumed if the argument isn't given. To force XML output, use <code>format[xml]</code>.
+====XML (Plain)====
+By default, the XML is outputted with reference to an XSLT stylesheet. If you don't want this for some reason, then use <code>format[xmlp]</code>.
+====JSON====
+For jQuery and other apps that can consume JSON, use <code>format[json]</code>.
+
+=Methods=
+==search==
+This method queries the logbook for matching entries.
+===Arguments===
+====query====
+The actual query that is passed to the backend database.
+
+The syntax for this can be a bit confusing for anything more than a simple query, but this belies the ability to perform complex queries if needed.
+
+The query string is heavily sanitised before being passed through to MySQL, so in theory any query which can be accomplished with the usual keywords, operators and brackets can be performed. The supported keywords are ''and'' and ''or'', and the supported operators are ''='' (equals), ''~'' (like), ''>'' (greater than) and ''<'' (less than). Keywords must be enclosed in brackets (e.g. <code>(and)</code>).
+
+Using the query <code>[Call~M0*(and)(Locator~I*(or)Locator~J*)]</code> as an example, it breaks down like this:-
+* <code>Call~M0*</code> - match rows where the 'Call' field begins with 'M0' (using <code>~</code> for 'like')
+* <code>(and)</code> - a literal 'and'
+* <code>(Locator~I*(or)Locator~J*)</code> - match rows where the 'Locator' field begins with either an 'I' or a 'J'. Note the <code>(or)</code> and the brackets around the two 'Locator' statements.
+
+Put together, this query will return (by default, up to a maximum of 20) log entries where the other station callsign begins with ''M0'' and their locator begins with ''I'' or ''J''
+
+See [[API/Fields]] for a full list of fields that can be used in API queries.
+
+====limit====
+The maximum amount of results to return.
+
+This can be a single integer (e.g. 20) which will return the first 20 results, or two, separated by commas (e.g. 10, 20) which will return 20 results from the 10th result.
+=====Examples=====
+* <code>limit[0,20]<code> - Return the first 20 results. This is the default.
+* <code>limit[10,10]<code> - Return 10 results, starting at the 10th result.
+
+====fields====
+The fields to return.
+====order==== 
+The fields to order by.
+===Syntax===
+<code>
+
+==validate==
+==add==
+==update==
