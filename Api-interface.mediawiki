@@ -1,11 +1,12 @@
+
+=Output=
 ==Options==
-===Output===
 You can control the output format of API queries with the <code>format[]</code> argument.
-====XML====
+===XML===
 The default format is XML, and this is assumed if the argument isn't given. To force XML output, use <code>format[xml]</code>.
-====XML (Plain)====
+===XML (Plain)===
 By default, the XML is outputted with reference to an XSLT stylesheet. If you don't want this for some reason, then use <code>format[xmlp]</code>.
-====JSON====
+===JSON===
 For jQuery and other apps that can consume JSON, use <code>format[json]</code>.
 
 =Methods=
@@ -50,7 +51,7 @@ The fields specified are the same used by the '''query''' argument. This argumen
 The fields to order the results by.
 
 As with the '''fields''' query, this argument should be straightforward, and is the equivalent of SQL's <code>ORDER BY</code>.
-======Examples=====
+=====Examples=====
 * <code>order[Call(asc)]</code> - Return results in ascending order of call.
 
 ==validate==
