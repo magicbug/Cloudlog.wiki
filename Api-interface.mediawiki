@@ -33,8 +33,8 @@ The maximum amount of results to return.
 
 This can be a single integer (e.g. 20) which will return the first 20 results, or two, separated by commas (e.g. 10, 20) which will return 20 results from the 10th result.
 =====Examples=====
-* <code>limit[0,20]<code> - Return the first 20 results. This is the default.
-* <code>limit[10,10]<code> - Return 10 results, starting at the 10th result.
+* <code>limit[0,20]</code> - Return the first 20 results. This is the default.
+* <code>limit[10,10]</code> - Return 10 results, starting at the 10th result.
 
 ====fields====
 The fields to return.
