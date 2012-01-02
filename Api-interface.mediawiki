@@ -25,7 +25,8 @@ The methods are called using a semi-REST-style syntax, with the arguments separa
 
 The syntax for call the methods is <code>http://logbook.url/index.php/api/method-name/key[API-key]/format[format-type]/argument/argument/argument/[...]/argument</code>
 ==search==
-This method queries the logbook for matching entries.
+This method queries the logbook for matching entries. This method requires at least '''read-only''' authorization.
+
 ===Arguments===
 ====query====
 The actual query that is passed to the backend database.
@@ -69,5 +70,13 @@ As with the '''fields''' query, this argument should be straightforward, and is 
 * <code>order[Call(asc)]</code> - Return results in ascending order of call.
 
 ==validate==
+This method takes one argument, which is the <code>key[]</code> argument. It will only ever return one result, containing one field, which is the output from the check of the API key.
+
+* 2 - The API key given has read/write permissions.
+* 1 - The API key given has read-only permissions.
+* 0 - The API key given is either disabled or does not exist.
+
 ==add==
+''Needs writing''
 ==update==
+''Needs writing''
