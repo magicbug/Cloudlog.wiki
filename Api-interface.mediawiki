@@ -42,16 +42,16 @@ The fields to return.
 The fields specified are the same used by the '''query''' argument. This argument is analogous to the first part of a SQL '''SELECT''' query. Using it should be straightforward - all fields are separated by commas.
 
 =====Examples=====
-<code>fields[Call]</code> - Return just the call.
-<code>fields[Call,Locator,Mode]</code> - Return the call, locator and transmission mode.
-<code>fields[distinct(Call),Locator]</code> - Return the call and locator, but only once per call. This is equivalent to <code>SELECT DISTINCT(Call),Locator</code>.
+* <code>fields[Call]</code> - Return just the call.
+* <code>fields[Call,Locator,Mode]</code> - Return the call, locator and transmission mode.
+* <code>fields[distinct(Call),Locator]</code> - Return the call and locator, but only once per call. This is equivalent to <code>SELECT DISTINCT(Call),Locator</code>.
 
 ====order==== 
 The fields to order the results by.
 
 As with the '''fields''' query, this argument should be straightforward, and is the equivalent of SQL's <code>ORDER BY</code>.
 ======Examples=====
-<code>order[Call(asc)]</code> - Return results in ascending order of call.
+* <code>order[Call(asc)]</code> - Return results in ascending order of call.
 
 ==validate==
 ==add==
