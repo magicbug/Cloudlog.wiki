@@ -12,18 +12,18 @@ Each result is contained in an <code>result</code> element. The field values are
 
 ==Options==
 ===format===
-You can control the output format of API queries with the <code>format[]</code> argument.
+You can control the output format of API queries with the <code>format</code> argument.
 ====XML====
-The default format is XML, and this is assumed if the argument isn't given. To force XML output, use <code>format[xml]</code>.
+The default format is XML, and this is assumed if the argument isn't given. To force XML output, use <code>format=xml</code>.
 ====XML (Plain)====
-By default, the XML is outputted with reference to an XSLT stylesheet. If you don't want this for some reason, then use <code>format[xmlp]</code>.
+By default, the XML is outputted with reference to an XSLT stylesheet. If you don't want this for some reason, then use <code>format=xmlp</code>.
 ====JSON====
-For jQuery and other apps that can consume JSON, use <code>format[json]</code>.
+For jQuery and other apps that can consume JSON, use <code>format=json</code>.
 
 =Methods=
 The methods are called using a semi-REST-style syntax, with the arguments separated by forward slashes (<code>/</code>).
 
-The syntax for call the methods is <code>http://logbook.url/index.php/api/method-name/key[API-key]/format[format-type]/argument/argument/argument/[...]/argument</code>
+The syntax for call the methods is <code>http://logbook.url/index.php/api/method-name/key=API-key/format=format-type/argument/argument/argument/[...]/argument</code>
 ==search==
 This method queries the logbook for matching entries. This method requires at least '''read-only''' authorization.
 
@@ -35,7 +35,7 @@ The syntax for this can be a bit confusing for anything more than a simple query
 
 The query string is heavily sanitised before being passed through to MySQL, so in theory any query which can be accomplished with the usual keywords, operators and brackets can be performed. The supported keywords are '''and''' and '''or''', and the supported operators are '''=''' (equals), '''~''' (like), '''&gt;''' (greater than) and '''&lt;''' (less than). Keywords '''must''' be enclosed in brackets (e.g. <code>(and)</code>).
 
-Using the query <code>[Call~M0*(and)(Locator~I*(or)Locator~J*)]</code> as an example, it breaks down like this:-
+Using the query <code>Call~M0*(and)(Locator~I*(or)Locator~J*)</code> as an example, it breaks down like this:-
 * <code>Call~M0*</code> - match rows where the '''Call''' field begins with '''M0''' (using <code>~</code> for '''like''')
 * <code>(and)</code> - a literal '''and'''
 * <code>(Locator~I*(or)Locator~J*)</code> - match rows where the 'Locator' field begins with either an '''I''' or a '''J'''. Note the <code>(or)</code> and the brackets around the two 'Locator' statements.
@@ -49,8 +49,8 @@ The maximum amount of results to return.
 
 This can be a single integer (e.g. 20) which will return the first 20 results, or two, separated by commas (e.g. 10, 20) which will return 20 results from the 10th result.
 =====Examples=====
-* <code>limit[0,20]</code> - Return the first 20 results. This is the default.
-* <code>limit[10,10]</code> - Return 10 results, starting at the 10th result.
+* <code>limit=0,20</code> - Return the first 20 results. This is the default.
+* <code>limit=10,10</code> - Return 10 results, starting at the 10th result.
 
 ====fields====
 The fields to return.
@@ -58,19 +58,19 @@ The fields to return.
 The fields specified are the same used by the '''query''' argument. This argument is analogous to the first part of a SQL '''SELECT''' query. Using it should be straightforward - all fields are separated by commas.
 
 =====Examples=====
-* <code>fields[Call]</code> - Return just the call.
-* <code>fields[Call,Locator,Mode]</code> - Return the call, locator and transmission mode.
-* <code>fields[distinct(Call),Locator]</code> - Return the call and locator, but only once per call. This is equivalent to <code>SELECT DISTINCT(Call),Locator</code>.
+* <code>fields=Call</code> - Return just the call.
+* <code>fields=Call,Locator,Mode</code> - Return the call, locator and transmission mode.
+* <code>fields=distinct(Call),Locator</code> - Return the call and locator, but only once per call. This is equivalent to <code>SELECT DISTINCT(Call),Locator</code>.
 
 ====order==== 
 The fields to order the results by.
 
 As with the '''fields''' query, this argument should be straightforward, and is the equivalent of SQL's <code>ORDER BY</code>.
 =====Examples=====
-* <code>order[Call(asc)]</code> - Return results in ascending order of call.
+* <code>order=Call(asc)</code> - Return results in ascending order of call.
 
 ==validate==
-This method takes one argument, which is the <code>key[]</code> argument. It will only ever return one result, containing one field, which is the output from the check of the API key.
+This method takes one argument, which is the <code>key</code> argument. It will only ever return one result, containing one field, which is the output from the check of the API key.
 
 * 2 - The API key given has read/write permissions.
 * 1 - The API key given has read-only permissions.
