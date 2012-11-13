@@ -4,6 +4,7 @@ Welcome to the Cloudlog wiki!
 
 * [[Administration]]
     * [[Authentication]]
+    * [[Callsign-Lookup]]
 
 * Developers
     * [[KML-Files]]
