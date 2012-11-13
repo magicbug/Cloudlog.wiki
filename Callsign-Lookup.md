@@ -10,8 +10,8 @@ By default Cloudlog uses the free callsign lookup service provided by Callbytxt 
 In /application/config/config.php update the following
 
 `$config['callbook'] = "qrz"; // Options are qrz or callbytxt'
-'$config['qrz_username'] = "";'
-'$config['qrz_password'] = "";'
+`$config['qrz_username'] = "";'
+`$config['qrz_password'] = "";'
 
 
 The username and password are the ones you use to login to QRZ.
