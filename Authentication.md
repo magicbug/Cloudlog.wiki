@@ -1,7 +1,8 @@
-## Using the authentication mechanism
+## Using the authentication mechanism - Initial Setup
+* Turn **off** user authentication by setting `$config['use_auth']` in `application/config' to `FALSE`.
 * Import the 'users' table into your database with `mysql -udbuser -p hrdlog <sql/users.sql`.
 * Create a user by going to `/index.php/user/add`. Make sure to set the user level to 'Administrator'.
-* Turn on user authentication by setting `$config['use_auth']` in `application/config' to `TRUE`.
+* Turn **on** user authentication by setting `$config['use_auth']` in `application/config' to `TRUE`.
 * Optionally, set the  **minimum user level** by changing `$config['auth_mode']`.
 
 ## Minimum user level
