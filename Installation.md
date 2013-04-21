@@ -14,9 +14,10 @@ If you already have Ham Radio Deluxe Logbook using MySQL, then you do not need t
 1. Open the install wizard in your browser e.g. http://www.m3php.com/logger/install/
 
 2. Fill out values for the Configuration Settings and Database Settings. In the previous example, Configuration Settings would look like this:
-** **Directory:** logger
-** **Website URL:** http://www.m3php/logger
-** **Default Girdsquare:** IO91JS
+
+**Directory:** logger
+**Website URL:** http://www.m3php/logger
+**Default Girdsquare:** IO91JS
 
 If installation was successful, you can delete the install directory from your web server.
 
