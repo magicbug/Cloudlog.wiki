@@ -9,21 +9,29 @@
 
 If you already have Ham Radio Deluxe Logbook using MySQL, then you do not need to create a new database but if you don't carry out that task first, then execute all the SQL files in /SQL/ folder. If you have setup the logbook already ignore the log.sql file.
 
-## Config Files
+## Using the Install Wizard
 
-Once you've uploaded the files to your web server, you're going to need to edit some of the Codeigniter configuration files found in /application/config.
+1. Open the install wizard in your browser e.g. http://www.m3php.com/logger/install/
 
-Ones we are interested in are:
+2. Fill out values for the Configuration Settings and Database Settings. In the previous example, Configuration Settings would look like this:
+* Directory: logger
+* Website URL: http://www.m3php/logger
+* Default Girdsquare: IO91JS
 
-* config.php
-* database.php 
+If installation was successful, you can delete the install directory from your web server.
 
-### Config.php
+## Setting up Your Account
 
-Start by editing the variables at the top and work your way down.
+1. Log in to your Cloudlog install using the username "m0abc" and password of "demo"
 
-$config['table_name'] - Name of your log SQL Table
+2. Under the Admin menu, select "Users"
 
-$config['locator'] - Default locator we use this for storing a locator against a QSO and working out distances
+3. Click "Add user"
 
-$config['base_url'] - Actual URL to the logbook e.g. http://www.m3php.com/logger
+4. Fill out your profile, and click "Submit"
+
+5. On the right side of the menu bar, you can see that you're logged in as M0ABC. Click the drop-down menu and select "Logout"
+
+6. Log in as your new user, and again navigate to the Users page.
+
+7. Click "Delete" on the m0abc user.
