@@ -1,4 +1,4 @@
-This document outlines changes and features that need to be put on the roadmap for version 2 release.
+This document outlines changes and features that need to be put on the roadmap for version 2 release.. at the moment theres no date to when this might happen but this is the the aims.
 
 ### General Housekeeping
 * Upgrade to the latest codeigniter version
