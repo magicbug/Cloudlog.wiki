@@ -4,7 +4,7 @@ This document outlines changes and features that need to be put on the roadmap f
 * Upgrade to the latest codeigniter version
 
 ### User Interface
-* Convert to the latest version of bootstrap - In parts this requires a complete rewrite of some of the interface elements but I think its important to do it.
+* **Convert to the latest version of bootstrap** - In parts this requires a complete rewrite of some of the interface elements but I think its important to do it.
 
 ### Database
 
