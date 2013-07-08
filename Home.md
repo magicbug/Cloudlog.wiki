@@ -10,4 +10,5 @@ Welcome to the Cloudlog wiki!
     * [[KML-Files]]
     * [[API Interface]]
 
-[Roadmap for Version 2](Roadmap---Version-2)
+### Future Development
+[Roadmap - Version 2](https://github.com/magicbug/Cloudlog/wiki/Roadmap---Version-2)
