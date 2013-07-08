@@ -1,7 +1,15 @@
 This document outlines changes and features that need to be put on the roadmap for version 2 release.
 
-### General House Keeping
+### General Housekeeping
 * Upgrade to the latest codeigniter version
 
 ### User Interface
 * Convert to the latest version of bootstrap
+
+### Database
+
+Shift away from using the HRD Scheme for databases, I don't feel there's any real need to carry on basing it off this and due to the nature of HRD good time to shift camps.
+
+### API
+
+At the moment we've a pretty poor API for interacting with Codeigniter, this needs to be improved so that any application can add/edit/delete/view QSOs via a REST interface.
