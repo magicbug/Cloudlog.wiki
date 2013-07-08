@@ -10,6 +10,8 @@ This document outlines changes and features that need to be put on the roadmap f
 
 Shift away from using the HRD Scheme for databases, I don't feel there's any real need to carry on basing it off this and due to the nature of HRD good time to shift camps.
 
+** Still undecided :p **
+
 ### API
 
 At the moment we've a pretty poor API for interacting with Codeigniter, this needs to be improved so that any application can add/edit/delete/view QSOs via a REST interface.
