@@ -13,3 +13,7 @@ Shift away from using the HRD Scheme for databases, I don't feel there's any rea
 ### API
 
 At the moment we've a pretty poor API for interacting with Codeigniter, this needs to be improved so that any application can add/edit/delete/view QSOs via a REST interface.
+
+### Stats
+
+* General overhaul of the whole area, move away from Google Charts and find a more local JS library to replace them.
