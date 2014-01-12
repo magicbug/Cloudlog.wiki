@@ -2,9 +2,12 @@ This document outlines changes and features that need to be put on the roadmap f
 
 ### General Housekeeping
 * Upgrade to the latest codeigniter version
+* Switch to bootstrap3 UI framework
+* On remaking interfaces remove unwanted JS and code.
 
 ### User Interface
 * **Convert to the latest version of bootstrap** - In parts this requires a complete rewrite of some of the interface elements but I think its important to do it.
+* Design for mobile, all aspects must be responsive if possible.
 
 ### Database
 
