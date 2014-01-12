@@ -17,6 +17,14 @@ Sticking with HRDs old Schema for now till a future release which might support 
 
 At the moment we've a pretty poor API for interacting with Codeigniter, this needs to be improved so that any application can add/edit/delete/view QSOs via a REST interface.
 
+### General data logging
+
+Amateur radios becoming a lot more automated in some respects, APRS, WSPR etc are always transmitting data. Would be nice to explore a method of storing packets so that its logged in case you need to find out what and when you was transmitting.
+
+* Explore third party APIs
+* See if this could be integrated into the main API in Cloudlog.
+
 ### Stats
 
-* General overhaul of the whole area, move away from Google Charts and find a more local JS library to replace them.
+* General overhaul, decide whether to stay with Google Charts or move to something else.
+* Add Charts for QSLing - paper, lotw, eqsl.
