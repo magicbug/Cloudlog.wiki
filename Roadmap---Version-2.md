@@ -8,9 +8,7 @@ This document outlines changes and features that need to be put on the roadmap f
 
 ### Database
 
-Shift away from using the HRD Scheme for databases, I don't feel there's any real need to carry on basing it off this and due to the nature of HRD good time to shift camps.
-
-**Still undecided :p**
+Sticking with HRDs old Schema for now till a future release which might support both.
 
 ### API
 
