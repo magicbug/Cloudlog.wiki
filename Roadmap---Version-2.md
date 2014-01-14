@@ -28,3 +28,8 @@ Amateur radios becoming a lot more automated in some respects, APRS, WSPR etc ar
 
 * General overhaul, decide whether to stay with Google Charts or move to something else.
 * Add Charts for QSLing - paper, lotw, eqsl.
+
+### Desktop Apps
+
+* Rig and Hardware control based off the other REST Hardware page in the wiki
+* Desktop application that monitors .adi files and periodically uploads QSOs via the API. 
