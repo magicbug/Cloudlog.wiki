@@ -31,5 +31,7 @@ Amateur radios becoming a lot more automated in some respects, APRS, WSPR etc ar
 
 ### Desktop Apps
 
+These items really need to be able to run on all platforms.
+
 * Rig and Hardware control based off the other REST Hardware page in the wiki
 * Desktop application that monitors .adi files and periodically uploads QSOs via the API. 
