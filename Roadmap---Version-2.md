@@ -36,6 +36,10 @@ Amateur radios becoming a lot more automated in some respects, APRS, WSPR etc ar
 * [Bootstrap Switch](http://www.bootstrap-switch.org/) - Nice set for designing on and off buttons could be good for hardware interaction.
 * [DropzoneJS](http://www.dropzonejs.com/) - to handle uploading of files e.g ADIFs, Images, Audio
 * [wysihtml5](https://github.com/jhollingworth/bootstrap-wysihtml5/) - replacement to Markdown for notes.
+* [Datepicker](http://www.eyecon.ro/bootstrap-datepicker/) - possible replacement for picking dates within Cloudlog
+* [Slider](http://www.eyecon.ro/bootstrap-slider/) - I think this has more application for hardware control but its a nice UI addon.
+* [Easy Pie Charts](http://rendro.github.io/easy-pie-chart/) - This could be used for a more public display event driven display.
+
 
 ### Desktop Apps
 
