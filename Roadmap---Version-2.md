@@ -29,6 +29,14 @@ Amateur radios becoming a lot more automated in some respects, APRS, WSPR etc ar
 * General overhaul, decide whether to stay with Google Charts or move to something else.
 * Add Charts for QSLing - paper, lotw, eqsl.
 
+### Plugins
+
+* [Morris.js](http://www.oesmith.co.uk/morris.js/index.html) for Graphs this plugin includes all the major times of charts one would ever require.
+* [Sparklines](http://omnipotent.net/jquery.sparkline/) nice method of showing small line graphs could be interesting for dashboard.
+* [Bootstrap Switch](http://www.bootstrap-switch.org/) - Nice set for designing on and off buttons could be good for hardware interaction.
+* [DropzoneJS](http://www.dropzonejs.com/) - to handle uploading of files e.g ADIFs, Images, Audio
+* [wysihtml5](https://github.com/jhollingworth/bootstrap-wysihtml5/) - replacement to Markdown for notes.
+
 ### Desktop Apps
 
 These items really need to be able to run on all platforms.
