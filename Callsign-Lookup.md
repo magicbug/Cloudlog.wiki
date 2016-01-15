@@ -1,18 +1,15 @@
-Callsign lookup can be achieved using two methods
-
-* Callbytxt
-* QRZ XML Subscription
+Callsign lookup is supported using the QRZ XML Subscription service.
 
 ## Setup
 
-By default Cloudlog uses the free callsign lookup service provided by Callbytxt but if you have a QRZ Subscription that includes the XML data you can setup QRZ to use that by doing the following.
+If you have purchased a QRZ XML Subscription you can configure Cloudlog to use it by doing the following
 
-In /application/config/config.php update the following
+In ''/application/config/config.php'' update the following
 
-``$config['callbook'] = "qrz"; // Options are qrz or callbytxt``
+``$config['callbook'] = "qrz"; // Make sure this is QRZ``
 
-$config['qrz_username'] = "";
+''$config['qrz_username'] = "";''
 
-$config['qrz_password'] = "";
+''$config['qrz_password'] = "";''
 
 The username and password are the ones you use to login to QRZ.
