@@ -5,7 +5,6 @@ Welcome to the Cloudlog wiki!
     * [[Authentication]]
     * [[Callsign-Lookup]]
 * [[Logging]]
-* [[Dx-cluster]]
 * Developers
     * [[KML-Files]]
     * [[API Interface]]
