@@ -35,3 +35,7 @@ If installation was successful, you can delete the install directory from your w
 6. Log in as your new user, and again navigate to the Users page.
 
 7. Click "Delete" on the m0abc user.
+
+## Before Uploading or Adding a QSO
+
+Please run the "Tools - Update Tools" this grabs the latest country files needed to keep your logbook in check with the right information. This data is provided by Clublog.
