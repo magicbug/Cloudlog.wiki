@@ -15,7 +15,7 @@ In ``/application/config/config.php`` update the following
 
 The username and password are the ones you use to login to QRZ.
 
-**NOTE:** even if you haven't purchased a subscription, QRZ will return the following fields from the QRZ page ...
+**NOTE:** even if you haven't purchased a subscription, QRZ will return the following fields via the XML interface ...
 
 * First name ``<fname>``
 * Last name ``<name>``
