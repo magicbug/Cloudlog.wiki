@@ -15,6 +15,8 @@ In ``/application/config/config.php`` update the following
 
 The username and password are the ones you use to login to QRZ.
 
+**NOTE:** even if you haven't purchased a subscription, QRZ will return names and QTH info sufficient to populate a few fields in the log!  There may, however, be a limit to the number of lookups you can do, although this may apply to the web pages only and not the XML interface (unconfirmed!)
+
 # HamQTH
 If you want to use HamQTH you need to configure the following items
 
@@ -27,5 +29,3 @@ In ``/application/config/config.php`` update the following
 ``$config['hamqth_password'] = "";``
 
 The username and password are the ones you use to login to hamqth.
-
-NOTE: even if you haven't purchased a subscription, QRZ will return names and QTH info sufficient to populate a few fields in the log!  There may, however, be a limit to the number of lookups you can do, although this may apply to the web pages only and not the XML interface (unconfirmed!)
