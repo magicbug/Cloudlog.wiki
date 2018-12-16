@@ -17,11 +17,11 @@ The username and password are the ones you use to login to QRZ.
 
 **NOTE:** even if you haven't purchased a subscription, QRZ will return the following fields from the QRZ page ...
 
-* First name <fname>
-* Last name <name>
-* Town/City <addr2>
-* State (USA only) <state>
-* Country <country>
+* First name ``<fname>``
+* Last name ``<name>``
+* Town/City ``<addr2>``
+* State (USA only) ``<state>``
+* Country ``<country>``
 
 ... sufficient to populate a few fields in the log!  There may, however, be a limit to the number of lookups you can do, although this may apply to the web pages only and not the XML interface (unconfirmed - at the time of writing I'm up to 246 lookups in the last 24 hrs without a subscription!)
 
