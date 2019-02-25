@@ -1,6 +1,6 @@
 Welcome to the Cloudlog wiki!
 
-If you have an old install check this page [Change Log](https://github.com/magicbug/Cloudlog/wiki/Recent-changes-to-Cloudlog-worth-noting) this will tell you what changes you probably need to make.
+If you have an old install check this page [Change Log](https://github.com/magicbug/Cloudlog/wiki/Change-Log) this will tell you what changes you probably need to make.
 
 * [[Installation]]
 * [[Administration]]
