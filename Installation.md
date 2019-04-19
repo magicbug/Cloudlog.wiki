@@ -5,20 +5,17 @@
 * MySQL
 * PHP + CURL
 
-## Databases
-
-If you already have Ham Radio Deluxe Logbook using MySQL, then you do not need to create a new database but if you don't carry out that task first, then execute all the SQL files in /SQL/ folder. If you have setup the logbook already ignore the log.sql file.
-
 ## Using the Install Wizard
 
-1. Open the install wizard in your browser e.g. http://www.m3php.com/logger/install/
+1. Open the install wizard in your browser e.g. http://yourdomaindomain.com/logger/install
 
 2. Fill out values for the Configuration Settings and Database Settings. In the previous example, Configuration Settings would look like this:
-**Directory:** logger
-**Website URL:** http://www.m3php/logger
-**Default Girdsquare:** IO91JS
 
-If installation was successful, you can delete the install directory from your web server.
+* Directory:  logger
+* Website URL: http://www.m3php/logger
+* Default Girdsquare: IO91JS
+
+If the installation was successful, you can delete the install directory from your web server.
 
 ## Setting up Your Account
 
@@ -38,4 +35,4 @@ If installation was successful, you can delete the install directory from your w
 
 ## Before Uploading or Adding a QSO
 
-Please run the "Tools - Update Tools" this grabs the latest country files needed to keep your logbook in check with the right information. This data is provided by Clublog.
+Please run the Admin -> Update Country Files this grabs the latest country files needed to keep your logbook in check with the right information. This data is provided by Clublog.
