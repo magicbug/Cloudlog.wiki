@@ -6,6 +6,7 @@ If you have an old install check this page [Change Log](https://github.com/magic
 * [[Administration]]
     * [[Authentication]]
     * [[Callsign-Lookup]]
+    * [Radio Interfaces](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
 * [[Logging]]
 * Developers
     * [[KML-Files]]
