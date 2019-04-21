@@ -1,0 +1,1 @@
+The backup section allows you to download copies of your notes and all ADIF entries at the moment, this will be expanded to other features.
