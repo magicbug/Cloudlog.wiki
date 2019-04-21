@@ -1,5 +1,3 @@
-> This is still somewhat a work in progress
-
 ## Server Requirements
 
 * MySQL
@@ -7,7 +5,7 @@
 
 ## Downloading the files
 
-We would highly suggest you use Git to download the Cloudlog repository this will allow you to easily update the code base when there is updated.
+We would highly suggest you use Git to download the Cloudlog repository this will allow you to easily update the code base when it is updated.
 
 ## Using the Install Wizard
 
