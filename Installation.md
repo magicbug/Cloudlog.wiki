@@ -5,6 +5,10 @@
 * MySQL
 * PHP + CURL
 
+## Downloading the files
+
+We would highly suggest you use Git to download the Cloudlog repository this will allow you to easily update the code base when there is updated.
+
 ## Using the Install Wizard
 
 1. Open the install wizard in your browser e.g. http://yourdomaindomain.com/logger/install
