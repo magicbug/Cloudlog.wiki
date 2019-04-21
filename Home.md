@@ -2,13 +2,31 @@ Welcome to the Cloudlog wiki!
 
 If you have an old install check this page [Change Log](https://github.com/magicbug/Cloudlog/wiki/Change-Log) this will tell you what changes you probably need to make.
 
+## User Guide
+
 * [[Installation]]
 * [[Configuration]]
     * [[Callsign-Lookup]]
 * [[Administration]]
     * [[Authentication]]
-    * [Radio Interfaces](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
+    * [[API]]
+    * [[Station Profiles]]
+    * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
+    * [[Station Profiles]]
+    * [[ADIF Import / Export]]
+    * [[LOTW Import / Export]]
+    * [[eQSL Import / Export]]
+    * [[Backup]]
+    * [[Update Country Files]]
+* [[Logbook]]
 * [[Logging]]
+* [[Notes]]
+* [[Statisitics]]
+* [[Awards]]
+* [[Search]]
+
+## Developer Information
+
 * Developers
     * [[KML-Files]]
     * [[API Interface]]
