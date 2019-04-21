@@ -1,12 +1,12 @@
-This document outlines changes and features that need to be put on the roadmap for version 2 release.. at the moment theres no date to when this might happen but this is the the aims.
+This document outlines changes and features that need to be put on the roadmap for version 2 release.. at the moment there's no date to when this might happen but this is the aims.
 
 ### General Housekeeping
-* Upgrade to the latest codeigniter version
+* Upgrade to the latest codeigniter version _**Done**_
 * Switch to bootstrap3 UI framework
 * On remaking interfaces remove unwanted JS and code.
 
 ### User Interface
-* **Convert to the latest version of bootstrap** - In parts this requires a complete rewrite of some of the interface elements but I think its important to do it.
+* **Convert to the latest version of bootstrap** - In parts this requires a complete rewrite of some of the interface elements but I think it's important to do it.
 * Design for mobile, all aspects must be responsive if possible.
 
 ### Database
@@ -15,13 +15,13 @@ Sticking with HRDs old Schema for now till a future release which might support 
 
 ### API
 
-At the moment we've a pretty poor API for interacting with Codeigniter, this needs to be improved so that any application can add/edit/delete/view QSOs via a REST interface.
+At the moment we have a pretty poor API for interacting with Codeigniter, this needs to be improved so that any application can add/edit/delete/view QSOs via a REST interface.
 
 ### General data logging
 
 Amateur radios becoming a lot more automated in some respects, APRS, WSPR etc are always transmitting data. Would be nice to explore a method of storing packets so that its logged in case you need to find out what and when you was transmitting.
 
-* Explore third party APIs
+* Explore third-party APIs
 * See if this could be integrated into the main API in Cloudlog.
 
 ### Stats
