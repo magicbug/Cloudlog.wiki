@@ -3,6 +3,10 @@
 * MySQL
 * PHP + CURL
 
+## Installing on a Raspberry Pi
+
+G7KSE has made an excellent guide on installing Cloudlog on a Raspberry Pi [http://g7kse.co.uk/cloudlog-on-a-rpi-zero-w/](http://g7kse.co.uk/cloudlog-on-a-rpi-zero-w/) if you plan to use this device.
+
 ## Downloading the files
 
 We would highly suggest you use Git to download the Cloudlog repository this will allow you to easily update the code base when it is updated.
