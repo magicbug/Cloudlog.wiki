@@ -20,3 +20,6 @@
 * [[Statisitics]]
 * [[Awards]]
 * [[Search]]
+
+* Development
+    * [Section Styling](https://github.com/magicbug/Cloudlog/wiki/Development---Section-Style-Guide)
