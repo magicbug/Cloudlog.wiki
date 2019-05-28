@@ -16,11 +16,11 @@ sudo make install
 
 `sudo apt-get install xvfb`
 
-#### Test
+#### Test XVFB works
 
 `xvfb-run tqsl -v`
 
-Runs
+The expected output should be similar to that below.
 
 ```
 04:36:28 PM: Debug: Failed to connect to session manager: SESSION_MANAGER environment variable not defined
