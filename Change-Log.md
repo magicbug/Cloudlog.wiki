@@ -23,3 +23,5 @@ ALTER TABLE `TABLE_HRD_CONTACTS_V01` ADD `COL_SOTA_REF` VARCHAR(30) NULL DEFAULT
 ## MySQL Strange
 
 If you find you get weird SQL errors then you might need to set the following on your MySQL setup `SET @@global.sql_mode= 'NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION';` which seems to resolve the issues.
+
+If you get an error about dates with 00 in them you'll need to run the following command on MySQL `SET SQL_MODE='ALLOW_INVALID_DATES';`
