@@ -10,6 +10,11 @@ Date: 16/06/2019
 
 * I've added a feature to look up LoTW active users which is then displayed when logging a contact which is helpful for awards, to import the csv from LoTW you'll need to let PHP execute for much longer periods and use the "index.php/lotw/load_users" url within Clodulog to import this will take a long time.
 
+Date: 17/06/2019
+
+* DXCC Awards is now only shows bands you have had QSOs on.
+* API for QSO creation added this accepts ADIF string via json - [Find out how to use the QSO API](https://github.com/magicbug/Cloudlog/wiki/API)
+
 ## Missing Fields in the log table
 
 I recently added the missing ADIF fields to the schema if you run an old version of Cloudlog you might need to add these yourself.
