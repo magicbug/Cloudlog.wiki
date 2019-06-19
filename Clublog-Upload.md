@@ -1,0 +1,7 @@
+## Uploading Logbook
+
+Cloudlog supports uploading your logbook to Clublog, first, you must edit your profile and add your clublog username, password and the callsign for the logbook.
+
+Once this is done if you go to the following URL `http://<website-address>/index.php/clublog/upload/<username>` replace <username> with your Cloudlog username, this is so that you can run the script via a cronjob or similar in the background.
+
+Cloudlog generates a suitable ADIF file which is saved in the /uploads/ folder and then automatically uploaded, your logbook is then marked to say these QSOs have been submitted.
