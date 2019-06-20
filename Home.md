@@ -16,6 +16,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
     * [[ADIF Import / Export]]
     * [[LOTW Import / Export]]
     * [[eQSL Import / Export]]
+    * [[Clublog Upload]]
     * [[Backup]]
     * [[Update Country Files]]
 * [[Logbook]]
