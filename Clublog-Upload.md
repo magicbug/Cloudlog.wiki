@@ -8,4 +8,4 @@ Cloudlog generates a suitable ADIF file which is saved in the /uploads/ folder a
 
 ### Crontab Example
 
-`0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload/2m0sql &>/dev/null`
+`0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload/<username> &>/dev/null`
