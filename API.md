@@ -16,6 +16,6 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 
 `Needs Example`
 
-## General API
+## Legacy XML Query API
 
 Cloudlog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)
