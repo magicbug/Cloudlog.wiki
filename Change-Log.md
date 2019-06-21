@@ -10,6 +10,10 @@ Date: 16/06/2019
 
 * I've added a feature to look up LoTW active users which is then displayed when logging a contact which is helpful for awards, to import the csv from LoTW you'll need to let PHP execute for much longer periods and use the "index.php/lotw/load_users" url within Clodulog to import this will take a long time.
 
+Date: 20/06/2019
+
+* You can now batch upload QSOs to Clublog for more information see the wiki page [[Clublog Upload]]
+
 Date: 17/06/2019
 
 * DXCC Awards is now only shows bands you have had QSOs on.
