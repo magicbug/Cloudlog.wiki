@@ -24,6 +24,10 @@ Date: 23/06/2019
 * There is now a Cloudlog config file `application/config/cloudlog.php` this will now be the file where anything todo with configuration of Cloudlog will be stored going forward.
 * By default times are now not shown to anyone who isn't logged in, this can be changed by going to `application/config/cloudlog.php`
 
+Date: 24/06/2019
+
+* You can now set measurement to "Miles" or "Km" within the config/cloudlog.php which is probably prefered for European users.
+
 ## Missing Fields in the log table
 
 I recently added the missing ADIF fields to the schema if you run an old version of Cloudlog you might need to add these yourself.
