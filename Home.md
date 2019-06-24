@@ -6,7 +6,9 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 
 * [[Installation]]
 * [[Configuration]]
+    * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [[Callsign-Lookup]]
+    * [[Cronjobs---Automated-Tasks]]
 * [[Administration]]
     * [[Authentication]]
     * [[API]]
@@ -31,7 +33,6 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * Developers
     * [[KML-Files]]
     * [[API Interface]]
-* [[Cronjobs---Automated-Tasks]]
 
 ### Future Development
 * [Roadmap - Version 2](https://github.com/magicbug/Cloudlog/wiki/Roadmap---Version-2)
