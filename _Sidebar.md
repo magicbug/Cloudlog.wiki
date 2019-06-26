@@ -20,6 +20,11 @@
 * [[Notes]]
 * [[Statisitics]]
 * [[Awards]]
+    * [[DXCC]]
+    * [[WAB]]
+    * [[SOTA]]
+    * [[CQ]]
+    * [[DOK]]
 * [[Search]]
 
 * Development
