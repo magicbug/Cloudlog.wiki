@@ -11,6 +11,15 @@ G7KSE has made an excellent guide on installing Cloudlog on a Raspberry Pi [http
 
 We would highly suggest you use Git to download the Cloudlog repository this will allow you to easily update the code base when it is updated.
 
+## Folder Write Privileges
+
+This will depend on your operating system of choice so it's your responsibility to handle server tasks, the following folders need to be writable by PHP
+
+* /applicaton/config/
+* /backup/
+* /updates/
+* /uploads/
+
 ## Using the Install Wizard
 
 1. Open the install wizard in your browser e.g. http://yourdomaindomain.com/logger/install
