@@ -1,7 +1,7 @@
 ## Server Requirements
 
 * MySQL
-* PHP + CURL
+* PHP (Modules CURL,JSON,XML)
 
 ## Installing on a Raspberry Pi
 
