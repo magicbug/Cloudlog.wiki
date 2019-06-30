@@ -13,7 +13,7 @@ In ``/application/config/config.php`` update the following
 
 ``$config['qrz_password'] = "";``
 
-The username and password are the ones you use to login to QRZ.
+The username and password are the ones you use to login to QRZ.<br>
 **NOTE:** Do NOT use the sign '#' in your password, when use remove it .. to give good search result !
 
 **NOTE:** even if you haven't purchased a subscription, QRZ will return the following fields via the XML interface ...
