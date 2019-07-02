@@ -1,4 +1,4 @@
-## Chrome Browser Shortcut
+## Chrome Browser (Windows Desktop) Shortcut
 
 If you use Google Chrome to use Cloudlog you can create a desktop shortcut with the following properties
 
