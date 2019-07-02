@@ -4,6 +4,7 @@
 * [[Configuration]]
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [[Callsign-Lookup]]
+* [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * [[Administration]]
     * [[Authentication]]
     * [[API]]
