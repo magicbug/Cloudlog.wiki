@@ -13,6 +13,7 @@
     * [[ADIF Import / Export]]
     * [[LOTW Import / Export]]
     * [[eQSL Import / Export]]
+    * [[Print Requested QSLs]]
     * [[Clublog Upload]]
     * [[Backup]]
     * [[Update Country Files]]
