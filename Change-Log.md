@@ -4,6 +4,7 @@ Change Log reflects changes which might be of interest or will require you to ma
 
 I recently made what some might class as a breaking change to Cloudlog, this will only affect upgraded installs, where you will need to create a station profile then assign QSOs to it, this should work by going to the Station Profiles area, and pressing the buttons however if you only have 1 profile and can't get qsos to assign run `index.php/station/assign_all`
 
+### Ongoing notes
 Date: 25/02/2019
 * Frequency changed to bigint (https://github.com/magicbug/Cloudlog/pull/248) (if your using an old install you need to adjust your database)
 * Station Profiles tables missing ID and primary key (https://github.com/magicbug/Cloudlog/pull/251)
