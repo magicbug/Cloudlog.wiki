@@ -1,5 +1,8 @@
 Change Log reflects changes which might be of interest or will require you to make changes to an active install of Cloudlog
 
+# Before Updating
+**Always take a backup** before updating Cloudlog, this is just best practices, if you use a bash script to update Cloudlog remember to take periodic backups. That said Cloudlog is generally fixable with some knowledge of MySQL.
+
 ## Important - Station Profiles
 
 I recently made what some might class as a breaking change to Cloudlog, this will only affect upgraded installs, where you will need to create a station profile then assign QSOs to it, this should work by going to the Station Profiles area, and pressing the buttons however if you only have 1 profile and can't get qsos to assign run `index.php/station/assign_all`
