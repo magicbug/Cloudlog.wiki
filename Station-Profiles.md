@@ -1,11 +1,1 @@
-With station profiles you have the possibility to create different profiles for example for different QTHs with their specific information like
-* Country
-* Gridsquare
-* City
-* IOTA
-* SOTA
-* Cnty
-* CQ
-* ITU
-
-that can be filled into the logging-table when logging QSOs.
+Station Profiles are used to contain QSOs within a profile, this will be the callsign used, dxcc, gridsquare or even SOTA reference, if you have a fresh install of Cloudlog you must create a profile and set it as active, if you have QSOs already but they aren't showing run `index.php/station/assign_all`
