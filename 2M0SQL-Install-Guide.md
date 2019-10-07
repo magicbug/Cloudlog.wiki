@@ -16,7 +16,13 @@ Allow the bash file to be executed
 
 You can test it with `./cloudlog.sh`
 
-Create Cronjobs
+## Create Cronjobs
+
+Run `crontab -e` then place the items below inside the file this does the following.
+
+* Updates Cloudlog at midnight every day
+* Syncs to Clublog every 6 hours
+* Updates the LoTW active user's database table every week.
 
 ```bash
 0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
