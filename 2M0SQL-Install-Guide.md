@@ -1,3 +1,9 @@
+On the command line run git clone, you may need to rename the file after cloning to make it work on your server but thats your choice.
+
+```bash
+git clone https://github.com/magicbug/Cloudlog.git
+```
+
 Create a bash file on the command line with  `nano cloudlog.sh`
 
 ```bash
