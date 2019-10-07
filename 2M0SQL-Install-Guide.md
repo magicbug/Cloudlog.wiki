@@ -16,6 +16,15 @@ You need to then do the following
 * Update Country Files (Admin Dropdown)
 * If you want to know if the person your working uses LoTW run `https://<URL-To-Cloudlog>/index.php/lotw/load_users` we will later run this every week.
 
+## Folder Write Privileges
+
+This will depend on your operating system of choice so it's your responsibility to handle server tasks, the following folders need to be writable by PHP
+
+* /applicaton/config/
+* /backup/
+* /updates/
+* /uploads/
+
 ## Create Bash Script
 
 Create a bash file on the command line with  `nano cloudlog.sh`
