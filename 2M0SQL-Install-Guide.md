@@ -5,6 +5,16 @@ On the command line run git clone, you may need to rename the file after cloning
 ```bash
 git clone https://github.com/magicbug/Cloudlog.git
 ```
+## Run the Install Wizard
+
+You need to run the install wizard, at this point `<url-to-cloudlog>/install` and follow the guide.
+
+You need to then do the following
+
+* Create a new admin account (Admin Dropdown) and delete the demo account
+* Create a station profile (Admin Dropdown) and set it as active
+* Update Country Files (Admin Dropdown)
+* If you want to know if the person your working uses LoTW run `https://<URL-To-Cloudlog>/index.php/lotw/load_users` we will later run this every week.
 
 ## Create Bash Script
 
