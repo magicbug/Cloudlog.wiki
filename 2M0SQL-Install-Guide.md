@@ -1,3 +1,10 @@
+## Server Requirements
+
+Your server setup is largely up to you and one element that you need to support yourself however Cloudlog needs
+
+* PHP 7 or later
+* Following Modules: php-curl, php-mbstrings, php-xml
+
 ## Download Cloudlog with Git
 
 On the command line run git clone, you may need to rename the file after cloning to make it work on your server but thats your choice.
