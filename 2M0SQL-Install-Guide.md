@@ -51,7 +51,7 @@ You can test it with `./cloudlog.sh`
 Run `crontab -e` then place the items below inside the file this does the following.
 
 * Updates Cloudlog at midnight every day
-* Syncs to Clublog every 6 hours
+* Syncs to Clublog every 6 hours (You could reduce this amount of time, this function is not using Clublogs realtime API so keep it sensible)
 * Updates the LoTW active user's database table every week.
 
 ```bash
