@@ -6,7 +6,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 
 * [[Installation]]
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
-* [[Configuration]]
+* **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [Callbook Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
     * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
