@@ -9,6 +9,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [Callbook Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
     * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
 * **Administration**
     * [[Authentication]]
@@ -23,7 +24,6 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
     * [[Clublog Upload]]
     * [[Backup]]
     * [[Update Country Files]]
-    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [[Logbook]]
 * [[Logging]]
 * [[Notes]]
