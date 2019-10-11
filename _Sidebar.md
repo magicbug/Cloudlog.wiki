@@ -1,15 +1,16 @@
 # User Guide
-
 * [[Installation]]
-* [[Configuration]]
-    * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
-    * [[Callsign-Lookup]]
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
-* [[Administration]]
+* **Configuration**
+    * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
+    * [Callbook Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+    * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
+* **Administration**
     * [[Authentication]]
     * [[API]]
     * [[Station Profiles]]
     * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
+    * [[Station Profiles]]
     * [[ADIF Import / Export]]
     * [[LOTW Import / Export]]
     * [[eQSL Import / Export]]
@@ -17,17 +18,10 @@
     * [[Clublog Upload]]
     * [[Backup]]
     * [[Update Country Files]]
+    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [[Logbook]]
 * [[Logging]]
 * [[Notes]]
 * [[Statisitics]]
 * [[Awards]]
-    * [[DXCC]]
-    * [[WAB]]
-    * [[SOTA]]
-    * [[CQ]]
-    * [[DOK]]
 * [[Search]]
-
-* Development
-    * [Section Styling](https://github.com/magicbug/Cloudlog/wiki/Development---Section-Style-Guide)
