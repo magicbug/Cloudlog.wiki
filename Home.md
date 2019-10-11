@@ -10,6 +10,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [[Callsign-Lookup]]
     * [[Cronjobs---Automated-Tasks]]
+    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [[Administration]]
     * [[Authentication]]
     * [[API]]
