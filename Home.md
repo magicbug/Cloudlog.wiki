@@ -10,7 +10,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [Callbook Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
     * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
-* [[Administration]]
+* **Administration**
     * [[Authentication]]
     * [[API]]
     * [[Station Profiles]]
