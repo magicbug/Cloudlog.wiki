@@ -38,5 +38,4 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
     * [[API Interface]]
 
 ### Future Development
-* [Roadmap - Version 2](https://github.com/magicbug/Cloudlog/wiki/Roadmap---Version-2)
 * [REST Hardware Interface](https://github.com/magicbug/Cloudlog/wiki/Remote-Interfaces)
