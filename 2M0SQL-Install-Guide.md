@@ -1,58 +1,67 @@
 ## Server Requirements
 
-Your server setup is largely up to you and one element that you need to support yourself however Cloudlog needs
+Your server setup is largely up to you and one element that you need to support yourself, however, Cloudlog needs:
 
 * PHP 7 or later
 * Following Modules: php-curl, php-mbstrings, php-xml
 
+For example, on an Ubuntu or Debian system, you can use:
+
+```sudo apt-get install php7.0 php7.0-curl php7.0-mbstring php7.0-xml```
+
+If your distro supports a later version of PHP, you should use the highest version number available. This may be as simple as using php7.3 instead of 7.0, above (for example).
+
 ## Download Cloudlog with Git
 
-On the command line run git clone, you may need to rename the file after cloning to make it work on your server but thats your choice.
+On the command line, you need to run `git clone` to fetch the latest build of Cloudlog. You may need to rename the file after cloning to make it work on your server, but that's your choice.
 
 ```bash
 git clone https://github.com/magicbug/Cloudlog.git
 ```
 ## Run the Install Wizard
 
-You need to run the install wizard, at this point `<url-to-cloudlog>/install` and follow the guide.
+You need to run the install wizard. At this point, please open `<url-to-cloudlog>/install` and follow the guide.
 
-You need to then do the following
+When you have completed the install wizard, do the following:
 
 * Create a new admin account (Admin Dropdown) and delete the demo account
 * Create a station profile (Admin Dropdown) and set it as active
 * Update Country Files (Admin Dropdown)
-* If you want to know if the person your working uses LoTW run `https://<URL-To-Cloudlog>/index.php/lotw/load_users` we will later run this every week.
+* If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Cloudlog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
 ## Folder Write Privileges
 
-This will depend on your operating system of choice so it's your responsibility to handle server tasks, the following folders need to be writable by PHP
+This will depend on your operating system of choice, and with Cloudlog it's your responsibility to handle server tasks. The following folders need to be writable by PHP:
 
-* /applicaton/config/
+* /application/config/
 * /backup/
 * /updates/
 * /uploads/
 
+For example, use `chmod +wx` on each of the folders, above, using the user account that will be running Cloudlog.
+
 ## Create Bash Script
 
-Create a bash file on the command line with  `nano cloudlog.sh`
+Create a bash file on the command line with `nano cloudlog.sh`, or your preferred editor.
+
+Paste the following into the new file:
 
 ```bash
 #!/bin/bash
 cd <Full-Path-To-Cloudlog-Folder> && git pull
 ```
-Allow the bash file to be executed 
+
+The full path should be an absolute path, relative to the root filesystem. Do not enter a relative path here.
+
+Allow the bash file to be executed:
 
 `chmod +x cloudlog.sh`
 
-You can test it with `./cloudlog.sh`
+You can test it with `./cloudlog.sh`.
 
 ## Create Cronjobs
 
-Run `crontab -e` then place the items below inside the file this does the following.
-
-* Updates Cloudlog at midnight every day
-* Syncs to Clublog every 6 hours (You could reduce this amount of time, this function is not using Clublogs realtime API so keep it sensible)
-* Updates the LoTW active user's database table every week.
+Run `crontab -e`, then place the items below inside the file. 
 
 ```bash
 0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
@@ -61,7 +70,10 @@ Run `crontab -e` then place the items below inside the file this does the follow
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/dxcc &>/dev/null
 ```
 
+These periodic tasks complete the following jobs for Cloudlog:
+
+* Update Cloudlog at midnight every day
+* Sync to Clublog every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
+* Update the LoTW active user's database table every week.
+
 ## Setup Callbooks
-
-
-
