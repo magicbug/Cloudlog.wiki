@@ -1,7 +1,9 @@
-> This is always changing
+We recommend the following cronjobs be setup for Cloudlog
 
-### Clublog
- 
-Batch uploading is possible you must have everything set in your profile but the cron example below will get you up and running. [Clublog Wiki Page](https://github.com/magicbug/Cloudlog/wiki/Clublog-Upload)
-
-`0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload/<username> &>/dev/null`
+```bash
+0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
+0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
+@weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
+@weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/dxcc &>/dev/null
+@weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
+```
