@@ -79,4 +79,24 @@ These periodic tasks complete the following jobs for Cloudlog:
 * Updates the Country Files & Callsign Exceptions from Club Log
 * Downloads the Club Log SCP file.
 
-## Setup Callbooks
+## Callbook Integration
+
+Cloudlog supports two amateur radio callbooks, these being QRZ and HamQTH both setups are similar and require you to edit the `application/config/config.php` file.
+
+Make sure your username and password is the password you use to login to either service.
+
+### QRZ
+
+```php
+$config['callbook'] = "qrz";
+$config['qrz_username'] = "";
+$config['qrz_password'] = "";
+```
+### HamQTH
+
+```php
+$config['callbook'] = "hamqth";
+$config['hamqth_username'] = "";
+$config['hamqth_password'] = "";
+```
+You can find more information on callbook intergration at [https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
