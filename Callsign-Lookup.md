@@ -5,13 +5,13 @@ Callsign lookup is supported using the HamQTH (Free) or QRZ XML Subscription ser
 ### QRZ
 If you have purchased a QRZ XML Subscription you can configure Cloudlog to use it by doing the following
 
-In ``/application/config/config.php`` update the following
+In `/application/config/config.php` update the following
 
-``$config['callbook'] = "qrz"; // Make sure this is QRZ``
-
-``$config['qrz_username'] = "";``
-
-``$config['qrz_password'] = "";``
+```php
+$config['callbook'] = "qrz";
+$config['qrz_username'] = "";
+$config['qrz_password'] = "";
+```
 
 The username and password are the ones you use to login to QRZ.<br>
 **NOTE:** Do NOT use the sign '#' in your password, when use remove it .. to give good search result !
@@ -29,12 +29,12 @@ The username and password are the ones you use to login to QRZ.<br>
 # HamQTH
 If you want to use HamQTH you need to configure the following items
 
-In ``/application/config/config.php`` update the following
+In `/application/config/config.php` update the following
 
-``$config['callbook'] = "hamqth"; // Make sure this is hamqth``
-
-``$config['hamqth_username'] = "";``
-
-``$config['hamqth_password'] = "";``
+```php
+$config['callbook'] = "hamqth";
+$config['hamqth_username'] = "";
+$config['hamqth_password'] = "";
+```
 
 The username and password are the ones you use to login to hamqth.
