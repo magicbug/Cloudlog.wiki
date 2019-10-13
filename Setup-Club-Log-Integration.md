@@ -17,3 +17,11 @@ Cloudlog supports sending to the Club Log realtime API, due to the design of Clo
 ```bash
 */2 * * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/realtime/<The-Cloudlog-Username-You-Just-Added-Logins-To>  &>/dev/null
 ```
+
+## Club Log SCP File
+
+Cloudlog can use the Club log SCP file to hint at what a callsign might be when logging which can be helpful you can download this from `https://<url-and-path-to-cloudlog>/index.php/update/update_clublog_scp` we could recommend running this on a weekly cronjob to keep it current.
+
+```bash
+@weekly curl --silent https://<url-and-path-to-cloudlog>/index.php/update/update_clublog_scp &>/dev/null
+```
