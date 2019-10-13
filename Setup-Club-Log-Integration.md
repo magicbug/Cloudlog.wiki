@@ -10,3 +10,10 @@ Next, you can test it works by going to `<url-to-cloudlog> /index.php/clublog/up
 We recommend you run this as a cronjob
 
 `0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload/<The-Cloudlog-Username-You-Just-Added-Logins-To> &>/dev/null`
+
+## Club Log Real-Time
+Cloudlog supports sending to the Club Log realtime API, due to the design of Cloudlog to run on a web server, you need to setup a cronjob to run every minute or so
+
+```bash
+*/2 * * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/realtime/<The-Cloudlog-Username-You-Just-Added-Logins-To>  &>/dev/null
+```
