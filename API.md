@@ -10,7 +10,9 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 
 **Standard Radio API Call**
 
-`{"key":"YOUR_API_KEY", "radio":"FT-950","frequency":14075,"mode":"SSB","timestamp":"2012/04/07 16:47"}`
+```json
+{"key":"YOUR_API_KEY", "radio":"FT-950","frequency":14075,"mode":"SSB","timestamp":"2012/04/07 16:47"}
+```
 
 **Satellite Data**
 
