@@ -14,8 +14,7 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 
 **Satellite Data**
 
-`Needs Example`
-
+ {"key":"YOUR_API_KEY", "radio":"SATPC32", "uplink_freq": "2400210000", "downlink_freq": "10489710000", "uplink_mode": "SSB", "downlink_mode": "SSB", "satmode": "S/X", "satname": "QO-100", "timestamp":"2012/04/07 16:47" } 
 ## Legacy XML Query API
 
 Cloudlog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)
