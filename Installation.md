@@ -67,7 +67,6 @@ Run `crontab -e`, then place the items below inside the file.
 0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
-@weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/dxcc &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
 ```
 
@@ -76,7 +75,6 @@ These periodic tasks complete the following jobs for Cloudlog:
 * Update Cloudlog at midnight every day
 * Sync to Clublog every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
 * Update the LoTW active user's database table every week.
-* Updates the Country Files & Callsign Exceptions from Club Log
 * Downloads the Club Log SCP file.
 
 ## Callbook Integration
