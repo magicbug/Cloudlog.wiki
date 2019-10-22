@@ -5,6 +5,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 ## User Guide
 
 * [[Installation]]
+* [Installation on windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
