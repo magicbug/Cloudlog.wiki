@@ -1,5 +1,5 @@
 # User Guide
-* [[Installation]]
+* [[Installation on Linux]]
 * [Installation on windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
