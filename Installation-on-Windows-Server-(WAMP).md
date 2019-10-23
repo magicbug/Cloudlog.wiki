@@ -1,12 +1,14 @@
 You can also install Cloudlog on a windows PC acting as a server. I use my remote shack pc that is always running.
 
-First step: Download and Install WAMP. There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/) If you want to use it from everywhere, you need to open port 80 on your router. Look at you router user manual to open it.
+_**First step**_: Download and Install WAMP. There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/) After WAMP installation, you are going to have a "WAMP" folder in your server hard-drive and inside this one another folder called "WWW" when there is normally one folder per host. If you only want Cloudlog in your server, you are going to have a folder inside www, I use to name it "Cloudlog". Therefore, if everything is ok, you are going to have a folder named Cloudlog with this route C:\wamp\www\cloudlog. Inside this folder you will have the cloudlog files and folders (when you finish the second step).
 
-Second step: Download Cloudlog-master.zip from github, extract it and paste it on your www folder (inside the wamp folder).
+If you want to access to your cloudlog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
 
-Third step: Install Cloudlog and when installation is finished, remove (or rename) "install" folder. To install Cloudlog you need to run the install wizard, opening **your-url-to-cloudlog/install** and follow the instructions.
+_**Second step**_: Download Cloudlog-master.zip from github, extract it and paste it on your www folder (inside the wamp folder).
 
-When you have completed the install wizard, you can open your Cloudlog using the demo acount (m0abc/demo) and do the following:
+Third step: Install Cloudlog and when installation is finished, remove (or rename) "install" folder. To install Cloudlog you need to run the install wizard, opening **your-url-to-cloudlog/install** using a web browser and follow the instructions.
+
+When you have completed the install wizard, you can open your Cloudlog (typing in your web browser **your-ip/cloudlog**) using the demo acount (m0abc/demo) and do the following:
 
 * Create a new admin account (Admin Dropdown) and delete the demo account (m0abc)
 * Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
