@@ -4,7 +4,7 @@ _**First step**_: Download and Install WAMP. There is a lot of tutorials on Inte
 
 If you want to access to your cloudlog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
 
-_**Second step**_: Download Cloudlog-master.zip from github, extract it and paste it on your www folder (inside the wamp folder).
+_**Second step**_: Download Cloudlog-master.zip from github, extract it and paste it on your www folder (inside the wamp folder C:\wamp\www\cloudlog).
 
 Third step: Install Cloudlog and when installation is finished, remove (or rename) "install" folder. To install Cloudlog you need to run the install wizard, opening **your-url-to-cloudlog/install** using a web browser and follow the instructions.
 
