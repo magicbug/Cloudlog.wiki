@@ -6,7 +6,7 @@ If you want to access to your cloudlog from everywhere, you need to open port 80
 
 _**Second step**_: Download Cloudlog-master.zip from github, extract it and paste it on your www folder (inside the wamp folder C:\wamp\www\cloudlog).
 
-Third step: Install Cloudlog and when installation is finished, remove (or rename) "install" folder. To install Cloudlog you need to run the install wizard, opening **your-url-to-cloudlog/install** using a web browser and follow the instructions.
+_**Third step**_: Install Cloudlog and when installation is finished, remove (or rename) "install" folder. To install Cloudlog you need to run the install wizard, opening **your-url-to-cloudlog/install** using a web browser and follow the instructions.
 
 When you have completed the install wizard, you can open your Cloudlog (typing in your web browser **your-ip/cloudlog**) using the demo acount (m0abc/demo) and do the following:
 
