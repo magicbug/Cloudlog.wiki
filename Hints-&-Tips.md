@@ -9,4 +9,4 @@ This will open a browser window with no menu, address bar and tabs giving you a 
 
 ## Installing on a Raspberry Pi
 
-G7KSE has made a guide on installing Cloudlog on a Raspberry Pi running a lightweight linux distribution [http://g7kse.co.uk/cloudlog](http://g7kse.co.uk/cloudlog.html) if you plan to use this device.
+G7KSE has made a guide on installing Cloudlog on a Raspberry Pi running a lightweight linux distribution [RPi Zero W cloudlog](https://g7kse.github.io/cloudlog.html) if you plan to use this device.
