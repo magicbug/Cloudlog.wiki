@@ -3,11 +3,11 @@
 Your server setup is largely up to you and one element that you need to support yourself, however, Cloudlog needs:
 
 * PHP 7 or later
-* Following Modules: php-curl, php-mbstrings, php-xml
+* Following Modules: php-curl, php-mbstrings, php-mysql, php-xml
 
 For example, on an Ubuntu or Debian system, you can use:
 
-```sudo apt-get install php7.0 php7.0-curl php7.0-mbstring php7.0-xml```
+```sudo apt-get install php7.0 php7.0-curl php7.0-mysql php7.0-mbstring php7.0-xml```
 
 If your distro supports a later version of PHP, you should use the highest version number available. This may be as simple as using php7.3 instead of 7.0, above (for example).
 
