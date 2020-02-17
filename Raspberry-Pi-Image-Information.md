@@ -29,8 +29,11 @@ Crons
 	- LOTW Users
 	- Clublog SCP
 
-## MySQL 
+## Database: MariaDB
+This image uses MariaDB instead of MySQL, if you'd like to login to MariaDB the information is as follows
 
-* database is "cloudlog"
-* Username is root and password is 6B6@&9EeSG9M&XnRN2e76
+* Username: * root
+* Password: `6B6@&9EeSG9M&XnRN2e76`
+
+Cloudlog uses a database called `cloudlog`
 
