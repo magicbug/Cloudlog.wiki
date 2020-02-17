@@ -1,20 +1,21 @@
 > This is temporary till I write something better, so it has probably got errors.
 
 **YOU ARE RESPONSIBLE FOR PROTECTING THE PI**
-
+## Where to download the image from!
 You can download the Raspberry Pi Image from [https://www.magicbug.co.uk/assets/2020-02-17-raspbian-buster-cloudlog.zip](https://www.magicbug.co.uk/assets/2020-02-17-raspbian-buster-cloudlog.zip)
 
+## Basic Details
 SSH is enabled so if you plug the ethernet into the Pi you should be able to access it with
 
-* Username: pi
-* Password: raspberry
+* Username: `pi`
+* Password: `raspberry`
 
 Wifi hasn't been configured so you'll have to do that using `sudo raspi-config`
 
 You should be able to access Cloudlog by just going to [http://cloudlog.local](http://cloudlog.local) the default login is
 
-* Username: m0abc
-* Password: demo
+* Username: `m0abc`
+* Password: `demo`
 
 You will need to create a new station profile via the admin system and follow the rest of the guide for setting up HamQTH or QRZ but this should get you going.
 
