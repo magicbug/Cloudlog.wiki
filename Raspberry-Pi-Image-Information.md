@@ -1,6 +1,5 @@
-> This is temporary till I write something better, so it has probably got errors.
+**YOU ARE RESPONSIBLE FOR PROTECTING THE RASPBERRY PI & DOING BACKUPS**
 
-**YOU ARE RESPONSIBLE FOR PROTECTING THE PI**
 ## Where to download the image from!
 You can download the Raspberry Pi Image from [https://www.magicbug.co.uk/assets/2020-02-17-raspbian-buster-cloudlog.zip](https://www.magicbug.co.uk/assets/2020-02-17-raspbian-buster-cloudlog.zip)
 
