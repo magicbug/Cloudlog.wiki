@@ -23,16 +23,16 @@ You will need to create a new station profile via the admin system and follow th
 * Cloudlog is stored in /home/pi/www/Cloudlog/
 * You can update Cloudlog via `./update_cloudlog.sh` within the home/pi directory on the commandline
 
-Crons
-- Weekly
-	- Cloudlog Update
-	- LOTW Users
-	- Clublog SCP
+## Cronjobs
+By default, there arethree cronjobs set up to run weekly these are for doing the following
+* Cloudlog Update
+* LOTW Users
+* Clublog SCP
 
 ## Database: MariaDB
 This image uses MariaDB instead of MySQL, if you'd like to login to MariaDB the information is as follows
 
-* Username: * root
+* Username: `root`
 * Password: `6B6@&9EeSG9M&XnRN2e76`
 
 Cloudlog uses a database called `cloudlog`
