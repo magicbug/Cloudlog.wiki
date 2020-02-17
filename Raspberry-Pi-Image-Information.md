@@ -18,9 +18,8 @@ You should be able to access Cloudlog by just going to [http://cloudlog.local](h
 
 You will need to create a new station profile via the admin system and follow the rest of the guide for setting up HamQTH or QRZ but this should get you going.
 
-## Random bits of information
-
-* Cloudlog is stored in /home/pi/www/Cloudlog/
+## Where to find Cloudlog files
+Cloudlog is stored in `/home/pi/www/Cloudlog/` you can find the most important files in `/home/pi/www/Cloudlog/application/config` which you might need to change to fit your requirements.
 
 ## Updating Cloudlog
 While there is a cronjob to update Cloudlog weekly you can manually do it by logging to the raspberry pi on the command line and running `./update_cloudlog.sh` from within the `/home/pi` directory
@@ -34,7 +33,7 @@ By default, there are three cronjobs set up to run weekly these are for doing th
 You can run `crontab -e` on the command line to change these or add more.
 
 ## Database: MariaDB
-This image uses MariaDB instead of MySQL, if you'd like to login to MariaDB the information is as follows
+This image uses MariaDB instead of MySQL if you'd like to login to MariaDB the information is as follows
 
 * Username: `root`
 * Password: `6B6@&9EeSG9M&XnRN2e76`
