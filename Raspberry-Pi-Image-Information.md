@@ -24,10 +24,12 @@ You will need to create a new station profile via the admin system and follow th
 * You can update Cloudlog via `./update_cloudlog.sh` within the home/pi directory on the commandline
 
 ## Cronjobs
-By default, there arethree cronjobs set up to run weekly these are for doing the following
+By default, there are three cronjobs set up to run weekly these are for doing the following
 * Cloudlog Update
 * LOTW Users
 * Clublog SCP
+
+You can run `crontab -e` on the command line to change these or add more.
 
 ## Database: MariaDB
 This image uses MariaDB instead of MySQL, if you'd like to login to MariaDB the information is as follows
