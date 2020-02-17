@@ -1,6 +1,8 @@
 > This is temporary till I write something better, so it has probably got errors.
 
-You can download the Raspberry Pi Image from 
+**YOU ARE RESPONSIBLE FOR PROTECTING THE PI**
+
+You can download the Raspberry Pi Image from [https://www.magicbug.co.uk/assets/2020-02-17-raspbian-buster-cloudlog.zip](https://www.magicbug.co.uk/assets/2020-02-17-raspbian-buster-cloudlog.zip)
 
 SSH is enabled so if you plug the ethernet into the Pi you should be able to access it with
 
@@ -26,4 +28,9 @@ Crons
 	- Cloudlog Update
 	- LOTW Users
 	- Clublog SCP
+
+## MySQL 
+
+* database is "cloudlog"
+* Username is root and password is 6B6@&9EeSG9M&XnRN2e76
 
