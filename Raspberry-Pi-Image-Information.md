@@ -21,7 +21,9 @@ You will need to create a new station profile via the admin system and follow th
 ## Random bits of information
 
 * Cloudlog is stored in /home/pi/www/Cloudlog/
-* You can update Cloudlog via `./update_cloudlog.sh` within the home/pi directory on the commandline
+
+## Updating Cloudlog
+While there is a cronjob to update Cloudlog weekly you can manually do it by logging to the raspberry pi on the command line and running `./update_cloudlog.sh` from within the `/home/pi` directory
 
 ## Cronjobs
 By default, there are three cronjobs set up to run weekly these are for doing the following
