@@ -5,3 +5,4 @@ In this section you would find some statistics about different award-programmes 
 * [[SOTA]]
 * [[CQ]]
 * [[DOK]]
+* [[WAS]]
