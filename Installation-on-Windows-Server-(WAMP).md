@@ -15,4 +15,4 @@ When you have completed the install wizard, you can open your Cloudlog (typing i
 * Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
 * Update Country Files (Admin Dropdown)
 
-When you had finished this steps, you can import your qso's using "ADIF import/export" but, be careful and take first a look at your adif file (using Notepad or Notepad++) and remove all the information you have on the first lines, until the line beginning with "<PROGRAMID:5>"
+When you had finished this steps, you can import your qso's using "ADIF import/export".
