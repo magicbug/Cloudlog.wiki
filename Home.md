@@ -6,7 +6,6 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 
 * [Installation on a Linux Server](https://github.com/magicbug/Cloudlog/wiki/Installation)
 * [Installation on a Windows Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
-* [Raspberry Pi (Ready to use Image) Guide](https://github.com/magicbug/Cloudlog/wiki/Raspberry-Pi-Image-Information)
 * [Updating](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
