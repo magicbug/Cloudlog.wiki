@@ -9,7 +9,7 @@ This will open a browser window with no menu, address bar and tabs giving you a 
 
 ## Bookmark in browser
 
-Be sure to use the https:// version of the cloudlog.co.uk as your browser bookmark, otherwise the icons around teh page don't work when non-secure the page loads.
+Be sure to use the https:// version of the cloudlog.co.uk as your browser bookmark, otherwise the icons around the page don't work when non-secure the page loads.
 
 ## Installing on a Raspberry Pi
 
