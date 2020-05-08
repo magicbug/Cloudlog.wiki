@@ -5,9 +5,11 @@
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
-    * [Callbook Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
-    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
     * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
+* **Third Party Intergration**
+    * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
+    * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 * **Administration**
     * [[Authentication]]
     * [[API]]
