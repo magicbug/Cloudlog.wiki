@@ -5,3 +5,12 @@ When creating or editing the Station Profile there is a field for the QRZ Logboo
 Tips
 
 * If you don't know your QRZ Logbook API it can be found at [https://logbook.qrz.com/logbook](https://logbook.qrz.com/logbook)
+
+
+## Batch Uploading
+
+You can run batch uploading to QRZ, this is useful in case of instances where QRZ.com is down or you have edited a QSO these are uploaded with this process. 
+
+```bash
+*/2 * * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/upload/  &>/dev/null
+```
