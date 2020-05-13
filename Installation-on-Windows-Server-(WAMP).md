@@ -12,7 +12,7 @@ _**Third step**_: To install Cloudlog you need to run the install wizard, openin
 When you have completed the install wizard, you can open your Cloudlog (typing in your web browser **your-ip/cloudlog**) using the demo acount (m0abc/demo) and do the following:
 
 * Create a new admin account (Admin Dropdown) and delete the demo account (m0abc)
-* Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
 * Update Country Files (Admin Dropdown)
+* Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
 
 When you had finished this steps, you can import your qso's using "ADIF import/export".
