@@ -25,8 +25,9 @@ You need to run the install wizard. At this point, please open `<url-to-cloudlog
 When you have completed the install wizard, do the following:
 
 * Create a new admin account (Admin Dropdown) and delete the demo account
-* Create a station profile (Admin Dropdown) and set it as active
 * Update Country Files (Admin Dropdown)
+* Create a station profile (Admin Dropdown) and set it as active
+
 * If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Cloudlog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
 ## Folder Write Privileges
