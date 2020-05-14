@@ -1,6 +1,10 @@
 Clicking the QSO drop down menu provides two options, Live QSO and Post QSO. Using the Live QSO option has a real-time up to the second clock and can also use information from a connected radio to populate fields such as the frequncy. Post QSO should be used to log contacts that don't need those fields mentioned above to be populated automatically.
 
-After a callsign is entered, and the next field is selected, Cloudlog will check qrz.com for details of the entered callsign and populate fields automatically if it is available.
+After a callsign is entered, and the next field is selected, Cloudlog will check qrz.com for details of the entered callsign and populate fields automatically with details if they are available.
+
+# Frequency entry
+
+Cloudlog expects frequencies to be entered in Hz so 144.300MHz should be entered as 14430000 without a decimal point. 14.200MHz should be entered as 14200000.
 
 
 ### Edit a QSO
