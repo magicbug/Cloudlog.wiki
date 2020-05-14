@@ -1,3 +1,6 @@
+Clicking the QSO drop down menu provides two options, Live QSO and Post QSO. Using the Live QSO option has a real-time up to the second clock and can also use information from a connected radio to populate fields such as the frequncy. Post QSO should be used to log contacts that don't need those fields mentioned above to be populated automatically.
+
+
 ### Edit a QSO
 You'll want to edit a qso for a number of reasons like adding grid-square, or updating the QSLing information. This is possible by going to the "Logbook" section then clicking the icon on the right hand side of each QSO. 
 ### Deleting a QSO
