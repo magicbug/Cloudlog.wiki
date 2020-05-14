@@ -2,7 +2,7 @@ Clicking the QSO drop down menu provides two options, Live QSO and Post QSO. Usi
 
 After a callsign is entered, and the next field is selected, Cloudlog will check qrz.com for details of the entered callsign and populate fields automatically with details if they are available.
 
-# Frequency entry
+### Frequency entry
 
 Cloudlog expects frequencies to be entered in Hz so 144.300MHz should be entered as 14430000 without a decimal point. 14.200MHz should be entered as 14200000.
 
