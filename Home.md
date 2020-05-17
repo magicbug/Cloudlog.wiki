@@ -36,6 +36,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * [[Statisitics]]
 * [[Awards]]
 * [[Search]]
+* [[Label-Printing]]
 
 ## Developer Information
 
