@@ -24,4 +24,6 @@ You can now in the QSO panel select the SatPC32 radio.
 
 ## Select the Radio in the QSO Panel
 
+![Radio Dropdown](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-radio-dropdown.png)
+
 After configuring the Radio, you need to select what you'd like to use for QSOs, to do this go to the QSO area, then the **Station** tab, then find **Radio** this is a drop-down select menu, select the correct radio then Log a QSO, this option will be set as a cookie and will be remembered in till you unselect it or the cookie expires.
