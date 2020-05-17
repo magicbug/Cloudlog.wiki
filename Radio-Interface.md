@@ -10,7 +10,17 @@ If you use Linux, Mac or just hate Omni-Rig then Tobias (DL4TMA) has made a scri
 
 ## SatPC32 Interface
 
-If you are into satellite operations you can interface SatPC32 to Cloudlog [SatPC32 to Cloud Interface](https://github.com/magicbug/SatPC32-To-Cloudlog) which allows an automatic population of satellite fields, Cloudlog just sees this as another radio interface.
+For AMSAT operators who use SatPC32 we have made it straight forward to present the application to Cloudlog [https://github.com/magicbug/SatPC32-To-Cloudlog/releases/download/3.0/SatPC32.Cloudlog.Interface.zip](https://github.com/magicbug/SatPC32-To-Cloudlog/releases/download/3.0/SatPC32.Cloudlog.Interface.zip) which allows an automatic population of satellite fields, Cloudlog just sees this as another radio interface.
+
+![SatPC32 Connection App](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-satpc32-setup.png)
+
+Setup is straightforward just download the application from the link above and run the setup file, once this is done you will be presented with the empty fields.
+
+Fill in the URL to the root folder of your Cloudlog installation and get an API key from the API section (Remember it needs read/write privileges)  copy that into the correct box then press the connect button if all goes well you will see data from SatPC32 below the connection button.
+
+![SatPC32 Connected](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-satpc32-running.png)
+
+You can now in the QSO panel select the SatPC32 radio.
 
 ## Select the Radio in the QSO Panel
 
