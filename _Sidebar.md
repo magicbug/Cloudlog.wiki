@@ -24,6 +24,7 @@
     * [[Backup]]
     * [Updating Cloudlog on windows server](https://github.com/magicbug/Cloudlog/wiki/Updating-Cloudlog-over-windows-server)
     * [[Update Country Files]]
+* [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
 * [[Notes]]
