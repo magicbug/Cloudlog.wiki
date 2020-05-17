@@ -1,0 +1,1 @@
+![Dashboard](https://www.magicbug.co.uk/wp-content/uploads/2019/07/cloudlog-dashboard.png)
