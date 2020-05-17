@@ -1,3 +1,9 @@
+![](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-api-page.png)
+
+The Cloudlog API allows you to interact with Cloudlog via third-party tools, this might be radios, external logging applications or programs, you can generate two types of keys read-only or read/write depending on your requirements.
+
+At any time you can come to this section and delete keys to remove access.
+
 ## API/QSO/
 
 The QSO function allows you to send ADIF QSO strings via JSON to be imported into Cloudlog, dupe checking is handled on the fly and you can send more than one QSO at a time.
