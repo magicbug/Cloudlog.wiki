@@ -2,8 +2,8 @@
 * [Installation on Linux server](https://github.com/magicbug/Cloudlog/wiki/Installation)
 * [Installation on windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * **Updating Cloudlog**
-* [Updating](https://github.com/magicbug/Cloudlog/wiki/Updating)
-* [Updating Cloudlog on windows server](https://github.com/magicbug/Cloudlog/wiki/Updating-Cloudlog-over-windows-server)
+    * [Updating](https://github.com/magicbug/Cloudlog/wiki/Updating)
+    * [Updating Cloudlog on windows server](https://github.com/magicbug/Cloudlog/wiki/Updating-Cloudlog-over-windows-server)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
