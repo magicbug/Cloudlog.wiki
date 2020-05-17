@@ -14,10 +14,6 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
     * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
-* **Third Party Intergration**
-    * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
-    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
-    * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 * **Administration**
     * [[Authentication]]
     * [[API]]
@@ -39,6 +35,10 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * [[Awards]]
 * [[Search]]
 * [[Label-Printing]]
+* **Third Party Intergration**
+    * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+    * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
+    * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 
 ## Developer Information
 
