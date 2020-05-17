@@ -1,3 +1,7 @@
+![](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-radios.png)
+
+The Radio Interface area of Cloudlog allows you to control radios which are available within the Radio dropdown, at any time you can delete a radio if you no longer require it.
+
 It's possible to interface Cloudlog to amateur radio equipment via external APIs at the moment this is possible using the following tools.
 
 These third-party tools require API keys which can be generated from _**Admin -> API**_
