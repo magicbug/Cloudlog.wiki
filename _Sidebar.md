@@ -1,6 +1,7 @@
 # User Guide
 * [Installation on Linux server](https://github.com/magicbug/Cloudlog/wiki/Installation)
 * [Installation on windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
+* [Installation on a Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
 * **Updating Cloudlog**
     * [Updating](https://github.com/magicbug/Cloudlog/wiki/Updating)
     * [Updating Cloudlog on windows server](https://github.com/magicbug/Cloudlog/wiki/Updating-Cloudlog-over-windows-server)
