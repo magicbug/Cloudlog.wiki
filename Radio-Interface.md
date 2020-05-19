@@ -30,6 +30,18 @@ Fill in the URL to the root folder of your Cloudlog installation and get an API 
 
 You can now in the QSO panel select the SatPC32 radio.
 
+### SatPC32 configuration
+
+If you do not use the SatPC32 DDE interface you need to update the DIVOptions.SQF the following works 
+
+```
++ (1)
++ (2)
++ (3)
+- (4)
+- (5) 
+```
+
 ## Select the Radio in the QSO Panel
 
 ![Radio Dropdown](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-radio-dropdown.png)
