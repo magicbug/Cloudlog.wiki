@@ -2,9 +2,10 @@
 
 The Dashboard is the page after login, as well as the standard top bar menu and map it gives a list of the most recently made QSOs in the logbook, and some high level statistics on QSOs, Countries worked, and QSL cards.
 
-##Menu options##
+### Menu options
 
 **Logbook** takes you to a page that is the Dashboard minus the QSO, Countries and QSL references. 
+
 **QSO** dropdown has the following:
 * Live QSO - uses data from your radio to populate freq, and uses a real time clock.
 * Post QSO - all information is entered manually.
@@ -18,3 +19,17 @@ The Dashboard is the page after login, as well as the standard top bar menu and 
 * Days with QSOs are broken down by year and number of days then plotted in a graph.
 * DXCC Timeline shows DXCC contacts by date and prefix with a link to the details of the contact.
 
+**Awards** breaks down QSO into DXCC, VUCC, WAS, CQ, IOTA, WAB, SOTA, and DOK with detailed listings available under each award section.
+
+**Admin** dropdown has the following:
+* Accounts enables the owner to add more than one user to the logbook which is very useful for clubs and competition stations.
+* API allows the generation of keys for interaction with 3rd party applications such as CloudlogCAT.  
+* Station Profiles is for defining locations of operation for portable operating or using a friend's station.
+* [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface) 
+* [ADIF Import/Export](https://github.com/magicbug/Cloudlog/wiki/ADIF-Import---Export)
+* [LoTW Import/Export](https://github.com/magicbug/Cloudlog/wiki/LOTW-Import---Export) 
+* [eQSL Import/Export](https://github.com/magicbug/Cloudlog/wiki/eQSL-Import---Export)
+* [Print Requested QSLs](https://github.com/magicbug/Cloudlog/wiki/Print-Requested-QSLs)
+* [Backup](https://github.com/magicbug/Cloudlog/wiki/Backup)
+* [Update Country Files](https://github.com/magicbug/Cloudlog/wiki/Update-Country-Files)
+ 
