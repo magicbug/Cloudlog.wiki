@@ -8,7 +8,9 @@ The Dashboard is the page after login, as well as the standard top bar menu and 
 **QSO** dropdown has the following:
 * Live QSO - uses data from your radio to populate freq, and uses a real time clock.
 * Post QSO - all information is entered manually.
+
 **Notes** is an area for entering information that you use frequently such as frequency references and skeds. These notes can't be accessed whilst entering details in the QSO section.
+
 **Analytics** dropdown has the following:
 * Statistics provides info on QSO per year, mode and band, plus a list of satellites used.
 * Gridsquares can be viewed by band or satellites, the map starts at the high level and zooms through the sub and extended squares.
