@@ -23,8 +23,8 @@ The Dashboard is the page after login, as well as the standard top bar menu and 
 
 **Admin** dropdown has the following:
 * Accounts enables the owner to add more than one user to the logbook which is very useful for clubs and competition stations.
-* API allows the generation of keys for interaction with 3rd party applications such as CloudlogCAT.  
-* Station Profiles is for defining locations of operation for portable operating or using a friend's station.
+* [API](https://github.com/magicbug/Cloudlog/wiki/API)   
+* [Station Profiles](https://github.com/magicbug/Cloudlog/wiki/Station-Profiles)
 * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface) 
 * [ADIF Import/Export](https://github.com/magicbug/Cloudlog/wiki/ADIF-Import---Export)
 * [LoTW Import/Export](https://github.com/magicbug/Cloudlog/wiki/LOTW-Import---Export) 
