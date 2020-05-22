@@ -8,6 +8,10 @@ After a callsign is entered, and the next field is selected, Cloudlog will check
 
 Cloudlog expects frequencies to be entered in Hz so 144.300MHz should be entered as 144300000 without a decimal point. 14.200MHz should be entered as 14200000.
 
+### Satellite tab
+
+The satellite tab enables satellite name and mode to be entered from drop down menus, this also populates the frequency, band and mode fields in the QSO tab.
+
 ### Edit a QSO
 You'll want to edit a qso for a number of reasons like adding grid-square, or updating the QSLing information. This is possible by going to the "Logbook" section then clicking the icon on the right hand side of each QSO. 
 ### Deleting a QSO
