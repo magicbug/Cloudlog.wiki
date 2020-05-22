@@ -16,7 +16,7 @@
     * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
     * [[Station Profiles]]
     * [[ADIF Import / Export]]
-    * [[LOTW Import / Export]]
+    * [[LOTW Import]]
     * [[eQSL Import / Export]]
     * [[Print Requested QSLs]]
     * [[Clublog Upload]]
