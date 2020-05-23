@@ -32,7 +32,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * [[Logbook]]
 * [[Logging]]
 * [[Notes]]
-* [[Statisitics]]
+* [[Analytics]]
 * [[Awards]]
 * [[Search]]
 * [[Label-Printing]]
