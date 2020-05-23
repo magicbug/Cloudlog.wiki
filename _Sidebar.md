@@ -26,7 +26,7 @@
 * [[Logbook]]
 * [[Logging]]
 * [[Notes]]
-* [[Statisitics]]
+* [[Analytics]]
 * [[Awards]]
 * [[Search]]
 * [[Label-Printing]]
