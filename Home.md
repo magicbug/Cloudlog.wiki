@@ -31,6 +31,7 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
+    * [[QSO details]]
 * [[Notes]]
 * [[Analytics]]
 * [[Awards]]
