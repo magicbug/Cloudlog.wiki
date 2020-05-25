@@ -25,6 +25,7 @@
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
+    * [[QSO details]]
 * [[Notes]]
 * [[Analytics]]
 * [[Awards]]
