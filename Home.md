@@ -4,6 +4,10 @@ If you have an old install of Cloudlog check this page [Change Log](https://gith
 
 ## User Guide
 
+### Preamble
+
+Cloudlog sits on top of a web server, commonly known as [LAMP](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29) which includes the **L**inux operating system along with the **A**pache web server, **M**ySQL relational database, and the **P**HP language. It should be noted that anyone attempting to install Cloudlog without a good knowledge of LAMP, and troubleshooting errors may struggle. Hosting options are available at a small cost where LAMP administration and Cloudlog updates are managed by the hosting company. 
+
 * **Install Guides**
     * [Installation on a Linux Server](https://github.com/magicbug/Cloudlog/wiki/Installation)
     * [Installation on a Windows Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
