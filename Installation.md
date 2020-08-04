@@ -69,6 +69,7 @@ Run `crontab -e`, then place the items below inside the file.
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
+*/2 * * * * curl --silent  https://<URL-To-Cloudlog>/index.php/qrz/upload/ &>/dev/null
 ```
 
 These periodic tasks complete the following jobs for Cloudlog:
