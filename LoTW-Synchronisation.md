@@ -2,29 +2,8 @@
 
 ## Server Setup
 
-### Build TrustedQSL
+### Folder for P12 Keys
 
-`sudo apt-get install cmake libssl-dev libexpat1-dev zlib1g-dev libdb-dev libwxgtk3.0-dev libcurl4-openssl-dev`
+For Cloudlog to process LOTW uploads, it has to hold the p12 key, this needs to be stored within a folder outside of the website root and security held and within ARRL LoTWs guidance encrypted on the file system.
 
-```
-cmake .
-make
-sudo make install
-```
-
-### Setup XVFB
-
-`sudo apt-get install xvfb`
-
-#### Test XVFB works
-
-`xvfb-run tqsl -v`
-
-The expected output should be similar to that below.
-
-```
-04:36:28 PM: Debug: Failed to connect to session manager: SESSION_MANAGER environment variable not defined
-TQSL Version 2.5 [v2.5-beta-6-gf2ad720]
-```
-
-## Required Scripts
+* You can select the location to upload these files within /config/lotw.php
