@@ -23,6 +23,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[Authentication]]
     * [[API]]
     * [[Station Profiles]]
+    * [[QSO Modes]]
     * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
     * [[Station Profiles]]
     * [[ADIF Import / Export]]
