@@ -6,6 +6,10 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 0 */1 * * * curl --silent <URL-To-Cloudlog->/index.php/lotw/lotw_upload &>/dev/null
 ```
 
+## United States of America Users
+
+* Station Profile County must be exactly as LoTW would set it for example state **OR** and county **Deschutes**
+
 ## Currently not supported station profile fields
 
 * Canadian counties/states
