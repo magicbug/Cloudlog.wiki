@@ -58,7 +58,7 @@ Allow the bash file to be executed:
 
 `chmod +x cloudlog.sh`
 
-You can test it with `./cloudlog.sh`.
+You can test it with `./cloudlog.sh`
 
 ## Create Cronjobs
 
@@ -69,7 +69,8 @@ Run `crontab -e`, then place the items below inside the file.
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
-*/2 * * * * curl --silent  https://<URL-To-Cloudlog>/index.php/qrz/upload/ &>/dev/null
+*/2 * * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload/ &>/dev/null
+0 */1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/lotw/lotw_upload &>/dev/null
 ```
 
 These periodic tasks complete the following jobs for Cloudlog:
@@ -99,4 +100,4 @@ $config['callbook'] = "hamqth";
 $config['hamqth_username'] = "";
 $config['hamqth_password'] = "";
 ```
-You can find more information on callbook intergration at [https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+You can find more information on callbook integration at [https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
