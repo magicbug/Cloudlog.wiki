@@ -14,3 +14,4 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 
 * Canadian counties/states
 * Parks on the Air
+* Need to write some code to make sure all satellite names are LoTW safe (most are)
