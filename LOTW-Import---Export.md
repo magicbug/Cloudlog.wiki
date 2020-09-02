@@ -8,5 +8,5 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 
 ## Currently not supported station profile fields
 
-* Canadian counties
+* Canadian counties/states
 * Parks on the Air
