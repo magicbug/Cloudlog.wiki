@@ -1,0 +1,7 @@
+## Background Processes
+
+Uploading to Logbook of the World is done by firing off the PHP script that reads all the Station Profiles and looks for matches in certificates, its not recommended to run this script in real-time, this adds unnecessary pressure on LoTW's servers so I'd suggest every hour or two.
+
+```bash
+0 */1 * * * curl --silent <URL-To-Cloudlog->/index.php/lotw/lotw_upload &>/dev/null
+```
