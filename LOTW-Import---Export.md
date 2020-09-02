@@ -5,3 +5,8 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 ```bash
 0 */1 * * * curl --silent <URL-To-Cloudlog->/index.php/lotw/lotw_upload &>/dev/null
 ```
+
+## Currently not supported station profile fields
+
+* Canadian counties
+* Parks on the Air
