@@ -15,7 +15,7 @@ If you haven't uploaded any certificates you will get a notification to upload o
 You must upload the certificate .p12 file, this is exported from TQSL
 
 * Open TQSL & go to the Callsign Certificates Tab
-* Right Flick on the desired Callsign
+* Right click on the desired Callsign
 * Click "Save Callsign Certificate File" and do not add a password
 
 ## QSO Uploading
