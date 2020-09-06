@@ -7,9 +7,9 @@ Your server setup is largely up to you and one element that you need to support 
 
 For example, on an Ubuntu or Debian system, you can use:
 
-```sudo apt-get install php7.0 php7.0-curl php7.0-mysql php7.0-mbstring php7.0-xml php7.0-openssl```
+```sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl```
 
-If your distro supports a later version of PHP, you should use the highest version number available. This may be as simple as using php7.3 instead of 7.0, above (for example).
+If your distro supports a later version of PHP, you should use the highest version number available. This may be as simple as using "php7.5" instead of "php7.3" on the command above. If your linux distro only has compiled packages for older sub-versions, and you get an error using the command above, try replacing "7.3" with "7.0".
 
 ## Download Cloudlog with Git
 
@@ -18,6 +18,48 @@ On the command line, you need to run `git clone` to fetch the latest build of Cl
 ```bash
 git clone https://github.com/magicbug/Cloudlog.git
 ```
+## Folder Write Privileges
+
+This will depend on your operating system of choice, and with Cloudlog it's your responsibility to handle server tasks. The first step will be to find out what group Apache (or Nginx or the web server you use) belongs to. Regular Debian based distros use the group _www-data_. The following folders need to be writable by PHP:
+
+* /application/config/
+* /backup/
+* /updates/
+* /uploads/
+
+E.g. Assuming you are using the Debian default _/var/www/html/_ folder and _www-data_ as the webserver group, you should run
+
+`sudo chown -R root:www-data /var/www/html/application/config/`
+
+`sudo chown -R root:www-data /var/www/html/backup/`
+
+`sudo chown -R root:www-data /var/www/html/updates/`
+
+`sudo chown -R root:www-data /var/www/html/uploads/`
+
+And then grant writeable permissions to the group to these folders with
+`sudo chmod -R g+rw /var/www/html/uploads/` and repeat for all the other folders.
+
+**Note: It is your responsability to ensure you protect your system from intruders/attacks. These commands and permissions are mere examples (wiki) to get Cloudlog up and running, and not a guide on how to achieve a secure system.**
+
+More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
+
+## Create an empty SQL Database and a user to access that database
+This will depend on the LAMP installation you have.
+As an example, if you have installed MariaDB you should start with:
+`sudo mysql_secure_installation`
+to secure a bit your installation [More information in the official documentation](https://mariadb.com/kb/en/mysql_secure_installation/) Then
+
+`sudo mysql -u root -p`
+
+`CREATE DATABASE db_name;` db_name of your choice. This will go into the field "Database name" of the Install Wizard
+
+`CREATE USER 'user1'@localhost IDENTIFIED BY 'password1';` user1 and password1 of your choice and will go into "username" and "password" of the Install Wizard
+
+`GRANT ALL PRIVILEGES ON 'yourDB'.* TO 'user1'@localhost;`
+
+`QUIT`
+
 ## Run the Install Wizard
 
 You need to run the install wizard. At this point, please open `<url-to-cloudlog>/install` and follow the guide.
@@ -29,17 +71,6 @@ When you have completed the install wizard, do the following:
 * Create a station profile (Admin Dropdown) and set it as active
 
 * If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Cloudlog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
-
-## Folder Write Privileges
-
-This will depend on your operating system of choice, and with Cloudlog it's your responsibility to handle server tasks. The following folders need to be writable by PHP:
-
-* /application/config/
-* /backup/
-* /updates/
-* /uploads/
-
-For example, use `chmod +wx` on each of the folders, above, using the user account that will be running Cloudlog.
 
 ## Create Bash Script
 
