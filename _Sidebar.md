@@ -14,7 +14,7 @@
     * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
     * [[QSO Modes]]
     * [[ADIF Import / Export]]
-    * [[LOTW Import]]
+    * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL Import / Export]]
     * [[Print Requested QSLs]]
     * [[Clublog Upload]]
