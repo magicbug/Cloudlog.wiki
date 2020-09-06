@@ -30,6 +30,11 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 0 */1 * * * curl --silent <URL-To-Cloudlog->/index.php/lotw/lotw_upload &>/dev/null
 ```
 
+**Scripts Functions**
+
+* Uploads any new QSOs to LoTW
+* Downloads any matches available at the time.
+
 ## United States of America Users
 
 * Station Profile County must be exactly as LoTW would set it for example state **OR** and county **Deschutes**
