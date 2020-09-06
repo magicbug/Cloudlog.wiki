@@ -35,9 +35,15 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 * Uploads any new QSOs to LoTW
 * Downloads any matches available at the time.
 
-## United States of America Users
+## Notes for certain regions
+
+#### United States of America Users
 
 * Station Profile County must be exactly as LoTW would set it for example state **OR** and county **Deschutes**
+
+### Canada 
+
+* Canadian Provinces is now supported, make sure you select your province via the state drop-down in the Station Profile area.
 
 ## Currently not supported station profile fields
 
