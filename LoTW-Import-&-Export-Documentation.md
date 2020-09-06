@@ -10,12 +10,18 @@ If you haven't uploaded any certificates you will get a notification to upload o
 * Date Expires (Date your certificate expires)
 * Status - This has multiple items, from badges to tell you that the cert is valid to when an upload happened, this is likely to be expanded over time.
 
+## Downloading QSO Matches
+
+There are two methods of importing data from LOTW, the first requires an ADIF file to exported from the LOTW website then uploaded to Cloudlog for checking. The second method pulls data directly from the LOTW website. This is accessed via the LoTW Import button.
+
+If you'd prefer it was automatic if you run the sync cron details below it will automatically download matches.
+
 ## P12 File Uploading
 
 You must upload the certificate .p12 file, this is exported from TQSL
 
 * Open TQSL & go to the Callsign Certificates Tab
-* Right click on the desired Callsign
+* Right-click on the desired Callsign
 * Click "Save Callsign Certificate File" and do not add a password
 
 ## QSO Uploading
