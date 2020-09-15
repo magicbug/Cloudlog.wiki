@@ -53,6 +53,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 ## Developer Information
 
 * Developers
+    * [[Development-Notes]]
     * [[KML-Files]]
     * [[API Interface]]
 
