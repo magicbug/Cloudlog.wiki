@@ -15,7 +15,7 @@
     * [[QSO Modes]]
     * [[ADIF Import / Export]]
     * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
-    * [[eQSL Import / Export]]
+    * [[eQSL]]
     * [[Print Requested QSLs]]
     * [[Clublog Upload]]
     * [[Backup]]
