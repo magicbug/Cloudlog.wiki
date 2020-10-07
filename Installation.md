@@ -11,6 +11,10 @@ For example, on an Ubuntu or Debian system, you can use:
 
 If your distro supports a later version of PHP, you should use the highest version number available. This may be as simple as using "php7.5" instead of "php7.3" on the command above. If your linux distro only has compiled packages for older sub-versions, and you get an error using the command above, try replacing "7.3" with "7.0".
 
+Note: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using:
+
+```php -i | grep -i openssl```
+
 ## Download Cloudlog with Git
 
 On the command line, you need to run `git clone` to fetch the latest build of Cloudlog. You may need to rename the file after cloning to make it work on your server, but that's your choice.
