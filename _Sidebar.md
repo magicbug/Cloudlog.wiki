@@ -1,16 +1,16 @@
 # User Guide
-**Installation**
+## Installation
 * [Installation on Linux server](https://github.com/magicbug/Cloudlog/wiki/Installation)
 * [Installation on windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Installation on a Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
 * [Updating Cloudlog](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 
-**Configuration**
+## Configuration
 * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
 * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
 
-**Administration**
+## Administration
 * [[Authentication]]
 * [[API]]
 * [[Station Profiles]]
@@ -24,7 +24,7 @@
 * [[Backup]]
 * [[Update Country Files]]
 
-**Usage**
+## Usage
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
@@ -35,7 +35,16 @@
 * [[Search]]
 * [[Label-Printing]]
 
-**Third-Party Integrations**
+## Third-Party Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
+* [CloudLogOffline App](https://github.com/myzinsky/cloudLogOffline)
+
+## Developer Information
+* [[Development-Notes]]
+* [[KML-Files]]
+* [[API Interface]]
+
+### Future Development
+* [REST Hardware Interface](https://github.com/magicbug/Cloudlog/wiki/Remote-Interfaces)
