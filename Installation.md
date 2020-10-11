@@ -85,6 +85,13 @@ Paste the following into the new file:
 ```bash
 #!/bin/bash
 cd <Full-Path-To-Cloudlog-Folder> && git pull
+
+# Uncomment the following lines if you need to restore owner and group after git pull completes
+# This assumes a Debian-style installation using the www-data group. Change the group name if required for your distro.
+#chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/application/config/
+#chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/backup/
+#chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/updates/
+#chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/uploads/
 ```
 
 The full path should be an absolute path, relative to the root filesystem. Do not enter a relative path here.
