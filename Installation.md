@@ -1,4 +1,4 @@
-## Server Requirements
+## Prerequisites
 
 Your server setup is largely up to you and one element that you need to support yourself, however, Cloudlog needs:
 
@@ -15,14 +15,14 @@ Note: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer pr
 
 ```php -i | grep -i openssl```
 
-## Download Cloudlog with Git
+## 1. Download Cloudlog with Git
 
 On the command line, you need to run `git clone` to fetch the latest build of Cloudlog. You may need to rename the file after cloning to make it work on your server, but that's your choice.
 
 ```bash
 git clone https://github.com/magicbug/Cloudlog.git
 ```
-## Folder Write Privileges
+## 2. Set Directory Ownership and Permissions
 
 This will depend on your operating system of choice, and with Cloudlog it's your responsibility to handle server tasks. The first step will be to find out what group Apache (or Nginx or the web server you use) belongs to. Regular Debian based distros use the group _www-data_. The following folders need to be writable by PHP:
 
@@ -48,7 +48,7 @@ And then grant writeable permissions to the group to these folders with
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
 
-## Create an empty SQL Database and a user to access that database
+## 3. Create a SQL Database and User
 This will depend on the LAMP installation you have.
 As an example, if you have installed MariaDB you should start with:
 `sudo mysql_secure_installation`
@@ -64,7 +64,7 @@ to secure a bit your installation [More information in the official documentatio
 
 `QUIT`
 
-## Run the Install Wizard
+## 5. Run the Cloudlog Install Wizard
 
 You need to run the install wizard. At this point, please open `<url-to-cloudlog>/install` and follow the guide.
 
@@ -76,7 +76,7 @@ When you have completed the install wizard, do the following:
 
 * If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Cloudlog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
-## Create Bash Script
+## 6. Create a Bash Script to Update Cloudlog using Git
 
 Create a bash file on the command line with `nano cloudlog.sh`, or your preferred editor.
 
@@ -103,7 +103,7 @@ Allow the bash file to be executed:
 
 You can test it with `./cloudlog.sh`
 
-## Create Cronjobs
+## 7. Create Cronjobs to Automate Cloudlog Tasks
 
 Run `crontab -e`, then place the items below inside the file. 
 
@@ -123,7 +123,7 @@ These periodic tasks complete the following jobs for Cloudlog:
 * Update the LoTW active user's database table every week.
 * Downloads the Club Log SCP file.
 
-## Callbook Integration
+## 8. Set-up Callbook Integration
 
 Cloudlog supports two amateur radio callbooks, these being QRZ and HamQTH both setups are similar and require you to edit the `application/config/config.php` file.
 
