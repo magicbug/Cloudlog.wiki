@@ -60,7 +60,7 @@ to secure a bit your installation [More information in the official documentatio
 
 `CREATE USER 'user1'@localhost IDENTIFIED BY 'password1';` user1 and password1 of your choice and will go into "username" and "password" of the Install Wizard
 
-`GRANT ALL PRIVILEGES ON 'yourDB'.* TO 'user1'@localhost;`
+`GRANT ALL PRIVILEGES ON yourDB.* TO 'user1'@'localhost';`
 
 `QUIT`
 
