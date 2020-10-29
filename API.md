@@ -17,6 +17,8 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 }
 ```
 
+* station_profile_id - This can be found when editing a station profile its a number and displayed in the URL string.
+
 ## API/Radio
 
 ### Standard Radio API Call
