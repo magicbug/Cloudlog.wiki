@@ -10,6 +10,14 @@ Work in progress to try to define some coding standards & rules to make things e
 
 * Page functional headings are H2
 
+### button colours
+- Blue Solid = Add something, activate something, or perform any other primary action.
+- Blue Outline = Edit, change or update something.
+- Red = Delete something or make an irreversible change.
+- Grey = Deactivate something.
+- Yellow = Reset something or clear a field (no permanent delete).
+- Green = Search.
+
 ## Assets
 
 Assets must be stored locally not CDNs and placed correctly within the /assets folder
