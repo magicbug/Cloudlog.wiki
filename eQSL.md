@@ -19,3 +19,7 @@ The import-functionality can work in two different ways:
 One of the biggest things we heard from users was that eQSLs interface was old and dated and all they really wanted todo was quickly see the card reply, this is why when you click on the received arrow in the logbook area it will download the card and cache it locally on your server.
 
 ![Animation of how the Cloudlog eQSL card viewer works](https://www.magicbug.co.uk/wp-content/uploads/2020/02/cloudlog_eqsl_card_view.gif)
+
+## Tools
+
+* _**Mark All QSOs as Sent to eQSL**_ - Use this to mark QSOs as sent to eQSL when you are manually uploading the exported ADIF file (You might need todo this on a fresh install when you have 1000s of QSOs.
