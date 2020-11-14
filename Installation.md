@@ -42,6 +42,7 @@ E.g. Assuming you are using the Debian default _/var/www/html/_ folder and _www-
 `sudo chown -R root:www-data /var/www/html/uploads/`
 
 And then grant writeable permissions to the group to these folders with
+
 `sudo chmod -R g+rw /var/www/html/uploads/`
 
 `sudo chmod -R g+rw /var/www/html/updates/`
@@ -50,7 +51,7 @@ And then grant writeable permissions to the group to these folders with
 
 `sudo chmod -R g+rw /var/www/html/application/config/`
 
-`sudo chmod -R g+rw /var/www/html/assets/qslcard`
+`sudo chmod -R g+rw /var/www/html/assets/qslcard/`
 
 **Note: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are mere examples (wiki) to get Cloudlog up and running, and not a guide on how to achieve a secure system.**
 
