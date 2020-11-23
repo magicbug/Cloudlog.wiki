@@ -14,3 +14,6 @@ You can run batch uploading to QRZ, this is useful in case of instances where QR
 ```bash
 */2 * * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/upload/  &>/dev/null
 ```
+
+## Mark QSOs as uploaded
+Under ADIF Import / Export you can mark your QSOs uploaded if they are already uploaded to the QRZ Logbook.
