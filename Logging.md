@@ -14,7 +14,8 @@ The satellite tab enables satellite name and mode to be entered from drop down m
 
 ### General tab
 
-The general tab allows to add additional information like IOTA or SOTA reference or Sig and Sig Info for WWFF or POTA contactc.
+The general tab allows to add additional information like IOTA or SOTA reference or Sig and Sig Info for WWFF or POTA contacts.
+
 ### Edit a QSO
 You'll want to edit a qso for a number of reasons like adding grid-square, or updating the QSLing information. This is possible by going to the "Logbook" section then clicking the icon on the right hand side of each QSO. 
 ### Deleting a QSO
