@@ -9,8 +9,6 @@ Station Profiles are used to contain QSOs within a profile, this will be the cal
 
 ## Add Station Profile
 
-![Add Station Profile](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-add-station-profile.png)
+![Data Station Profile](https://www.magicbug.co.uk/wp-content/uploads/2020/10/screencapture-logbooks-2m0sql-2m0sql-index-php-station-create-2020-12-06-21_19_48.png)
 
 ## Edit Station Profile
-
-![Edit Station Profile](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-edit-station-profile.png)
