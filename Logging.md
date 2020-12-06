@@ -1,6 +1,6 @@
 Clicking the QSO drop-down menu provides two options, Live QSO and Post QSO. Using the Live QSO option has a real-time up to the second clock and can also use information from the CAT interface to populate fields such as the frequency. Post QSO should be used to log contacts that don't need those fields mentioned above to be populated automatically.
 
-![QSO Panel](https://www.magicbug.co.uk/wp-content/uploads/2020/05/cloudlog-qso.png)
+![QSO Panel](https://www.magicbug.co.uk/wp-content/uploads/2020/10/screencapture-logbooks-2m0sql-2m0sql-index-php-qso-2020-12-06-21_09_45.png)
 
 After a callsign is entered, and the next field is selected, Cloudlog will check qrz.com for details of the entered callsign and populate fields automatically with details if they are available.
 
