@@ -118,10 +118,10 @@ Run `crontab -e`, then place the items below inside the file.
 
 ```bash
 0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
-0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
+0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<cloudlog-username-with-clublog-login-details> &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
-*/2 * * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload/ &>/dev/null
+0 */1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload/ &>/dev/null
 0 */1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/lotw/lotw_upload &>/dev/null
 ```
 
