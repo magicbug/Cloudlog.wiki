@@ -35,6 +35,8 @@
 * [[Search]]
 * [[Label-Printing]]
 
+## Troubleshooting
+
 ## Third-Party Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
