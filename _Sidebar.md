@@ -36,7 +36,7 @@
 * [[Label-Printing]]
 
 ## Troubleshooting
-* [[Troubleshooting Index]]
+* [[Theme Issues]]
 
 ## Third-Party Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
