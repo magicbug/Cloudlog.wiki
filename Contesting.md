@@ -3,12 +3,13 @@
 ## Quirks
 
 * If you close the window session all the QSOs will be removed and cannot currently be restored.
+* The serial starts with 1 if you leave and come back. Need to be set again before you continue.
 * You cant press enter on the exchange field to save the QSO.
 
 ## Exchange Types
 
-* Serial - Exchange in the contest is a simple serial exchange 001 etc.
-* Other - (Needs description)
+* Serial - Exchange in the contest is a simple serial exchange 001 etc. This will auto-increment when QSO is logged.
+* Other - This is for other types of exchange that is not an incrementing serial. In CQWW it's your CQ zone. In ARRL it's your power. This is not reset after QSO is logged.
 
 ## Shortcut Keys
 
