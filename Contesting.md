@@ -1,4 +1,4 @@
-**This feature is still in beta**
+> This feature is still in beta and subject to change and quirks read this page and check the discussions and issues reguarly.
 
 ## Quirks
 
