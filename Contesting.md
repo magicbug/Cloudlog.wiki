@@ -15,5 +15,6 @@
 | Shortcut      | Function            |
 | ------------- |:-------------------:|
 | ALT + W       | Clears input fields |
-| CTRL + ESC    | Clears input fields      |
+| ESC           | Clears input fields      |
+| CTRL + Enter  | Logs QSO      |
 | Spacebar      | Moves you to the exchange field      |
