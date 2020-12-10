@@ -6,6 +6,16 @@ Work in progress to try to define some coding standards & rules to make things e
 * New Controllers must have associated method to match, this must contain ALL features for this item, do not add items to other models.
 * SQL queries must be limited and designed to be fast as possible this keeps Cloudlog fast as possible
 
+## Global Options
+
+If you have a feature that requires a global configuration option that is something that is needed for logged in or logged in but isn't for just one user only then this should be placed in the Global 'options' table
+
+The table as the following fields
+
+* option_name - the name of the option.
+* option_value - the options value
+* autoload - this is either "yes" or "no" and will mean the options loaded for everyone or not, things like usernames and passwords shouldn't be autoloaded.
+
 ## Page Design
 
 * Page functional headings are H2
