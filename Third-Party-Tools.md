@@ -8,6 +8,10 @@ Directory of all third party tools that can integrate with Cloudlog.
 * [CloudLogCatQt](https://github.com/myzinsky/CloudLogCatQt) Flrig Integration
 * [ClouglogTCI](https://github.com/anthonydiiorio/CloudlogTCI) ExpertSDR TCI Integration
 
+## Offline Logbooks
+
+* [cloudLogOffline](https://github.com/myzinsky/cloudLogOffline)
+
 ## Tools
 
 * [GridTracker](https://gridtracker.org/) Automatically log and map WSJT modes
