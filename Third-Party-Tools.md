@@ -1,4 +1,4 @@
-Directory of all third party tools that can integrate with Cloudlog.
+Directory of all third-party tools that can integrate with Cloudlog.
 
 ## Rig Control
 
@@ -7,6 +7,10 @@ Directory of all third party tools that can integrate with Cloudlog.
 * [CloudlogBashCat](https://github.com/g0wfv/CloudlogBashCat) Rigctl Integration
 * [CloudLogCatQt](https://github.com/myzinsky/CloudLogCatQt) Flrig Integration
 * [ClouglogTCI](https://github.com/anthonydiiorio/CloudlogTCI) ExpertSDR TCI Integration
+
+## Satellite Tracking Software Integration
+
+* [SatPC32-To-Cloudlog](https://github.com/magicbug/SatPC32-To-Cloudlog/releases) SatPC32 automatically populates frequency, mode and satellite information.
 
 ## Offline Logbooks
 
