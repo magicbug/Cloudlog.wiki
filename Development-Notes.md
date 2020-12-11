@@ -10,7 +10,7 @@ Work in progress to try to define some coding standards & rules to make things e
 
 If you have a feature that requires a global configuration option that is something that is needed for logged in or logged in but isn't for just one user only then this should be placed in the Global 'options' table
 
-The table as the following fields
+The table has the following fields
 
 * option_name - the name of the option.
 * option_value - the options value
