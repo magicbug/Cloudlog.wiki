@@ -1,14 +1,14 @@
 Work in progress to try to define some coding standards & rules to make things easier
 
-* **ALL** Code must be commented.
-* Code is Tabbed 4 Spaces.
+* **ALL** Code must be commented. (PRs without code comments will not be merged till added)
+* Code is Tabbed 4 Spaces (can be fixed if it's not)
 * Any Javascript where possible must be stored within a separate file within assets/js/sections unless otherwise not suitable.
 * New Controllers must have associated method to match, this must contain ALL features for this item, do not add items to other models.
 * SQL queries must be limited and designed to be fast as possible this keeps Cloudlog fast as possible
 
 ## Global Options
 
-If you have a feature that requires a global configuration option that is something that is needed for logged in or logged in but isn't for just one user only then this should be placed in the Global 'options' table
+If you have a feature that requires a global configuration option that is something that is needed for logged in or logged out but isn't for just one user only then this should be placed in the Global 'options' table
 
 The table has the following fields
 
