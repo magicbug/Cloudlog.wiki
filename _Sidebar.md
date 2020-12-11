@@ -38,11 +38,11 @@
 ## Troubleshooting
 * [[Theme Issues]]
 
-## Third-Party Integrations
+## Logbook/Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
-* [CloudLogOffline App](https://github.com/myzinsky/cloudLogOffline)
+* [Third Party Tools](https://github.com/magicbug/Cloudlog/wiki/Third-Party-Tools)
 
 ## Developer Information
 * [[Development-Notes]]
