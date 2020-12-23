@@ -12,6 +12,7 @@
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
+    * [[Contest Logging]]
     * [[QSO details]]
 * [[Notes]]
 * [[Analytics]]
@@ -32,6 +33,10 @@
 * [[Clublog Upload]]
 * [[Backup]]
 * [[Update Country Files]]
+* [[User Accounts]]
+* [[Global Options]]
+* [[QRZ Logbook]]
+* [KML Export](https://github.com/magicbug/Cloudlog/wiki/KML-Files)
 
 ## Logbook / Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
@@ -44,7 +49,6 @@
 
 ## Developer Information
 * [[Development-Notes]]
-* [[KML-Files]]
 * [[API Interface]]
 * [License](https://github.com/magicbug/Cloudlog/blob/master/LICENSE)
 
