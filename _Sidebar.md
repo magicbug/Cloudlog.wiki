@@ -46,6 +46,7 @@
 * [[Development-Notes]]
 * [[KML-Files]]
 * [[API Interface]]
+* [License](https://github.com/magicbug/Cloudlog/blob/master/LICENSE)
 
 ### Future Development
 * [REST Hardware Interface](https://github.com/magicbug/Cloudlog/wiki/Remote-Interfaces)
