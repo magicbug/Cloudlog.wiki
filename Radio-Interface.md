@@ -10,6 +10,8 @@ These third-party tools require API keys which can be generated from _**Admin ->
 
 Cloudlog supports pushing radio information just like you would with a desktop operating system this is via a desktop app called [CloudlogCAT](https://github.com/magicbug/CloudlogCAT/releases) This application uses Omni-Rig thus supports most of the radios on the market.
 
+Highly recommend checking the [Third Party Tools](https://github.com/magicbug/Cloudlog/wiki/Third-Party-Tools) page on the wiki for a full list of radio interface applications.
+
 ### Linux & Mac CAT Control
 
 If you use Linux, Mac or just hate Omni-Rig then Tobias (DL4TMA) has made a script called [cloudlog-rigctl-interface](https://github.com/Manawyrm/cloudlog-rigctl-interface) this interfaces rigctl to Cloudlogs CAT API. This script requires PHP-CLI to be installed.  If you would like a pure Bash version, Tony (G0WFV) has you covered with [CloudlogBashCat](https://github.com/g0wfv/CloudlogBashCat) which also synchronises Cloudlog with rigctld.
