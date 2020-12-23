@@ -6,7 +6,3 @@ If you use Google Chrome to use Cloudlog you can create a desktop shortcut with 
 --app="<URL-To-Cloudlog>"`
 
 This will open a browser window with no menu, address bar and tabs giving you a kind of desktop feel to your logging.
-
-## Installing on a Raspberry Pi
-
-G7KSE has made a guide on installing Cloudlog on a Raspberry Pi running a lightweight linux distribution [RPi Zero W cloudlog](https://g7kse.github.io/cloudlog.html) if you plan to use this device.
