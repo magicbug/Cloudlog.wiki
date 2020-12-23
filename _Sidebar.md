@@ -1,14 +1,23 @@
-# User Guide
+# Contents
 ## Installation
 * [Installation on Linux server](https://github.com/magicbug/Cloudlog/wiki/Installation)
     * [Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro) 
 * [Installation on Windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Updating Cloudlog](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
-
-## Configuration
 * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
 * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
+
+## Usage
+* [[Dashboard]]
+* [[Logbook]]
+* [[Logging]]
+    * [[QSO details]]
+* [[Notes]]
+* [[Analytics]]
+* [[Awards]]
+* [[Search]]
+* [[Label-Printing]]
 
 ## Administration
 * [[Authentication]]
@@ -24,25 +33,14 @@
 * [[Backup]]
 * [[Update Country Files]]
 
-## Usage
-* [[Dashboard]]
-* [[Logbook]]
-* [[Logging]]
-    * [[QSO details]]
-* [[Notes]]
-* [[Analytics]]
-* [[Awards]]
-* [[Search]]
-* [[Label-Printing]]
-
-## Troubleshooting
-* [[Theme Issues]]
-
-## Logbook/Callbook Integrations
+## Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 * [Third Party Tools](https://github.com/magicbug/Cloudlog/wiki/Third-Party-Tools)
+
+## Troubleshooting
+* [[Theme Issues]]
 
 ## Developer Information
 * [[Development-Notes]]
