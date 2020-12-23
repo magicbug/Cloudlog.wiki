@@ -35,7 +35,7 @@
 * [[Update Country Files]]
 * [[User Accounts]]
 * [[Global Options]]
-* [[QRZ Logbook]]
+* [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 * [KML Export](https://github.com/magicbug/Cloudlog/wiki/KML-Files)
 
 ## Logbook / Callbook Integrations
