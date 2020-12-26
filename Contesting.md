@@ -18,3 +18,4 @@
 | ESC           | Clears input fields      |
 | CTRL + Enter  | Logs QSO      |
 | Spacebar      | Moves you to the exchange field      |
+| Enter         | Logs QSO when sent exchange exchange field is active     |
