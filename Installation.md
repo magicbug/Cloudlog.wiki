@@ -11,7 +11,7 @@ This page will guide you through the steps required to install Cloudlog onto a L
   * php-xml
   * php-openssl
 
-## 0. Prepare LAMP Stack
+## 1. Prepare LAMP Stack
 
 Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from Linode to set up either [Debian](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-debian-10/) or [Ubuntu LTS](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-18-04/).
 
@@ -27,7 +27,7 @@ You should replace the version number in the above command using the highest ver
 
 **Note 2**: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using `php -i | grep -i openssl`. Look for `Native OpenSSL support => enabled` in the output.
 
-## 1. Download Cloudlog using Git
+## 2. Download Cloudlog using Git
 
 For ease of installation and updating, it's recommended to acquire the Cloudlog application files using [Git](https://git-scm.com/). Git is most likely installed already on your Linux distribution. If not, use `sudo apt-get install git` to obtain it.
 
@@ -38,7 +38,7 @@ git clone https://github.com/magicbug/Cloudlog.git [output_directory]
 ```
 Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/html as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /var/www/html`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration.
 
-## 2. Set Directory Ownership and Permissions
+## 3. Set Directory Ownership and Permissions
 
 During normal operation, Cloudlog will need to write to certain files and directories within the root Cloudlog directory (i.e. where you extracted the files in the previous step). You'll need to set the permissions and ownership on these directories appropriately.
 
@@ -75,7 +75,7 @@ sudo chmod -R g+rw /var/www/html/uploads/
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
 
-## 3. Create a SQL Database and User
+## 4. Create a SQL Database and User
 
 Cloudlog needs a MySQL database to store application and user settings, along with user data such as logbooks.
 
