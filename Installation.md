@@ -17,21 +17,27 @@ Installing a suitable operating system, database server and web server are tasks
 
 Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
 
-```sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl```
+```bash
+sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl
+```
 
 You should replace the version number in the above command with the use the highest version number provided by your distribution, matching the installed version of PHP. Use ```php -v``` to check the installed version. 
 
 **Note 1**: If your Linux distribution only has module packages for older sub-versions, and you get an error using the command above, try using "7.0" as the version instead of a specific sub-version.
 
-**Note 2**: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using ```php -i | grep -i openssl```. Look for ```Native OpenSSL support => enabled``` in the output.
+**Note 2**: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using `php -i | grep -i openssl`. Look for `Native OpenSSL support => enabled` in the output.
 
-## 1. Download Cloudlog with Git
+## 1. Download Cloudlog using Git
 
-On the command line, you need to run `git clone` to fetch the latest build of Cloudlog. You may need to rename the file after cloning to make it work on your server, but that's your choice.
+For ease of installation and updating, it's recommended to acquire the Cloudlog application files using [Git](https://git-scm.com/). Git is most likely installed already on your Linux distribution. If not, use `sudo apt-get install git` to obtain it.
+
+The `git clone` command is used to fetch the latest build of Cloudlog from the repository on [GitHub](https://github.com/magicbug/Cloudlog). This command downloads the application files in their current state on the _master_ branch:
 
 ```bash
-git clone https://github.com/magicbug/Cloudlog.git
+git clone https://github.com/magicbug/Cloudlog.git [output_directory]
 ```
+Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/cloudlog_ as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /var/www/cloudlog`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration.
+
 ## 2. Set Directory Ownership and Permissions
 
 This will depend on your operating system of choice, and with Cloudlog it's your responsibility to handle server tasks. The first step will be to find out what group Apache (or Nginx or the web server you use) belongs to. Regular Debian based distros use the group _www-data_. The following folders need to be writable by PHP:
