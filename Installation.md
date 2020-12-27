@@ -1,19 +1,29 @@
+This page will guide you through the steps required to install Cloudlog onto a Linux web server that is using the LAMP stack (that's Linux, Apache, MySQL, and PHP). The specifics of your server setup can be largely up to you as there are various Linux distributions, for example. This guide will focus on [Debian](https://www.debian.org) / [Ubuntu](https://ubuntu.com) so instructions given here may not apply to other distributions.
+
 ## Prerequisites
 
-Your server setup is largely up to you and one element that you need to support yourself, however, Cloudlog needs:
+* Any modern Linux installation capable of supporting the other prerequisities
+* [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
+* [PHP](https://www.php.net) >= 7.0 plus modules:
+  * php-curl
+  * php-mbstring
+  * php-mysql
+  * php-xml
+  * php-openssl
 
-* PHP 7 or later
-* Following Modules: php-curl, php-mbstrings, php-mysql, php-xml, php-openssl
+## 0. Prepare LAMP Stack
 
-For example, on an Ubuntu or Debian system, you can use:
+Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from Linode to set up either [Debian](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-debian-10/) or [Ubuntu LTS](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-18-04/).
+
+Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
 
 ```sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl```
 
-If your distro supports a later version of PHP, you should use the highest version number available. This may be as simple as using "php7.5" instead of "php7.3" on the command above. If your linux distro only has compiled packages for older sub-versions, and you get an error using the command above, try replacing "7.3" with "7.0".
+You should replace the version number in the above command with the use the highest version number provided by your distribution, matching the installed version of PHP. Use ```php -v``` to check the installed version. 
 
-Note: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using:
+**Note 1**: If your Linux distribution only has module packages for older sub-versions, and you get an error using the command above, try using "7.0" as the version instead of a specific sub-version.
 
-```php -i | grep -i openssl```
+**Note 2**: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using ```php -i | grep -i openssl```. Look for ```Native OpenSSL support => enabled``` in the output.
 
 ## 1. Download Cloudlog with Git
 
