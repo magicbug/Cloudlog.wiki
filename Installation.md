@@ -36,40 +36,42 @@ The `git clone` command is used to fetch the latest build of Cloudlog from the r
 ```bash
 git clone https://github.com/magicbug/Cloudlog.git [output_directory]
 ```
-Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/cloudlog_ as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /var/www/cloudlog`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration.
+Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/html as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /var/www/html`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration.
 
 ## 2. Set Directory Ownership and Permissions
 
-This will depend on your operating system of choice, and with Cloudlog it's your responsibility to handle server tasks. The first step will be to find out what group Apache (or Nginx or the web server you use) belongs to. Regular Debian based distros use the group _www-data_. The following folders need to be writable by PHP:
+During normal operation, Cloudlog will need to write to certain files and directories within the root Cloudlog directory (i.e. where you extracted the files in the previous step). You'll need to set the permissions and ownership on these directories appropriately.
+
+The following folders need to be writable by PHP:
 
 * /application/config/
 * /backup/
 * /updates/
 * /uploads/
 
-E.g. Assuming you are using the Debian default _/var/www/html/_ folder and _www-data_ as the webserver group, you should run
+⚠️ **Warning 1**: The following commands assume that you are using the Ubuntu/Debian default _www-data_ webserver group. You should verify this is the case - especially if you are using another distribution - and modify the commands below appropriately if it is something different.
 
-`sudo chown -R root:www-data /var/www/html/application/config/`
+⚠️ **Warning 2**: Replace `/var/www/html` in the below commands with the appropriate directory if you cloned the Git repository somewhere else in the previous step!
 
-`sudo chown -R root:www-data /var/www/html/backup/`
+**⚠️ Warning 3**: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Cloudlog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
 
-`sudo chown -R root:www-data /var/www/html/updates/`
+First, set ownership using:
+```bash
+sudo chown -R root:www-data /var/www/html/application/config/
+sudo chown -R root:www-data /var/www/html/assets/qslcard/
+sudo chown -R root:www-data /var/www/html/backup/
+sudo chown -R root:www-data /var/www/html/updates/
+sudo chown -R root:www-data /var/www/html/uploads/
+```
 
-`sudo chown -R root:www-data /var/www/html/uploads/`
-
-And then grant writeable permissions to the group to these folders with
-
-`sudo chmod -R g+rw /var/www/html/uploads/`
-
-`sudo chmod -R g+rw /var/www/html/updates/`
-
-`sudo chmod -R g+rw /var/www/html/backup/`
-
-`sudo chmod -R g+rw /var/www/html/application/config/`
-
-`sudo chmod -R g+rw /var/www/html/assets/qslcard/`
-
-**Note: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are mere examples (wiki) to get Cloudlog up and running, and not a guide on how to achieve a secure system.**
+Then grant write permissions on these directories to the group:
+```bash
+sudo chmod -R g+rw /var/www/html/application/config/
+sudo chmod -R g+rw /var/www/html/assets/qslcard/
+sudo chmod -R g+rw /var/www/html/backup/
+sudo chmod -R g+rw /var/www/html/updates/
+sudo chmod -R g+rw /var/www/html/uploads/
+```
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
 
