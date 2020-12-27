@@ -21,7 +21,7 @@ Once you have your LAMP stack installed, make sure that the required PHP modules
 sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl
 ```
 
-You should replace the version number in the above command with the use the highest version number provided by your distribution, matching the installed version of PHP. Use ```php -v``` to check the installed version. 
+You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
 
 **Note 1**: If your Linux distribution only has module packages for older sub-versions, and you get an error using the command above, try using "7.0" as the version instead of a specific sub-version.
 
