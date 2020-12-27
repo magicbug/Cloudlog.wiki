@@ -2,7 +2,8 @@ This page will guide you through the steps required to install Cloudlog onto a L
 
 ## Prerequisites
 
-* Any modern Linux installation capable of supporting the other prerequisities
+* Any modern Linux installation capable of supporting the other prerequisities.
+* Web server (e.g. Apache >= 2.4)
 * [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
 * [PHP](https://www.php.net) >= 7.0 plus modules:
   * php-curl
