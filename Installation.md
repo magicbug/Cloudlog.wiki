@@ -76,20 +76,30 @@ sudo chmod -R g+rw /var/www/html/uploads/
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
 
 ## 3. Create a SQL Database and User
-This will depend on the LAMP installation you have.
-As an example, if you have installed MariaDB you should start with:
-`sudo mysql_secure_installation`
-to secure a bit your installation [More information in the official documentation](https://mariadb.com/kb/en/mysql_secure_installation/) Then
+
+Cloudlog needs a MySQL database to store application and user settings, along with user data such as logbooks.
+
+The basic steps for creating a blank database are very similar for both MySQL and MariaDB - we'll cover those here - but the specific steps relating to securing your database and server will differ. As with the Apache configuration, those latter steps are outside the scope of this guide but you can refer to [the MariaDB documentation](https://mariadb.com/kb/en/mysql_secure_installation/) or [the MySQL documentation](https://dev.mysql.com/doc/refman/8.0/en/mysql-secure-installation.html) as a starting point.
+
+Let's start by using the `mysql` command to connect as the _root_ user. If your server is already configured for something else then you may have another user configured with the ability to create databases - you can substitute that username if so. Read more about connecting with the `mysql` client in [the MySQL documentation](https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-connecting).
 
 `sudo mysql -u root -p`
 
-`CREATE DATABASE db_name;` db_name of your choice. This will go into the field "Database name" of the Install Wizard
+**Note**: The `mysql` tool has the same name in both the MySQL and MariaDB packages.
 
-`CREATE USER 'user1'@localhost IDENTIFIED BY 'password1';` user1 and password1 of your choice and will go into "username" and "password" of the Install Wizard
+Now issue the following command to create a database for Cloudlog, replacing `db_name` with a name of your choice. Note this name down as you'll need it later for the Cloudlog install wizard.
 
-`GRANT ALL PRIVILEGES ON yourDB.* TO 'user1'@'localhost';`
+```sql
+CREATE DATABASE db_name;
+```
 
-`QUIT`
+Next, create a user and grant it privileges on the Cloudlog database. Creating a new user is optional if you already have a valid non-root user on the MySQL/MariaDB server. Remember to again replace `db_name` with the name you chose previously for the database, `user1` with the name of the user to create and `password1` with a [real, strong password](https://www.lastpass.com/password-generator)! Keep the username and password safe as you'll need these for the Cloudlog install wizard later.
+
+```sql
+CREATE USER 'user1'@localhost IDENTIFIED BY 'password1';
+GRANT ALL PRIVILEGES ON db_name.* TO 'user1'@'localhost';
+QUIT
+```
 
 ## 5. Run the Cloudlog Install Wizard
 
