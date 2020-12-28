@@ -1,12 +1,12 @@
 # Contents
 ## Installation
 * [Installation on Linux server](https://github.com/magicbug/Cloudlog/wiki/Installation)
-    * [Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro) 
+    * [Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
+    * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
 * [Installation on Windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Updating Cloudlog](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
-* [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
 
 ## Usage
 * [[Dashboard]]
