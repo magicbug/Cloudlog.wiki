@@ -1,6 +1,6 @@
 This page will guide you through the steps required to install Cloudlog onto a Linux web server that is using the LAMP stack (that's Linux, Apache, MySQL, and PHP). The specifics of your server setup can be largely up to you as there are various Linux distributions, for example. This guide will focus on [Debian](https://www.debian.org) / [Ubuntu](https://ubuntu.com) so instructions given here may not apply to other distributions.
 
-## Prerequisites
+# Prerequisites
 
 * Any modern Linux installation capable of supporting the other prerequisities.
 * Web server (e.g. Apache >= 2.4)
@@ -12,6 +12,7 @@ This page will guide you through the steps required to install Cloudlog onto a L
   * php-xml
   * php-openssl
 
+# Installation
 ## 1. Prepare LAMP Stack
 
 Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from Linode to set up either [Debian](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-debian-10/) or [Ubuntu LTS](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-18-04/).
@@ -114,7 +115,8 @@ When you have completed the install wizard, do the following:
 
 * If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Cloudlog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
-## 6. Create a Bash Script to Update Cloudlog using Git
+# Post-Install Tasks
+## 1. Create a Bash Script to Update Cloudlog using Git
 
 Create a bash file on the command line with `nano cloudlog.sh`, or your preferred editor.
 
@@ -141,10 +143,10 @@ Allow the bash file to be executed:
 
 You can test it with `./cloudlog.sh`
 
-## 7. Create Cron Jobs to Automate Cloudlog Tasks
+## 2. Create Cron Jobs to Automate Cloudlog Tasks
 You can use cron jobs to automate some of the regular Cloudlog maintenance tasks. See [[Recommended Cron Jobs]] for instructions.
 
-## 8. Set-up Callbook Integration
+## 3. Set-up Callbook Integration
 
 Cloudlog supports two amateur radio callbooks, these being QRZ and HamQTH both setups are similar and require you to edit the `application/config/config.php` file.
 
