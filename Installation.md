@@ -141,25 +141,8 @@ Allow the bash file to be executed:
 
 You can test it with `./cloudlog.sh`
 
-## 7. Create Cronjobs to Automate Cloudlog Tasks
-
-Run `crontab -e`, then place the items below inside the file. 
-
-```bash
-0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
-0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<cloudlog-username-with-clublog-login-details> &>/dev/null
-@weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
-@weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
-0 */1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload/ &>/dev/null
-0 */1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/lotw/lotw_upload &>/dev/null
-```
-
-These periodic tasks complete the following jobs for Cloudlog:
-
-* Update Cloudlog at midnight every day
-* Sync to Clublog every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
-* Update the LoTW active user's database table every week.
-* Downloads the Club Log SCP file.
+## 7. Create Cron Jobs to Automate Cloudlog Tasks
+You can use cron jobs to automate some of the regular Cloudlog maintenance tasks. See [[Recommended Cron Jobs]] for instructions.
 
 ## 8. Set-up Callbook Integration
 
