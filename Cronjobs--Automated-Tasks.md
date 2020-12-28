@@ -4,7 +4,7 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Update the Cloudlog installation every day at midnight
 0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
 
-# Upload QSOs to Clublog (ignore cron job if this integration is not required)
+# Upload QSOs to Club Log (ignore cron job if this integration is not required)
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
 
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
@@ -16,3 +16,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Update Clublog SCP Database File
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
 ```
+
+These jobs complete the following tasks for Cloudlog:
+* Update Cloudlog at midnight every day.
+* Sync to Club Log every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
+* Update the Logbook of the World (LoTW) active users data every week.
+* Update the Club Log SCP file.
