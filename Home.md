@@ -16,7 +16,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
     * [cloudlog.php Config](https://github.com/magicbug/Cloudlog/wiki/Cloudlog.php-Configuration-File)
-    * [Recommended Cronjobs](https://github.com/magicbug/Cloudlog/wiki/Cronjobs---Automated-Tasks)
+    * [[Recommended Cron Jobs]]
 * **Administration**
     * [[Authentication]]
     * [[API]]
