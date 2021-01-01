@@ -12,7 +12,7 @@
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
-    * [[Contest Logging]]
+    * [[Contesting]]
     * [[QSO details]]
 * [[Notes]]
 * [[Analytics]]
