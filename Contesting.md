@@ -1,9 +1,4 @@
-> This feature is still in beta and subject to change and quirks read this page and check the discussions and issues reguarly.
-
-## Quirks
-
-* If you close the window session all the QSOs will be removed and cannot currently be restored.
-* The serial starts with 1 if you leave and come back. Need to be set again before you continue.
+> This feature is still in beta and subject to change and quirks read this page and check the discussions and issues regularly.
 
 ## Exchange Types
 
