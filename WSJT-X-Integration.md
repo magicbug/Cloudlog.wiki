@@ -1,1 +1,1 @@
->> This page needs content on how to use the third party tools that integrate WSJT-X into Cloudlog
+> This page needs content on how to use the third party tools that integrate WSJT-X into Cloudlog
