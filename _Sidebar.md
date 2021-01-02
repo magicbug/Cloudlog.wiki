@@ -42,6 +42,7 @@
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
+* [[WSJT X Integration]]
 * [Third Party Tools](https://github.com/magicbug/Cloudlog/wiki/Third-Party-Tools)
 
 ## Troubleshooting
