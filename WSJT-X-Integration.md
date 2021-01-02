@@ -6,8 +6,10 @@ By default, WSJT-X will save these files in the following folder c:\users\<name>
 
 The plain text log file is named WSJTX.LOG and the ADIF file is named WSJTX_LOG.ADI.
 
+You have a variety of options for integrating WSJT-X with Cloudlog and these are outlined in the following sections.
+
 ## Manual Integration
-At the most basic level of integration, you can grab the ADIF file and upload it into Cloudlog manually.
+At the most basic level of integration, you can grab the ADIF file and upload it into Cloudlog manually from the "ADIF Import/Export" page.
 
 ## ADIFPUSH by M0LTE
 However, M0LTE has written a file watcher program called adifpush which can be found at [https://github.com/M0LTE/adifpush](https://github.com/M0LTE/adifpush). This software requires .Net 2.1. Installation is well described in M0LTE's instructions. You will need a Cloudlog API key (from Cloudlog's ADMIN/API menu). Once installed, this program will monitor your WSJTX_LOG.ADI file for new contacts and upload them into Cloudlog.
