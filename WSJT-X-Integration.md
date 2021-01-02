@@ -12,7 +12,17 @@ You have a variety of options for integrating WSJT-X with Cloudlog and these are
 At the most basic level of integration, you can grab the ADIF file and upload it into Cloudlog manually from the "ADIF Import/Export" page.
 
 ## ADIFPUSH by M0LTE
-However, M0LTE has written a file watcher program called adifpush which can be found at [https://github.com/M0LTE/adifpush](https://github.com/M0LTE/adifpush). This software requires .Net 2.1. Installation is well described in M0LTE's instructions. You will need a Cloudlog API key (from Cloudlog's ADMIN/API menu). Once installed, this program will monitor your WSJTX_LOG.ADI file for new contacts and upload them into Cloudlog.
+M0LTE has written a file watcher program called adifpush which can be found at [https://github.com/M0LTE/adifpush](https://github.com/M0LTE/adifpush). This software requires .Net 2.1. Installation is well described in M0LTE's instructions. You will need a Cloudlog API key (from Cloudlog's ADMIN/API menu). Once installed, this program will monitor your WSJTX_LOG.ADI file for new contacts and upload them into Cloudlog.
+
+## Gridtracker
+[Gridtracker](https://gridtracker.org/) is a popular companion application to WSJT-X and its derivatives. Its main feature is plotting decoded messages on a map but it also offers integrations with a variety of software, Cloudlog included. To set up the integration:
+1. First generate an API key within Cloudlog (with read+write privileges)
+2. Within Gridtracker click the gears icon in the right-hand tool palette to open the settings window
+3. Select the _Logging_ tab
+4. Check the _Log?_ checkbox in the Cloudlog row of the table
+5. Set the Cloudlog URL appropriately. If Cloudlog is running on the same machine as Gridtracker then the default IP of 127.0.0.1 is probably correct, otherwise you will need to change it to point to your Cloudlog server.
+6. Paste the API key that you generated in step 1 into the _API Key_ field underneath the URL
+7. Press the _Test_ button to check that Gridtracker is able to connect to Cloudlog using the API key
 
 ## Do you use JTDX?
 There is a variant of WSJT-X called JTDX available at [https://jtdx.tech/en/](https://jtdx.tech/en/). You can still use either Manual Integration or ADIFPUSH methods if you are a JTDX user, however, you will need to look in a different folder as JTDX saves its files in c:\users\<name>\AppData\Local\JTDX rather than c:\users\<name>\AppData\Local\WSJT-X 
