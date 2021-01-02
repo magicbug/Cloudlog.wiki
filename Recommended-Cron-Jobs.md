@@ -7,6 +7,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
 
+# Upload QSOs to LoTW if certs have been provided every hour.
+0 */1 * * * curl --silent <URL-To-Cloudlog->/index.php/lotw/lotw_upload &>/dev/null
+
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload/> &>/dev/null
 
