@@ -1,3 +1,5 @@
+Global Options are settings that affect Cloudlog whether you're logged in or not and over time will have more options as time goes on.
+
 ## Appearance
 
 Cloudlog has a number of appearance settings that can be changed that allows you to change how things look for all users including those not logged in.
