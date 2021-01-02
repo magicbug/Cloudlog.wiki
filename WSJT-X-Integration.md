@@ -25,7 +25,7 @@ M0LTE has written a file watcher program called adifpush which can be found at [
 7. Press the _Test_ button to check that Gridtracker is able to connect to Cloudlog using the API key
 
 ## Do you use JTDX?
-There is a variant of WSJT-X called JTDX available at [https://jtdx.tech/en/](https://jtdx.tech/en/). You can still use either Manual Integration or ADIFPUSH methods if you are a JTDX user, however, you will need to look in a different folder as JTDX saves its files in c:\users\<name>\AppData\Local\JTDX rather than c:\users\<name>\AppData\Local\WSJT-X 
+There is a variant of WSJT-X called JTDX available at [https://jtdx.tech/en/](https://jtdx.tech/en/). You can still use any of the above methods if you are a JTDX user. However, if you need to locate the log and/or ADIF files then you will need to look in a different folder as JTDX saves its files in c:\users\<name>\AppData\Local\JTDX rather than c:\users\<name>\AppData\Local\WSJT-X 
 
 In this case, you will need to make a small program change to ADIFPUSH if you are using this method. You'll need to edit program.cs to point at the JTDX directory rather than WSJT-X (take a backup copy, just in case!). Search for WSJT-X and you'll find a line containing 
 Environment.SpecialFolder.LocalApplicationData),"WSJT-X","wsjtx_log.adi"
