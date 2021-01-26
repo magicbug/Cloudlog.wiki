@@ -18,6 +18,12 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 # Update Clublog SCP Database File
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
+
+# Update DOK File for autocomplete
+@monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_sota &>/dev/null
+
+# Update SOTA File for autocomplete
+@monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_sota &>/dev/null
 ```
 
 These jobs complete the following tasks for Cloudlog:
@@ -25,3 +31,5 @@ These jobs complete the following tasks for Cloudlog:
 * Sync to Club Log every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
 * Update the Logbook of the World (LoTW) active users data every week.
 * Update the Club Log SCP file.
+* Update the DOK File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
+* Update the SOTA File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
