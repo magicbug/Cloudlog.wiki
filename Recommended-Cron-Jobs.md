@@ -20,7 +20,7 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
 
 # Update DOK File for autocomplete
-@monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_sota &>/dev/null
+@monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_dok &>/dev/null
 
 # Update SOTA File for autocomplete
 @monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_sota &>/dev/null
