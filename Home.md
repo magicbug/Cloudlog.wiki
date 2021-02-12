@@ -59,3 +59,4 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [REST Hardware Interface](https://github.com/magicbug/Cloudlog/wiki/Remote-Interfaces)
 
 ## FAQ (Frequently Asked Questions)
+* ADIF file can't be imported
