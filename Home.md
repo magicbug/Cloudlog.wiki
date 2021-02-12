@@ -57,3 +57,5 @@ Hosting options are available at a small cost where LAMP administration and Clou
 
 ### Future Development
 * [REST Hardware Interface](https://github.com/magicbug/Cloudlog/wiki/Remote-Interfaces)
+
+## FAQ (Frequently Asked Questions)
