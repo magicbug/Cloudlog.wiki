@@ -1,2 +1,2 @@
 In most cases, this is caused by an ADIF-file that do not follow the specifications.
-The file must include the `<EOH>` tag. The import looks for this.
+The file must include the `<EOH>` tag. The tag indicates "end of header", and is placed at the top of the file, after the header text. The import looks for this, and will fail is this does not exist.
