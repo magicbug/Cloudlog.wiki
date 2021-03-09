@@ -3,9 +3,9 @@ Work in progress to try to define some coding standards & rules to make things e
 * **ALL** Code must be commented. (PRs without code comments will not be merged till added)
 * Code is Tabbed 4 Spaces (can be fixed if it's not)
 * Any Javascript where possible must be stored within a separate file within assets/js/sections unless otherwise not suitable.
-* New Controllers must have associated method to match, this must contain ALL features for this item, do not add items to other models.
+* New Controllers must have an associated method to match, this must contain ALL features for this item, do not add items to other models.
 * SQL queries must be limited and designed to be fast as possible this keeps Cloudlog fast as possible
-* Pull Request must be tested.
+* Pull Request must be tested and if they aren't they will be rejected, no time frames given for merging its best efforts only.
 
 ## Global Options
 
