@@ -19,6 +19,10 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[Recommended Cron Jobs]]
 * **Administration**
     * [[Authentication]]
+    * [[Clublog Upload]]
+    * [[Backup]]
+    * [[Update Country Files]]
+* Callsign Dropdown
     * [[API]]
     * [[Station Profiles]]
     * [[QSO Modes]]
@@ -29,9 +33,6 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL]]
     * [[Print Requested QSLs]]
-    * [[Clublog Upload]]
-    * [[Backup]]
-    * [[Update Country Files]]
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
