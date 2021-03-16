@@ -22,7 +22,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[Clublog Upload]]
     * [[Backup]]
     * [[Update Country Files]]
-* Callsign Dropdown
+* **Callsign Dropdown**
     * [[API]]
     * [[Station Profiles]]
     * [[QSO Modes]]
