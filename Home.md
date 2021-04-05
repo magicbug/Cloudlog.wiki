@@ -22,6 +22,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[Clublog Upload]]
     * [[Backup]]
     * [[Update Country Files]]
+    * [[Debug]]
 * **User Dropdown**
     * [[API]]
     * [[Station Profiles]]
