@@ -22,19 +22,22 @@
 
 ## Administration
 * [[Authentication]]
+* [[QSO Modes]]
+* [[Backup]]
+* [[Update Country Files]]
+* [[User Accounts]]
+* [[Global Options]]
+* [[Debug]]
+
+## User Options
 * [[API]]
 * [[Station Profiles]]
 * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
-* [[QSO Modes]]
 * [[ADIF Import / Export]]
 * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
 * [[eQSL]]
 * [[Print Requested QSLs]]
 * [[Clublog Upload]]
-* [[Backup]]
-* [[Update Country Files]]
-* [[User Accounts]]
-* [[Global Options]]
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 * [KML Export](https://github.com/magicbug/Cloudlog/wiki/KML-Files)
 
