@@ -1,4 +1,4 @@
-The QSO Modes pages intents to make you able to configure your modes-selection-list in QSO-Windows. Here you can set modes active to be shown in the list ot inactive to be hidden.
+The QSO Modes pages intents to make you able to configure your modes-selection-list in QSO-Windows. Here you can set modes active to be shown in the list, or inactive to be hidden.
 
 In past-QSO window, all modes actually listed in the [adif specs](https://adif.org/) are shown.
 
