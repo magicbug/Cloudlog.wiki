@@ -5,7 +5,11 @@ The eQSL functions synchronizes your log with the actual state in eQSL.cc. This 
 * You must have provided an eQSL QTH Nickname for each station profile you use, using the station locator on both Cloudlog and eQSL.cc is a useful way to distinguish it.
 
 ## Upload QSOs
-When you select **Upload QSOs** you will be presented a list of QSOs that haven't been sent to the eQSL system, check the list and then press **Upload QSOs** once this is successful the QSO will be marked as sent within the database.
+When you select **Upload QSOs** you will be presented a list of QSOs that haven't been sent to the eQSL system, check the list and then press **Upload QSOs** once this is successful, the QSO will be marked as sent within the database.
+
+### Debugging issues
+
+If you're having problems uploading, you can enable debugging inside Cloudlog by turning it on in `/application/config/config.php` and then checking the log files within `/application/logs`.
 
 ## Importing
 ![Import Screen Shot](https://www.magicbug.co.uk/wp-content/uploads/2020/02/cloudlog_eqsl.png)
@@ -22,4 +26,4 @@ One of the biggest things we heard from users was that eQSLs interface was old a
 
 ## Tools
 
-* _**Mark All QSOs as Sent to eQSL**_ - Use this to mark QSOs as sent to eQSL when you are manually uploading the exported ADIF file (You might need todo this on a fresh install when you have 1000s of QSOs.
+* _**Mark All QSOs as Sent to eQSL**_ - Use this to mark QSOs as sent to eQSL when you are manually uploading the exported ADIF file (You might need to do this on a fresh install when you have 1000s of QSOs.
