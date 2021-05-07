@@ -1,4 +1,4 @@
-Here we will try to add a list of features and changes with the date (not all details will be listed here, look at the commit log for that).
+Here we will try to add a list of features and changes with the date from 2021 and onward (not all details will be listed here, look at the commit log for that).
 * 06 May 2021: User definable columns in the dashboard and the logbook view.
 * 03 May 2021: Added the option to define the Radio Timeout Warning
 * 03 May 2021: Adds Radio Status showing radios active in the last 15mins
