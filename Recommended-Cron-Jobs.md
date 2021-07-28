@@ -2,7 +2,7 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 ```bash
 # Update the Cloudlog installation every day at midnight
-0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
+0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/update_cloudlog.sh"
 
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload/<username-with-clublog-login> &>/dev/null
