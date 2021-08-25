@@ -19,6 +19,7 @@ Directory of all third-party tools that can integrate with Cloudlog.
 ## Tools
 
 * [GridTracker](https://gridtracker.org/) Automatically log and map WSJT modes
+* [cloudlog-adifwatch](https://github.com/illdefined/cloudlog-adifwatch) Watch and automatically upload ADIF log files
 
 ## See Also
 [[WSJT X Integration]]
