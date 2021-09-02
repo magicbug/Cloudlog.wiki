@@ -4,6 +4,10 @@ Clicking the QSO drop-down menu provides two options, Live QSO and Post QSO. Usi
 
 After a callsign is entered, and the next field is selected, Cloudlog will check qrz.com for details of the entered callsign and populate fields automatically with details if they are available.
 
+### Date and time entry
+
+While post-logging a QSO there is a shortcut for entering date and time: You can enter the date as "202109902" and it is automatically re-formatted to be "2021-09-02". Same goes for time. You can enter the time as "1413" and it is re-formatted to "14:13".
+
 ### Frequency entry
 
 Cloudlog expects frequencies to be entered in Hz so 144.300MHz should be entered as 144300000 without a decimal point. 14.200MHz should be entered as 14200000.
