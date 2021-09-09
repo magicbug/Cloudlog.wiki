@@ -62,3 +62,4 @@ Hosting options are available at a small cost where LAMP administration and Clou
 
 ## FAQ (Frequently Asked Questions)
 * [ADIF file can't be imported](ADIF-file-can't-be-imported)
+* [error-Table-'cloudlog.options'-doesn't-exist(error-Table-'cloudlog.options'-doesn't-exist)]
