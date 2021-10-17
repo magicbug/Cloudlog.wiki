@@ -109,6 +109,7 @@ You need to run the install wizard. At this point, please open `<url-to-cloudlog
 
 When you have completed the install wizard, do the following:
 
+* Log in with username m0abc and password demo
 * Create a new admin account (Admin Dropdown) and delete the demo account
 * Update Country Files (Admin Dropdown)
 * Create a station profile (Admin Dropdown) and set it as active
