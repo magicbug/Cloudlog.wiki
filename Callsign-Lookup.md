@@ -38,6 +38,9 @@ In `/application/config/config.php` update the following
 $config['callbook'] = "hamqth";
 $config['hamqth_username'] = "";
 $config['hamqth_password'] = "";
+$config['use_fullname'] = true;
 ```
 
 The username and password are the ones you use to login to hamqth.
+
+**NOTE:** If you want to fetch the full name (first and surname) and store it in your database, set $config['use_fullname'} = true, as displayed above.
