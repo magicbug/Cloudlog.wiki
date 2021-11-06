@@ -43,6 +43,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [[Awards]]
 * [[Search]]
 * [[Label-Printing]]
+' [[Quick Lookup]]
 
 ## Logbook/Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
