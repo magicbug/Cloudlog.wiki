@@ -50,6 +50,7 @@ The following folders need to be writable by PHP:
 * /backup/
 * /updates/
 * /uploads/
+* /images/eqsl_card_images/
 
 ⚠️ **Warning 1**: The following commands assume that you are using the Ubuntu/Debian default _www-data_ webserver group. You should verify this is the case - especially if you are using another distribution - and modify the commands below appropriately if it is something different.
 
@@ -64,6 +65,7 @@ sudo chown -R root:www-data /var/www/html/assets/qslcard/
 sudo chown -R root:www-data /var/www/html/backup/
 sudo chown -R root:www-data /var/www/html/updates/
 sudo chown -R root:www-data /var/www/html/uploads/
+sudo chown -R root:www-data /var/www/html/images/eqsl_card_images/
 ```
 
 Then grant write permissions on these directories to the group:
@@ -73,6 +75,7 @@ sudo chmod -R g+rw /var/www/html/assets/qslcard/
 sudo chmod -R g+rw /var/www/html/backup/
 sudo chmod -R g+rw /var/www/html/updates/
 sudo chmod -R g+rw /var/www/html/uploads/
+sudo chmod -R g+rw /var/www/html/images/eqsl_card_images/
 ```
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
@@ -134,6 +137,7 @@ cd <Full-Path-To-Cloudlog-Folder> && git pull
 #chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/backup/
 #chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/updates/
 #chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/uploads/
+#chown -R root:www-data <Full-Path-To-Cloudlog-Folder>/images/eqsl_card_images/
 ```
 
 The full path should be an absolute path, relative to the root filesystem. Do not enter a relative path here.
