@@ -26,11 +26,11 @@ You must upload the certificate .p12 file, this is exported from TQSL
 
 ## QSO Uploading
 
-Cloudlog builds the TQ8 file based on data you provide with the **Station Profile** area, so if you are operating from a new area, just create the profile and when the script is run to upload to LoTW it will check that the Station Profile has a valid certificate and upload, all on the fly no messing around.
+Cloudlog builds the TQ8 file based on data you provide with the **Station Location** area, so if you are operating from a new area, just create the profile and when the script is run to upload to LoTW it will check that the Station Location has a valid certificate and upload, all on the fly no messing around.
 
 ## Background Processes
 
-Uploading to Logbook of the World is done by firing off the PHP script that reads all the Station Profiles and looks for matches in certificates, its not recommended to run this script in real-time, this adds unnecessary pressure on LoTW's servers so I'd suggest every hour or two.
+Uploading to Logbook of the World is done by firing off the PHP script that reads all the Station Locations and looks for matches in certificates, its not recommended to run this script in real-time, this adds unnecessary pressure on LoTW's servers so I'd suggest every hour or two.
 
 ```bash
 0 */1 * * * curl --silent <URL-To-Cloudlog->/index.php/lotw/lotw_upload &>/dev/null
@@ -45,12 +45,12 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 
 #### United States of America Users
 
-* Station Profile County must be exactly as LoTW would set it for example state **OR** and county **Deschutes**
+* Station Location County must be exactly as LoTW would set it for example state **OR** and county **Deschutes**
 
 ### Canada 
 
-* Canadian Provinces is now supported, make sure you select your province via the state drop-down in the Station Profile area.
+* Canadian Provinces is now supported, make sure you select your province via the state drop-down in the Station Location area.
 
-## Currently not supported station profile fields
+## Currently not supported station location fields
 
 * Parks on the Air
