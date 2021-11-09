@@ -43,7 +43,7 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 
 ## Notes for certain regions
 
-#### United States of America Users
+### United States of America Users
 
 * Station Location County must be exactly as LoTW would set it for example state **OR** and county **Deschutes**
 
