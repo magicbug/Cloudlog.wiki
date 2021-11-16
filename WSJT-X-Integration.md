@@ -24,6 +24,10 @@ M0LTE has written a file watcher program called adifpush which can be found at [
 6. Paste the API key that you generated in step 1 into the _API Key_ field underneath the URL
 7. Press the _Test_ button to check that Gridtracker is able to connect to Cloudlog using the API key
 
+## Python Uploader
+
+Cadair (M7STJ) has written a Python script which connects to WSJT via UDP and uploads ADIF QSO records to Cloudlog: https://gist.github.com/Cadair/1e0a555deac70938b099b60097acde72
+
 ## Do you use JTDX?
 There is a variant of WSJT-X called JTDX available at [https://jtdx.tech/en/](https://jtdx.tech/en/). You can still use any of the above methods if you are a JTDX user. However, if you need to locate the log and/or ADIF files then you will need to look in a different folder as JTDX saves its files in c:\users\<name>\AppData\Local\JTDX rather than c:\users\<name>\AppData\Local\WSJT-X 
 
