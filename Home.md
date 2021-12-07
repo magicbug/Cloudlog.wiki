@@ -23,6 +23,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[Backup]]
     * [[Update Country Files]]
     * [[Debug]]
+    * [[Password Reset]]
 * **User Dropdown**
     * [[API]]
     * [[Station Profiles]]
