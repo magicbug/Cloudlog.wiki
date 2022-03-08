@@ -45,6 +45,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [[Search]]
 * [[Label-Printing]]
 * [[Quick Lookup]]
+* [[QRB Calculator]]
 
 ## Logbook/Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
