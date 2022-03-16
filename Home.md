@@ -35,6 +35,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL]]
     * [[Print Requested QSLs]]
+    * [[SOTA CSV Export]]
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
