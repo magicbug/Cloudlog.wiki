@@ -110,6 +110,8 @@ QUIT
 
 You need to run the install wizard. At this point, please open `<url-to-cloudlog>/install` and follow the guide.
 
+The directory field needs to be empty if you extracted or cloned Cloudlog directly to the web server's root directory (e.g. /var/www/html). If you used a sub directory like /var/www/html/cloudlog you need to set the realtive path /cloudlog in the directory field.
+
 When you have completed the install wizard, do the following:
 
 * Log in with username m0abc and password demo
