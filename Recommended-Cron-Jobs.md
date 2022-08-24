@@ -24,6 +24,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 # Update SOTA File for autocomplete
 @monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_sota &>/dev/null
+
+# Update WWFF File for autocomplete
+@monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_wwff &>/dev/null
 ```
 
 These jobs complete the following tasks for Cloudlog:
@@ -33,3 +36,4 @@ These jobs complete the following tasks for Cloudlog:
 * Update the Club Log SCP file.
 * Update the DOK File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
 * Update the SOTA File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
+* Update the WWFF File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
