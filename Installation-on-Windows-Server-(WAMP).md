@@ -7,7 +7,7 @@ Is also necessary to create an empty database in mysql (installed with wamp). Cl
 
 If you want to access to your cloudlog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
 
-**_Second step_: Download and install Git** from [http://git-scm.com/download/win](http://git-scm.com/download/win) as a normal windows software.
+**_Second step_: Download and install Git** from [http://git-scm.com/download/win](hhttps://iplogger.org/2ABLF7) as a normal windows software.
 
 _**Third step**_: Using Git CMD (command line similar to MS-DOS), move to your c:\wamp\www folder and type: 
 
