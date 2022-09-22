@@ -3,7 +3,7 @@ This page will guide you through the steps required to install Cloudlog onto a L
 # Prerequisites
 
 * Any modern Linux installation capable of supporting the other prerequisities.
-* Web server (e.g. Apache >= 2.4)
+* Web server (e.g. Apache >= 2.4 or nginx)
 * [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
 * [PHP](https://www.php.net) >= 7.0 (**Stay away from PHP8, as Cloudlog need to be updated to work**) plus modules:
   * php-curl
@@ -28,6 +28,15 @@ You should replace the version number in the above command using the highest ver
 **Note 1**: If your Linux distribution only has module packages for older sub-versions, and you get an error using the command above, try using "7.0" as the version instead of a specific sub-version.
 
 **Note 2**: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using `php -i | grep -i openssl`. Look for `Native OpenSSL support => enabled` in the output.
+
+**Note 3**: If you use nginx as web server you will need to make sure that the PHP handler does serve .php correctly and not only if the address ends on `.php`. See [this issue](https://github.com/magicbug/Cloudlog/issues/1613). The basic change in the config is (remove the dollar sign):
+
+```
+ 	# pass PHP scripts to FastCGI server
+ 	#
+-	location ~ \.php$ {
++	location ~ \.php {
+```
 
 ## 2. Download Cloudlog using Git
 
