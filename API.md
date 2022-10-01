@@ -57,8 +57,8 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
     "key": "YOUR_API_KEY",          // API-Key
     "radio": "QO-100 Station",      // Name of the radio (used for assigning received data)
     "frequency": "2400170000",      // Frequency in Hz
-    "frequency_rx": "10489670000",  // Optional Rx frequency in Hz
     "mode": "SSB",                  // Mode
+    "frequency_rx": "10489670000",  // Optional Rx frequency in Hz
     "mode_rx": "SSB",               // Optional Rx mode (not logged)
     "prop_mode": "SAT",             // Optional propagation mode
     "sat_name": "QO-100",           // Optional satellite name
