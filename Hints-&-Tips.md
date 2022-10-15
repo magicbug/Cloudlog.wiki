@@ -17,4 +17,4 @@ Due to legal requirements in China mainland, all websites hosted in China mainla
 
 Another issue is that the default map provider of Cloudlog does not have a license in China mainland. To avoid potential risk, a map provider with map review number like Tianditu/Baidu Map/AutoNavi will become a much better selection.
 
-To change the default provider, you may have to update the value of row `map_tile_server` of table `option` in the database and hard code address in JavaScript file `assets/js/leaflet/leafembed.js`.
+To change the default provider, you may have to update the value of row `map_tile_server` of table `option` in the database
