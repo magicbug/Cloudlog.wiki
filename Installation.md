@@ -56,6 +56,7 @@ During normal operation, Cloudlog will need to write to certain files and direct
 The following folders need to be writable by PHP:
 
 * /application/config/
+* /application/logs/
 * /backup/
 * /updates/
 * /uploads/
@@ -70,6 +71,7 @@ The following folders need to be writable by PHP:
 First, set ownership using:
 ```bash
 sudo chown -R root:www-data /var/www/html/application/config/
+sudo chown -R root:www-data /var/www/html/application/logs/
 sudo chown -R root:www-data /var/www/html/assets/qslcard/
 sudo chown -R root:www-data /var/www/html/backup/
 sudo chown -R root:www-data /var/www/html/updates/
@@ -80,6 +82,7 @@ sudo chown -R root:www-data /var/www/html/images/eqsl_card_images/
 Then grant write permissions on these directories to the group:
 ```bash
 sudo chmod -R g+rw /var/www/html/application/config/
+sudo chmod -R g+rw /var/www/html/application/logs/
 sudo chmod -R g+rw /var/www/html/assets/qslcard/
 sudo chmod -R g+rw /var/www/html/backup/
 sudo chmod -R g+rw /var/www/html/updates/
