@@ -6,6 +6,8 @@ Once this is done if you go to the following URL `http://<website-address>/index
 
 Cloudlog generates a suitable ADIF file which is saved in the /uploads/ folder and then automatically uploaded, your logbook is then marked to say these QSOs have been submitted.
 
+If your Clublog username is your e-mail address, make sure to write the @ as %40 in the URL.
+
 ### Crontab Example
 
 `0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload &>/dev/null`
