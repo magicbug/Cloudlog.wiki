@@ -6,10 +6,10 @@ In the edit screen at the bottom, you will see it requesting
 
 Provide these and save, These details are what you will use to allow Club Log to accept communication from Cloudlog.
 
-Next, you can test it works by going to `<url-to-cloudlog> /index.php/clublog/upload/<The-Cloudlog-Username-You-Just-Added-Logins-To> `you should see a success message if it worked, Cloudlog will need write access to the /uploads folder.
+Next, you can test it works by going to `<url-to-cloudlog> /index.php/clublog/upload/> `you should see a success message if it worked, Cloudlog will need write access to the /uploads folder.
 We recommend you run this as a cronjob
 
-`0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload/<The-Cloudlog-Username-You-Just-Added-Logins-To> &>/dev/null`
+`0 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/clublog/upload/> &>/dev/null`
 
 ## Club Log Real-Time
 Cloudlog supports sending to the Club Log realtime API, due to the design of Cloudlog to run on a web server, you need to setup a cronjob to run every minute or so
