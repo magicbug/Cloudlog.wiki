@@ -27,6 +27,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 # Update WWFF File for autocomplete
 @monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_wwff &>/dev/null
+
+# Update POTA File for autocomplete
+@monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_pota &>/dev/null
 ```
 
 These jobs complete the following tasks for Cloudlog:
