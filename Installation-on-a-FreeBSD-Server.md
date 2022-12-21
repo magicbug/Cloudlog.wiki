@@ -2,25 +2,26 @@ This page will guide you through the steps required to install Cloudlog onto a F
 
 # Prerequisites
 
-* [FreeBSD](https://www.freebsd.org/) >= 12
-* Web server (e.g. Apache >= 2.4)
-* [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
-* [PHP](https://www.php.net) >= 7.0 plus modules:
+* Operating System: [FreeBSD](https://www.freebsd.org/) >= 12
+* Web server: Apache >= 2.4 or Nginx >= 1.20
+* Database: [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
+* [PHP](https://www.php.net) >= 8.0 plus modules:
+  * php-ctype
   * php-curl
   * php-mbstring
   * php-mysql
+  * php-session
   * php-xml
-  * php-openssl
 
 # Installation
-## 1. Prepare FAMP Stack
+## 1. Prepare Server Stack
 
-Installing FreeBSD, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at this guide from HowtoForge to set up a [FAMP stack](https://www.howtoforge.com/install-apache-php-mysql-on-freebsd-12/).
+Installing FreeBSD, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at this guide from HowtoForge to set up a [FAMP stack](https://www.howtoforge.com/install-apache-php-mysql-on-freebsd-12/) or a [FEMP stack](https://www.howtoforge.com/how-to-setup-femp-stack-nginx-mysql-php-on-freebsd-12/). Most steps are also valid voor FreeBSD 13 and PHP-8.
 
-Once you have your FAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
+Once you have your server stack installed, make sure that the required PHP modules are available as not all will be installed by default. Example of installing PHP81 and required modules:
 
 ```bash
-pkg install php74 php74-curl php74-mysqli php74-mbstring php74-xml php74-openssl
+pkg install php81 php81-ctype php81-curl php81-mysqli php81-mbstring php81-session php81-xml
 ```
 
 You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
@@ -34,7 +35,9 @@ The `git clone` command is used to fetch the latest build of Cloudlog from the r
 ```bash
 git clone https://github.com/magicbug/Cloudlog.git [output_directory]
 ```
-Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses /usr/local/www/apache24/data as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /usr/local/www/apache24/data`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration.
+Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). 
+* For an Apache server: If you configured Apache with a site that uses /usr/local/www/apache24/data as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /usr/local/www/apache24/data`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration. 
+* For a Nginx server: If you configured Nginx with a site that uses /usr/local/www/nginx as its root directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /usr/local/www/nginx`. For more information about configureing Nginx, see [Nginx documentation](https://nginx.org/en/docs/),
 
 ## 3. Set Directory Ownership and Permissions
 
@@ -49,7 +52,7 @@ The following folders need to be writable by PHP:
 
 ⚠️ **Warning 1**: The following commands assume that you are using the FreeBSD _www_ webserver group. You should verify this is the case and modify the commands below appropriately if it is something different.
 
-⚠️ **Warning 2**: Replace `/usr/local/www/apache24/data` in the below commands with the appropriate directory if you cloned the Git repository somewhere else in the previous step!
+⚠️ **Warning 2**: Replace `/usr/local/www/apache24/data` in the below commands with the appropriate directory if you cloned the Git repository somewhere else in the previous step or if you are using a Nginx webserver!
 
 **⚠️ Warning 3**: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Cloudlog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
 
@@ -122,13 +125,10 @@ Paste the following into the new file:
 #!/usr/local/bin/bash
 cd <Full-Path-To-Cloudlog-Folder> && git pull
 
-# Uncomment the following lines if you need to restore owner and group after git pull completes
-# This assumes a Debian-style installation using the www-data group.
-# Change the group name if required for your distro.
-#chown -R www:www <Full-Path-To-Cloudlog-Folder>/application/config/
-#chown -R www:www <Full-Path-To-Cloudlog-Folder>/backup/
-#chown -R www:www <Full-Path-To-Cloudlog-Folder>/updates/
-#chown -R www:www <Full-Path-To-Cloudlog-Folder>/uploads/
+chown -R www:www <Full-Path-To-Cloudlog-Folder>/application/config/
+chown -R www:www <Full-Path-To-Cloudlog-Folder>/backup/
+chown -R www:www <Full-Path-To-Cloudlog-Folder>/updates/
+chown -R www:www <Full-Path-To-Cloudlog-Folder>/uploads/
 ```
 
 **Note** This example uses bash as the shell but other shells as csh or tcsh can also be used.
