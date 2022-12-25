@@ -11,7 +11,9 @@ This page will guide you through the steps required to install Cloudlog onto a F
   * php-mbstring
   * php-mysql
   * php-session
+  * php-simplexml
   * php-xml
+  * php-zlib
 
 # Installation
 ## 1. Prepare Server Stack
