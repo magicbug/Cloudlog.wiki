@@ -34,6 +34,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[ADIF Import / Export]]
     * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL]]
+    * [[OQRS (Online Qsl Request System)]]
     * [[Print Requested QSLs]]
     * [[SOTA CSV Export]]
 * [[Dashboard]]
