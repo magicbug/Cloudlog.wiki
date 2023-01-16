@@ -13,7 +13,9 @@ At the most basic level of integration, you can grab the ADIF file and upload it
 
 ## WSJT-X improved plus versions by DG2YCB
 There is a WSJT-X improved version available that is compiled by DG2YCB (part of the WSJT-X dev team) and contains a patch by DF2ET aka @phl0 that integrates Cloudlog logging into the WSJT-X program directly. Be sure to enter only the base URL into the config (i.e. omit trailing slashes or further path specifications like index.php/api/qso). 
+
 If you want to use it under Windows and your Cloudlog is hosted on an SSL-enabled platform (i.e. access via HTTPS) you have to install the OpenSSL libraries for Windows separatey. The version [Win64 OpenSSL v3.0.7 Light](https://slproweb.com/products/Win32OpenSSL.html) should do fine.
+
 The WSJT-X improved versions can be downloaded from [sourceforge](https://sourceforge.net/projects/wsjt-x-improved/files/).
 
 ## ADIFPUSH by M0LTE
