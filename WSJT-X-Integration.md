@@ -11,6 +11,11 @@ You have a variety of options for integrating WSJT-X with Cloudlog and these are
 ## Manual Integration
 At the most basic level of integration, you can grab the ADIF file and upload it into Cloudlog manually from the "ADIF Import/Export" page.
 
+## WSJT-X improved plus versions by DG2YCB
+There is a WSJT-X improved version available that is compiled by DG2YCB (part of the WSJT-X dev team) and contains a patch by DF2ET aka @phl0 that integrates Cloudlog logging into the WSJT-X program directly. Be sure to enter only the base URL into the config (i.e. omit trailing slashes or further path specifications like index.php/api/qso). 
+If you want to use it under Windows and your Cloudlog is hosted on an SSL-enabled platform (i.e. access via HTTPS) you have to install the OpenSSL libraries for Windows separatey. The version [Win64 OpenSSL v3.0.7 Light](https://slproweb.com/products/Win32OpenSSL.html) should do fine.
+The WSJT-X improved versions can be downloaded from [sourceforge](https://sourceforge.net/projects/wsjt-x-improved/files/).
+
 ## ADIFPUSH by M0LTE
 M0LTE has written a file watcher program called adifpush which can be found at [https://github.com/M0LTE/adifpush](https://github.com/M0LTE/adifpush). This software requires .Net 2.1. Installation is well described in M0LTE's instructions. You will need a Cloudlog API key (from Cloudlog's ADMIN/API menu). Once installed, this program will monitor your WSJTX_LOG.ADI file for new contacts and upload them into Cloudlog.
 
