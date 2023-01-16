@@ -18,6 +18,8 @@ If you want to use it under Windows and your Cloudlog is hosted on an SSL-enable
 
 The WSJT-X improved versions can be downloaded from [sourceforge](https://sourceforge.net/projects/wsjt-x-improved/files/).
 
+The relevant details can be found in the `Advanced` tab within the WSJT-X improved configuration. You have to specify the URL, an API key and a station profile number to log to.
+
 ## ADIFPUSH by M0LTE
 M0LTE has written a file watcher program called adifpush which can be found at [https://github.com/M0LTE/adifpush](https://github.com/M0LTE/adifpush). This software requires .Net 2.1. Installation is well described in M0LTE's instructions. You will need a Cloudlog API key (from Cloudlog's ADMIN/API menu). Once installed, this program will monitor your WSJTX_LOG.ADI file for new contacts and upload them into Cloudlog.
 
