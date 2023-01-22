@@ -8,6 +8,7 @@ This page will guide you through the steps required to install Cloudlog onto a F
 * [PHP](https://www.php.net) >= 8.0 plus modules:
   * php-ctype
   * php-curl
+  * php-filter
   * php-mbstring
   * php-mysql
   * php-session
