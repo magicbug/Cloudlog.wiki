@@ -12,6 +12,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [Installation on a Windows Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
     * [Installation on a Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [Installation on a FreeBSD Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-FreeBSD-Server)
+    * [Installation on an OpenBSD Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-an-OpenBSD-Server)
 * [Updating](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
 * **Configuration**
