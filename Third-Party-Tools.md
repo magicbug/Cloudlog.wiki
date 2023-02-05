@@ -7,6 +7,7 @@ Directory of all third-party tools that can integrate with Cloudlog.
 * [CloudlogBashCat](https://github.com/g0wfv/CloudlogBashCat) Rigctl Integration
 * [CloudLogCatQt](https://github.com/myzinsky/CloudLogCatQt) Flrig Integration
 * [ClouglogTCI](https://github.com/anthonydiiorio/CloudlogTCI) ExpertSDR TCI Integration
+* [ClouglogConnect](https://github.com/DL3EL/CloudlogConnect) SparkSDR and FLDigi Integration
 
 ## Satellite Tracking Software Integration
 
