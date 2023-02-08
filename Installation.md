@@ -77,6 +77,7 @@ sudo chown -R root:www-data /var/www/html/backup/
 sudo chown -R root:www-data /var/www/html/updates/
 sudo chown -R root:www-data /var/www/html/uploads/
 sudo chown -R root:www-data /var/www/html/images/eqsl_card_images/
+sudo chown -R root:www-data /var/www/html/assets/json/
 ```
 
 Then grant write permissions on these directories to the group:
@@ -88,6 +89,7 @@ sudo chmod -R g+rw /var/www/html/backup/
 sudo chmod -R g+rw /var/www/html/updates/
 sudo chmod -R g+rw /var/www/html/uploads/
 sudo chmod -R g+rw /var/www/html/images/eqsl_card_images/
+sudo chmod -R g+rw /var/www/html/assets/json/
 ```
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
