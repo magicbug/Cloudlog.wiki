@@ -66,6 +66,19 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 }
 ```
 
+## API/logbook_check_callsign
+
+This allows you to check if a callsign is in the logbook
+
+```javascript
+{
+    "key":"", // Cloudlog API Key
+    "logbook_public_slug":"", // This is the Station Logbook Public Slug
+    "band":"2m", // This is optional if you want to search satellite qsos only set the band as SAT
+    "callsign":""
+}
+```
+
 ## API/statistics
 
 Returns the active profile stats that would show on the dashboard
