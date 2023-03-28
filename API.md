@@ -79,6 +79,19 @@ This allows you to check if a callsign is in the logbook
 }
 ```
 
+## API/logbook_check_grid
+
+This allows you to check if a grid is in the logbook
+
+```javascript
+{
+    "key":"", // Cloudlog API Key
+    "logbook_public_slug":"", // This is the Station Logbook Public Slug
+    "band":"2m", // This is optional if you want to search satellite qsos only set the band as SAT
+    "grid":""
+}
+```
+
 ## API/statistics
 
 Returns the active profile stats that would show on the dashboard
