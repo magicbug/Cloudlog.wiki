@@ -21,7 +21,8 @@ Directory of all third-party tools that can integrate with Cloudlog.
 
 * [GridTracker](https://gridtracker.org/) Automatically log and map WSJT modes
 * [cloudlog-adifwatch](https://github.com/illdefined/cloudlog-adifwatch) Watch and automatically upload ADIF log files
-* [fldigi_log](https://github.com/DL3EL/FLDigi_Log) Watch and automatically upload new entries from FLDigi
+* [fldigi_log](https://github.com/DL3EL/FLDigi_Log) synch qrg & mode and automatically upload new entries from FLDigi
+* [sparksdr_log](https://github.com/DL3EL/SparkSDR_Log) synch qrg & mode and automatically upload new entries from SparkSDR
 
 ## See Also
 [[WSJT X Integration]]
