@@ -31,7 +31,6 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[QSO Modes]]
     * [[Contesting]]
     * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
-    * [[Station Profiles]]
     * [[ADIF Import / Export]]
     * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
     * [[eQSL]]
