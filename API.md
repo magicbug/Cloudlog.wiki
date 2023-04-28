@@ -101,6 +101,10 @@ Returns the active profile stats that would show on the dashboard
 * Years QSOs
 * Total QSOs
 
+For this to work via V2 of Cloudlog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
+
+[https://m0abc.cloudlog.co.uk/index.php/statistics/clPutYourApiKeyHere]
+
 ## Legacy XML Query API
 
 Cloudlog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)
