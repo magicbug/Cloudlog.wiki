@@ -9,11 +9,11 @@ You can automate the ADIF backup and the Notes backup. To do it via CRON, you ne
 0 0 * * * curl --silent https://<URL-To-Cloudlog>/index.php/backup/notes/<APIKEY> &>/dev/null
 ```
 
-If you want to download the backups by a cronjob on a regular basis you can use the following shell script. It initiates the backup and downloads the file afterwards.
+If you want to download the backups by a cronjob on a regular basis you can use the following shell script. It initiates the backup and downloads the file afterwards. Replace <API_KEY> and <CLOUDLOG_URL> with your appropriate values.
 
 ```sh
 #!/bin/sh
-API_KEY="<PI_KEY>"
+API_KEY="<API_KEY>"
 CLOUDLOG_URL="<CLOUDLOG_URL>"
 
 ADIF_BACKUP_FILE=`wget -qO - $CLOUDLOG_URL/index.php/backup/adif/$API_KEY | grep "The backup of your log completed successfully" | sed -e "s#.*/backup/\(logbook_...._.._.._.._.._..\.adi\).*#\1#"`
