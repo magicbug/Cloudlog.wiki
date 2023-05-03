@@ -11,7 +11,7 @@ You can automate the ADIF backup and the Notes backup. To do it via CRON, you ne
 
 If you want to download the backups by a cronjob on a regular basis you can use the following shell script. It initiates the backup and downloads the file afterwards.
 
-```
+```sh
 #!/bin/sh
 API_KEY="<PI_KEY>"
 CLOUDLOG_URL="<CLOUDLOG_URL>"
