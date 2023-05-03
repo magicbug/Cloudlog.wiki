@@ -7,6 +7,7 @@ You can automate the ADIF backup and the Notes backup. To do it via CRON, you ne
 
 # Backup NOTES for user related to API-key, every day at midnight
 0 0 * * * curl --silent https://<URL-To-Cloudlog>/index.php/backup/notes/<APIKEY> &>/dev/null
+```
 
 If you want to download the backups by a cronjob on a regular basis you can use the following shell script. It initiates the backup and downloads the file afterwards.
 
