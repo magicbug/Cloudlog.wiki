@@ -13,7 +13,7 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload &>/dev/null
 
-# Upload QSOs to Eqsl (ignore cron job if this integration is not required)
+# Upload/download QSOs to/from Eqsl (ignore cron job if this integration is not required)
 0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
 
 # Update LOTW Users Database
