@@ -5,16 +5,16 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/cloudlog.sh"
 
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
-0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload &>/dev/null
+3 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/clublog/upload &>/dev/null
 
 # Upload QSOs to LoTW if certs have been provided every hour.
 0 */1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/lotw/lotw_upload &>/dev/null
 
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
-0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload &>/dev/null
+6 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload &>/dev/null
 
 # Upload/download QSOs to/from Eqsl (ignore cron job if this integration is not required)
-0 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
+9 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
 
 # Update LOTW Users Database
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
