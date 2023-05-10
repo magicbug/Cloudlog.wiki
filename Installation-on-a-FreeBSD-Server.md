@@ -49,7 +49,10 @@ During normal operation, Cloudlog will need to write to certain files and direct
 The following folders need to be writable by PHP:
 
 * /application/config/
+* /application/logs/
+* /assets/qslcard/
 * /backup/
+* /images/eqsl_card_images/
 * /updates/
 * /uploads/
 
@@ -65,9 +68,9 @@ sudo chown -R www:www /usr/local/www/apache24/data/application/config/
 sudo chown -R www:www /usr/local/www/apache24/data/application/logs/
 sudo chown -R www:www /usr/local/www/apache24/data/assets/qslcard/
 sudo chown -R www:www /usr/local/www/apache24/data/backup/
+sudo chown -R www:www /usr/local/www/apache24/data/images/eqsl_card_images/
 sudo chown -R www:www /usr/local/www/apache24/data/updates/
 sudo chown -R www:www /usr/local/www/apache24/data/uploads/
-sudo chown -R www:www /usr/local/www/apache24/data/images/eqsl_card_images/
 ```
 
 Then grant write permissions on these directories to the group:
@@ -76,9 +79,9 @@ sudo chmod -R g+rw /usr/local/www/apache24/data/application/config/
 sudo chmod -R g+rw /usr/local/www/apache24/data/application/logs/
 sudo chmod -R g+rw /usr/local/www/apache24/data/assets/qslcard/
 sudo chmod -R g+rw /usr/local/www/apache24/data/backup/
+sudo chmod -R g+rw /usr/local/www/apache24/data/images/eqsl_card_images/
 sudo chmod -R g+rw /usr/local/www/apache24/data/updates/
 sudo chmod -R g+rw /usr/local/www/apache24/data/uploads/
-sudo chmod -R g+rw /usr/local/www/apache24/data/images/eqsl_card_images/
 ```
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
