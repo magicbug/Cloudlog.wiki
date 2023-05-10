@@ -135,10 +135,7 @@ Paste the following into the new file:
 #!/usr/local/bin/bash
 cd <Full-Path-To-Cloudlog-Folder> && git pull
 
-chown -R www:www <Full-Path-To-Cloudlog-Folder>/application/config/
-chown -R www:www <Full-Path-To-Cloudlog-Folder>/backup/
-chown -R www:www <Full-Path-To-Cloudlog-Folder>/updates/
-chown -R www:www <Full-Path-To-Cloudlog-Folder>/uploads/
+chown -R www:www <Full-Path-To-Cloudlog-Folder>
 ```
 
 **Note** This example uses bash as the shell but other shells as csh or tcsh can also be used.
