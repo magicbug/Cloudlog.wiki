@@ -134,5 +134,8 @@ volumes:
 - The scripts described in this page can be downloaded at [iu2frl/CloudlogDocker](https://github.com/iu2frl/CloudlogDocker)
 - Full procedure using Portainer (highly recommended) is also described here [IU2FRL/CloudlogDocker](https://www.iu2frl.it/cloudlog-su-docker-container/)
 
+## Prebuilt image
+A prebuilt image has been published on Docker Hub at [iu2frl/cloudlog](https://hub.docker.com/repository/docker/iu2frl/cloudlog/general) to be pulled and executed on both `arm64` and `amd64` platforms
+
 # Updating the image
 To pull new changes you will need to stop the existing instance, rebuild the Cloudlog image and then execute it again.
