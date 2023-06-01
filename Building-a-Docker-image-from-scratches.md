@@ -2,7 +2,9 @@ Altough this procedure is not fully recommended (as the image is statically buil
 
 These steps are written for a Linux machine but can be easily ported to any system.
 
-Setup using Portainer is also possible and highly recommended (easier maintenance)
+Setup using Portainer is also possible and highly recommended (easier maintenance, see below)
+
+If you already have an existing MySQL server reachable by your network you can directly skip to the `Execute Cloudlog` chapter
 
 # Prerequirements
 ## Docker engine
