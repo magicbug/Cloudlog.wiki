@@ -63,7 +63,12 @@ volumes:
 8. Wait for a confirmation message, if everything was fine you should be able to access `http://address:8083` and access the PhpMyAdmin interface
 
 # Execute Cloudlog
-## Building an image using the provided scripts (recommended)
+Docker containers can be configured in multiple ways, here are three different options:
+- Building a local image
+- Use Portainer
+- Using a prebuilt image
+
+## Building an image using the provided scripts
 ### Build the Cloudlog image
 1. Clone the Cloudlog repository
 2. Move to the `docker` folder
