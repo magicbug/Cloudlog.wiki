@@ -12,7 +12,7 @@ You have a variety of options for integrating WSJT-X with Cloudlog and these are
 At the most basic level of integration, you can grab the ADIF file and upload it into Cloudlog manually from the "ADIF Import/Export" page.
 
 ## Cloudlog Aurora
-Our new application, Cloudlog Aurora, is now available for use. It provides a user-friendly Windows interface that enables seamless communication between WSJT-X and JTDX applications with Cloudlog. Check out [https://aurora.cloudlog.org](https://aurora.cloudlog.org)to learn more.
+Our new application, Cloudlog Aurora, is now available for use. It provides a user-friendly Windows interface that enables seamless communication between WSJT-X and JTDX applications with Cloudlog. Check out [https://aurora.cloudlog.org](https://aurora.cloudlog.org) to learn more.
 
 ## WSJT-X improved plus versions by DG2YCB
 There is a WSJT-X improved version available that is compiled by DG2YCB (part of the WSJT-X dev team) and contains a patch by DF2ET aka @phl0 that integrates Cloudlog logging into the WSJT-X program directly. Be sure to enter only the base URL into the config (i.e. omit trailing slashes or further path specifications like index.php/api/qso). 
