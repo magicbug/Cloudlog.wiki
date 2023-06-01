@@ -5,6 +5,7 @@
     * [[Recommended Cron Jobs]]
 * Installation on a Docker container
   * [Building a Docker image from scratches](https://github.com/magicbug/Cloudlog/wiki/Building-a-Docker-image-from-scratches)
+  * [Using a prebuilt image from Docker Hub](https://github.com/magicbug/Cloudlog/wiki/Use-a-prebuilt-image-from-Docker-Hub)
 * [Installation on Windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Updating Cloudlog](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
