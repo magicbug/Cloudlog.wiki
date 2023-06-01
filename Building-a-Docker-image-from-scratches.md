@@ -62,82 +62,20 @@ volumes:
 
 # Execute Cloudlog
 ## Build the Cloudlog image
-1. Create a new `cloudlog` folder with `mkdir cloudlog` and move to that folder with `cd cloudlog`
-2. Create a `Dockerfile` with `nano Dockerfile`
-3. Paste the following code:
-```Dockerfile
-FROM php:7.4-apache
-RUN touch /usr/local/etc/php/conf.d/uploads.ini \
-&& echo “file_uploads = On” >> /usr/local/etc/php/conf.d/uploads.ini \
-&& echo “memory_limit = 64M” >> /usr/local/etc/php/conf.d/uploads.ini \
-&& echo “upload_max_filesize = 64M” >> /usr/local/etc/php/conf.d/uploads.ini \
-&& echo “post_max_size = 64M” >> /usr/local/etc/php/conf.d/uploads.ini \
-&& echo “max_execution_time = 60” >> /usr/local/etc/php/conf.d/uploads.ini
-RUN apt-get update \
-&& apt-get install -y git curl libxml2-dev libonig-dev
-RUN docker-php-ext-install mysqli
-#RUN docker-php-ext-install curl
-RUN docker-php-ext-install mbstring
-RUN docker-php-ext-install xml
-#RUN docker-php-ext-install openssl
-WORKDIR /var/www/html
-RUN git clone https://github.com/magicbug/Cloudlog.git
-RUN mv ./Cloudlog/* ./ \
-&& rm -rf ./Cloudlog
-RUN chown -R root:www-data ./application/config/ \
-&& chown -R root:www-data ./application/logs/ \
-&& chown -R root:www-data ./assets/qslcard/ \
-&& chown -R root:www-data ./backup/ \
-&& chown -R root:www-data ./updates/ \
-&& chown -R root:www-data ./uploads/ \
-&& chown -R root:www-data ./images/eqsl_card_images/ \
-&& chown -R root:www-data ./assets/json/ \
-&& chmod -R g+rw ./application/config/ \
-&& chmod -R g+rw ./application/logs/ \
-&& chmod -R g+rw ./assets/qslcard/ \
-&& chmod -R g+rw ./backup/ \
-&& chmod -R g+rw ./updates/ \
-&& chmod -R g+rw ./uploads/ \
-&& chmod -R g+rw ./images/eqsl_card_images/ \
-&& chmod -R g+rw ./assets/json/
-```
-4. Save the file with `CTRL+O` and `CTRL+X`
-5. Build the image with `sudo docker build -t cloudlog:latest .`
-6. Wait for a confirmation message
+1. Clone the Cloudlog repository
+2. Move to the `docker` folder
+3. Build the image with `sudo docker build -t cloudlog:latest .`
 
 ## Launch the Cloudlog container
-1. Create a `docker-compose.yml` with `nano docker-compose.yml`
-2. Paste the following code:
-```yaml
-version: ‘3.4’
+1. Make sure you are in the `docker` folder
+2. Execute the stack with `sudo docker-compose up --build -d cloudlog`
+3. Wait for confirmation and then access the interface at `http://address:8086` to complete the setup
 
-services:
-  cloudlog:
-    image: cloudlog
-    container_name: cloudlog
-    volumes:
-      - cloudlog-config:/var/www/html/application/config
-      - cloudlog-backup:/var/www/html/application/backup
-      - cloudlog-uploads:/var/www/html/application/uploads
-    ports:
-      - 8086:80
-    restart: unless-stopped
-
-volumes:
-  cloudlog-config:
-  cloudlog-backup:
-  cloudlog-uploads:
-```
-3. Save changes with `CTRL+O` and `CTRL+X`
-4. Execute the stack with `sudo docker-compose up --build -d cloudlog`
-5. Wait for confirmation and then access the interface at `http://address:8086` to complete the setup
-
-## Download script files
-- The scripts described in this page can be downloaded at [iu2frl/CloudlogDocker](https://github.com/iu2frl/CloudlogDocker)
+## Using Portainer
 - Full procedure using Portainer (highly recommended) is also described here [IU2FRL/CloudlogDocker](https://www.iu2frl.it/cloudlog-su-docker-container/)
 
 ## Prebuilt image
-A prebuilt image has been published on Docker Hub at [iu2frl/cloudlog](https://hub.docker.com/repository/docker/iu2frl/cloudlog/general) to be pulled and executed on both `arm64` and `amd64` platforms
+A prebuilt image has been published on Docker Hub at [2m0sql/cloudlog](https://hub.docker.com/r/2m0sql/cloudlog) to be pulled and executed on both `arm64` and `amd64` platforms
 
 # Updating the image
 To pull new changes you will need to stop the existing instance, rebuild the Cloudlog image and then execute it again.
