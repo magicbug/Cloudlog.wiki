@@ -63,20 +63,21 @@ volumes:
 8. Wait for a confirmation message, if everything was fine you should be able to access `http://address:8083` and access the PhpMyAdmin interface
 
 # Execute Cloudlog
-## Build the Cloudlog image
+## Building an image using the provided scripts (recommended)
+### Build the Cloudlog image
 1. Clone the Cloudlog repository
 2. Move to the `docker` folder
 3. Build the image with `sudo docker build -t cloudlog:latest .`
 
-## Launch the Cloudlog container
+### Launch the Cloudlog container
 1. Make sure you are in the `docker` folder
 2. Execute the stack with `sudo docker-compose up --build -d cloudlog`
 3. Wait for confirmation and then access the interface at `http://address:8086` to complete the setup
 
 ## Using Portainer
-- Full procedure using Portainer (highly recommended) is also described here [IU2FRL/CloudlogDocker](https://www.iu2frl.it/cloudlog-su-docker-container/)
+- Full procedure using Portainer is also described here [IU2FRL/CloudlogDocker](https://www.iu2frl.it/cloudlog-su-docker-container/)
 
-## Prebuilt image
+## Prebuilt images
 A prebuilt image has been published on Docker Hub at [2m0sql/cloudlog](https://hub.docker.com/r/2m0sql/cloudlog) to be pulled and executed on both `arm64` and `amd64` platforms
 
 # Updating the image
