@@ -8,7 +8,7 @@ These third-party tools require API keys which can be generated from _**Admin ->
 
 ## CAT Control
 
-Cloudlog supports pushing radio information just like you would with a desktop operating system this is via a desktop app called [CloudlogCAT](https://github.com/magicbug/CloudlogCAT/releases) This application uses Omni-Rig thus supports most of the radios on the market.
+Cloudlog supports pushing radio information just like you would with a desktop operating system this is via a desktop app called [CloudlogCAT](https://github.com/magicbug/CloudlogCAT/releases/download/1.3.5/CloudlogCAT.zip) This application uses Omni-Rig thus supports most of the radios on the market.
 
 Highly recommend checking the [Third Party Tools](https://github.com/magicbug/Cloudlog/wiki/Third-Party-Tools) page on the wiki for a full list of radio interface applications.
 
