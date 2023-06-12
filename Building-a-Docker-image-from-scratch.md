@@ -64,11 +64,11 @@ volumes:
 
 # Execute Cloudlog
 Docker containers can be configured in multiple ways, here are three different options:
-- Building a local image
-- Use Portainer
-- Using a prebuilt image
+1. Building a local image
+2. Use Portainer
+3. Using a prebuilt image
 
-## Building an image using the provided scripts
+## Option 1: Building an image using the provided scripts
 ### Build the Cloudlog image
 1. Clone the Cloudlog repository
 2. Move to the `docker` folder
@@ -79,10 +79,10 @@ Docker containers can be configured in multiple ways, here are three different o
 2. Execute the stack with `sudo docker-compose up --build -d cloudlog`
 3. Wait for confirmation and then access the interface at `http://address:8086` to complete the setup
 
-## Using Portainer
+## Option 2: Using Portainer
 - Full procedure using Portainer is also described here [IU2FRL/CloudlogDocker](https://www.iu2frl.it/cloudlog-su-docker-container/)
 
-## Prebuilt images
+## Option 3: Prebuilt images
 A prebuilt image has been published on Docker Hub at [2m0sql/cloudlog](https://hub.docker.com/r/2m0sql/cloudlog) to be pulled and executed on both `arm64` and `amd64` platforms
 
 # Updating the image
