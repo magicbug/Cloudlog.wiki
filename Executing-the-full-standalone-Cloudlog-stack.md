@@ -5,7 +5,7 @@ Make sure to provide a strong password on the MySQL environment variables. PhpMy
 ```yaml
 version: '3'
 services:
-  db:
+  cloudlog-mysql:
     image: mysql:latest
     container_name: cloudlog-mysql
     environment:
@@ -20,9 +20,9 @@ services:
     image: phpmyadmin:latest
     container_name: cloudlog-phpmyadmin
     depends_on:
-      - db
+      - cloudlog-mysql
     environment:
-      PMA_HOST: db
+      PMA_HOST: cloudlog-mysql
       PMA_PORT: 3306
       PMA_ARBITRARY: 1
       PMA_USER: root
@@ -35,7 +35,7 @@ services:
     image: 2m0sql/cloudlog:latest
     container_name: cloudlog-main
     depends_on:
-      - db
+      - cloudlog-mysql
     volumes:
       - cloudlog-config:/var/www/html/application/config
       - cloudlog-backup:/var/www/html/application/backup
@@ -51,4 +51,4 @@ volumes:
   cloudlog-uploads:
 ```
 
-Once the configuration has completed, you can proceed with the normal setup, make sure to access PHPmyAdmin first and create a new user and a DB to store Cloudlog data. During the setup procedure you can use `db` as hostname for MySQL
+Once the configuration has completed, you can proceed with the normal setup, make sure to access PHPmyAdmin first and create a new user and a DB to store Cloudlog data. During the setup procedure you can use `cloudlog-mysql` as hostname for MySQL to automatically reach the MySQL instance
