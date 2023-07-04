@@ -70,7 +70,7 @@ Docker containers can be configured in multiple ways, here are three different o
 1. Building a local image
 2. Use Portainer
 3. Using a prebuilt image
-4. Using a [standalone stack](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack)
+4. Using a standalone stack
 
 ## Option 1: Building an image using the provided scripts
 ### Build the Cloudlog image
@@ -88,6 +88,10 @@ Docker containers can be configured in multiple ways, here are three different o
 
 ## Option 3: Prebuilt images
 A prebuilt image has been published on Docker Hub at [2m0sql/cloudlog](https://hub.docker.com/r/2m0sql/cloudlog) to be pulled and executed on both `arm64` and `amd64` platforms
+
+## Option 4: Standalone stack
+
+This procedure applies to any setup, either plain Linux, Windows or Portainer, the Docker compose file can be found [here](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack)
 
 # Updating the image
 To pull new changes you will need to stop the existing instance, rebuild the Cloudlog image and then execute it again.
