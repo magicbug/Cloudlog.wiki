@@ -87,4 +87,4 @@ You should see the terminal downloading some stuff and then returning to the nor
     - DB Name: `cloudlog`
 3. Click on `Install`
 
-## Step 5: Enjoy!
+## Step 4: Enjoy!
