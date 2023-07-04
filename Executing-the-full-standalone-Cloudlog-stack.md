@@ -9,7 +9,7 @@ services:
     image: mysql:latest
     container_name: cloudlog-mysql
     environment:
-      MYSQL_ROOT_PASSWORD: password-segreta
+      MYSQL_ROOT_PASSWORD: password-segreta # <- Use a strong password here
     ports:
       - "3306:3306"
     volumes:
@@ -26,7 +26,7 @@ services:
       PMA_PORT: 3306
       PMA_ARBITRARY: 1
       PMA_USER: root
-      PMA_PASSWORD: password-segreta
+      PMA_PASSWORD: password-segreta # <- Put same strong password here
     restart: unless-stopped
     ports:
       - "8083:80"
