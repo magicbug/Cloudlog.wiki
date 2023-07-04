@@ -38,7 +38,7 @@ services:
       PMA_PORT: 3306
       PMA_USER: cloudlog
       PMA_PASSWORD: cloudlog-pass # <- Put same strong password here
-    restart: none
+    #restart: unless-stopped
     ports:
       - "8083:80"
       
