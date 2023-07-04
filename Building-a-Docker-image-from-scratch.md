@@ -4,7 +4,9 @@ These steps are written for a Linux machine but can be easily ported to any syst
 
 Setup using Portainer is also possible and highly recommended (easier maintenance, see below)
 
-If you already have an existing MySQL server reachable by your network you can directly skip to the `Execute Cloudlog` chapter
+- If you already have an existing MySQL server reachable by your network you can directly skip to the `Execute Cloudlog` chapter
+- If you are a beginner and just want to have the Cloudlog software up and running in few steps please [read here](https://github.com/magicbug/Cloudlog/wiki/Building-a-Docker-image-from-scratch#option-4-standalone-stack-recommended-for-beginners)
+
 
 # Prerequirements
 ## Docker engine
