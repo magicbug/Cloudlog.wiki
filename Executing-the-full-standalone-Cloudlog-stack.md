@@ -18,7 +18,10 @@ services:
     image: mysql:latest
     container_name: cloudlog-mysql
     environment:
-      MYSQL_ROOT_PASSWORD: password-segreta # <- Use a strong password here
+      MYSQL_RANDOM_ROOT_PASSWORD: yes
+      MYSQL_DATABASE: cloudlog
+      MYSQL_USER: cloudlog
+      MYSQL_PASSWORD: cloudlog-pass # <- Insert a strong password here
     #ports:
       #- "3306:3306" # <- Uncomment these lines only if you need to expose the MySQL container to the network
     volumes:
@@ -33,15 +36,14 @@ services:
     environment:
       PMA_HOST: cloudlog-mysql
       PMA_PORT: 3306
-      PMA_ARBITRARY: 1
-      PMA_USER: root
-      PMA_PASSWORD: password-segreta # <- Put same strong password here
-    restart: unless-stopped
+      PMA_USER: cloudlog
+      PMA_PASSWORD: cloudlog-pass # <- Put same strong password here
+    restart: none
     ports:
       - "8083:80"
       
   cloudlog:
-    image: 2m0sql/cloudlog:latest
+    image: iu2frl/cloudlog:latest
     container_name: cloudlog-main
     depends_on:
       - cloudlog-mysql
@@ -62,9 +64,9 @@ volumes:
 
 ### Important notes
 
-- Make sure to provide a strong password on the MySQL environment variables
+- Make sure to provide a strong password in the `docker-compose.yml`
 - PhpMyAdmin should be stopped after the first setup and executed only for debugging purposes
-- MySQL is only accessible from the Docker environment, if you want to expose it please uncomment the `ports:` lines
+- MySQL is only accessible from the Docker environment, if you want to expose it please uncomment the `ports:` lines (not recommended)
 
 ## Step 2: Execute the stack
 
@@ -72,16 +74,7 @@ volumes:
 
 You should see the terminal downloading some stuff and then returning to the normal blinking cursor, if no errors are shown you are good to go!
 
-## Step 3: Create a Cloudlog user
-
-1. Access PhpMyAdmin at `http://ipaddress:8083`
-2. Click on `Users accounts` on the top bar
-3. Click on `Add a new user`
-4. Enter a valid username and password (twice). Make sure to remember these parameters, we will need them later!
-5. Make sure to tick `Create a database with same name and grand all privileges.`
-6. Click `Execute` to proceed
-
-## Step 4: Configure Cloudlog
+## Step 3: Configure Cloudlog
 
 1. Access Cloudlog at `http://ipaddress:8086/install`
 2. Set:
@@ -89,9 +82,9 @@ You should see the terminal downloading some stuff and then returning to the nor
     - Website: _should be set already_
     - Default gridsquare: your QTH locator
     - DB Hostname: `cloudlog-mysql`
-    - DB User: the username you created in step 3
-    - DB Pass: the password you configured in step 3
-    - DB Name: same as username
+    - DB User: `cloudlog`
+    - DB Pass: the password you entered in step 1
+    - DB Name: `cloudlog`
 3. Click on `Install`
 
 ## Step 5: Enjoy!
