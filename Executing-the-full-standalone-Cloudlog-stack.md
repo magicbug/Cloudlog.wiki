@@ -28,7 +28,7 @@ services:
       - cloudlog-dbdata:/var/lib/mysql
     restart: unless-stopped
 
-  phpmyadmin:
+  cloudlog-phpmyadmin:
     image: phpmyadmin:latest
     container_name: cloudlog-phpmyadmin
     depends_on:
@@ -42,7 +42,7 @@ services:
     ports:
       - "8083:80"
       
-  cloudlog:
+  cloudlog-main:
     image: iu2frl/cloudlog:latest
     container_name: cloudlog-main
     depends_on:
