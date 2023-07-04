@@ -43,7 +43,7 @@ services:
       - "8083:80"
       
   cloudlog-main:
-    image: iu2frl/cloudlog:latest
+    image: 2m0sql/cloudlog:latest
     container_name: cloudlog-main
     depends_on:
       - cloudlog-mysql
