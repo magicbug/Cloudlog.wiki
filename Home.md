@@ -12,7 +12,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * Installation on a Docker container
       * [Build image from scratch](https://github.com/magicbug/Cloudlog/wiki/Building-a-Docker-image-from-scratch)
       * [Using prebuild image from the Hub](https://github.com/magicbug/Cloudlog/wiki/Use-a-prebuilt-image-from-Docker-Hub)
-      * [Executing the Cloudlog stack](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack)
+      * [Executing the Cloudlog stack](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack) (best choice)
     * [Installation on a Windows Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
     * [Installation on a Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [Installation on a FreeBSD Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-FreeBSD-Server)
