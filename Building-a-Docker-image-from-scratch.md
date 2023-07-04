@@ -71,7 +71,7 @@ Docker containers can be configured in multiple ways, here are three different o
 ## Option 1: Building an image using the provided scripts
 ### Build the Cloudlog image
 1. Clone the Cloudlog repository
-2. Move to the `docker` folder
+2. Move to the root of the cloned folder
 3. Build the image with `sudo docker build -f ./docker/Dockerfile -t cloudlog:latest .`
 
 ### Launch the Cloudlog container
