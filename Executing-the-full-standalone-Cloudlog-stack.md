@@ -10,8 +10,8 @@ services:
     container_name: cloudlog-mysql
     environment:
       MYSQL_ROOT_PASSWORD: password-segreta # <- Use a strong password here
-    ports:
-      - "3306:3306"
+    #ports:
+      #- "3306:3306" # <- Uncomment these lines only if you need to expose the MySQL container to the network
     volumes:
       - cloudlog-dbdata:/var/lib/mysql
     restart: unless-stopped
