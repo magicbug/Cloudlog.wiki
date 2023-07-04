@@ -70,6 +70,7 @@ Docker containers can be configured in multiple ways, here are three different o
 1. Building a local image
 2. Use Portainer
 3. Using a prebuilt image
+4. Using a [standalone stack](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack)
 
 ## Option 1: Building an image using the provided scripts
 ### Build the Cloudlog image
