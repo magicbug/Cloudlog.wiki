@@ -88,3 +88,40 @@ You should see the terminal downloading some stuff and then returning to the nor
 3. Click on `Install`
 
 ## Step 4: Enjoy!
+
+# Upgrading
+
+When you need to upgrade your Cloudlog installation, it is just needed to stop the stack, pull the new image (which is usually tagged as `latest`) and run the stack again.
+
+## Perform a DB backup
+
+1. Make sure the PhpMyAdmin image is running
+2. Open `http://ipaddress:8083`
+3. Go to the `Export` tab and click the `Export` button
+4. Store the SQL file in a safe place
+
+## Pull latest image
+
+### Using Portainer
+
+I you are using Portainer, you can simply go to `Stack`, select the Cloudlog stack, click on `Editor` and then `Deploy` without touching anything, a dialog should appear asking you if you want to pull the latest images, make sure to enable such option
+
+### Using command line
+
+First we need to move to the folder where we created the `docker-compose.yml` file before
+
+```bash
+cd /path/to/docker-compose.yml
+docker-compose stop
+docker-compose rm -f
+docker-compose pull   
+docker-compose up -d
+```
+
+## Configuration after upgrade
+
+A configuration is needed after the upgrade, open your browser to `http://ipaddress:8086/install` and insert the same data you set the first time, everything should be restored automatically. 
+
+### Restore configuration
+
+If something got lost during the upgrade procedure, open the PhpMyAdmin interface and restore the SQL backup
