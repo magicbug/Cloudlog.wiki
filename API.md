@@ -105,6 +105,33 @@ For this to work via V2 of Cloudlog and public access (i.e. not logged in) you n
 
 [https://m0abc.cloudlog.co.uk/index.php/statistics/clPutYourApiKeyHere](https://m0abc.cloudlog.co.uk/index.php/statistics/clPutYourApiKeyHere)
 
+## API/station_info
+
+Returns information about stations (logbook locations) belonging to the user who has the corresponding API key:
+
+```javascript:
+[
+{
+station_id: "1",
+station_profile_name: "JO30oo / DJ7NT",
+station_gridsquare: "JO30OO",
+station_callsign: "DJ7NT",
+station_active: "1"
+},
+{
+station_id: "2",
+station_profile_name: "JO30oo / DO7INT",
+station_gridsquare: "JO30OO",
+station_callsign: "DO7INT",
+station_active: null
+}
+]
+```
+
+For this to work via V2 of Cloudlog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
+
+[https://m0abc.cloudlog.co.uk/index.php/api/station_info/clPutYourApiKeyHere](https://m0abc.cloudlog.co.uk/index.php/api/station_info/clPutYourApiKeyHere)
+
 ## Legacy XML Query API
 
 Cloudlog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)
