@@ -27,3 +27,9 @@ One of the biggest things we heard from users was that eQSLs interface was old a
 ## Tools
 
 * _**Mark All QSOs as Sent to eQSL**_ - Use this to mark QSOs as sent to eQSL when you are manually uploading the exported ADIF file (You might need to do this on a fresh install when you have 1000s of QSOs.
+
+## Cron Job
+```bash
+# Upload/download QSOs to/from Eqsl (ignore cron job if this integration is not required)
+9 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
+```
