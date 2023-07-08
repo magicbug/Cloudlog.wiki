@@ -19,6 +19,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Update LOTW Users Database
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
 
+# Update LOTW Users Activity every day at 1 am
+0 1 * * * curl --silent https://<URL-To-Cloudlog>/index.php/update/lotw_users &>/dev/null
+
 # Update Clublog SCP Database File
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_clublog_scp &>/dev/null
 
