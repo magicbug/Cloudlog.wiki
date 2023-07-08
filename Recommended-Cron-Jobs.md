@@ -20,6 +20,7 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 @weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
 
 # Update LOTW Users Activity
+# Update only once a week as data is only provided weekly at ~ 1000z Sundays
 10 1 * * 0 curl --silent https://<URL-To-Cloudlog>/index.php/update/lotw_users &>/dev/null
 
 # Update Clublog SCP Database File
