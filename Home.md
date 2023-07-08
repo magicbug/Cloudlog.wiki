@@ -59,6 +59,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/magicbug/Cloudlog/wiki/Setup-Club-Log-Integration)
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
+* [HRDLOG](https://github.com/magicbug/Cloudlog/wiki/hrdlog)
 * [Third Party Tools](https://github.com/magicbug/Cloudlog/wiki/Third-Party-Tools)
 
 ## Developer Information
