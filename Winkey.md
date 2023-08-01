@@ -1,3 +1,6 @@
+
+## Macro Shortcuts
+
 | Shortcut    | Function |
 | -------- | ------- |
 | [MYCALL]  | The Callsign of the Station Location    |
