@@ -7,6 +7,14 @@ Work in progress to try to define some coding standards & rules to make things e
 * SQL queries must be limited and designed to be fast as possible this keeps Cloudlog fast as possible
 * Pull Request must be tested and if they aren't they will be rejected, no time frames given for merging its best efforts only.
 
+## Security guidelines:
+* Never trust userinput. Means: doublecheck posted Variables for scope. e.g.: Page for Logbook-Editing shows only Logbook of logged in User. If you want to edit the book you pass the id of the Log to a function within the controller. the passed ID MUST be checken (if it belongs to the User) before processing
+* All controllers, which modify data and which are invoked only by Users/Admin, MUST check if the User is authorized to call the functions. This is best done at the constructor.
+* All other controllers for visitors MUST check not to leak (protected) data
+* All other controllers, invoked by cron, MUST not disclose any data to the User/cron which invokes the script. e.g.: LotW-Upload invoked by cron MUST not show which QSOs are uploaded
+* Never assume default-values to critical functions.
+
+
 ## Global Options
 
 If you have a feature that requires a global configuration option that is something that is needed for logged in or logged out but isn't for just one user only then this should be placed in the Global 'options' table
