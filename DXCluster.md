@@ -4,6 +4,10 @@ Once you set up the DXCluster-Settings at Admin -> Global Options -> DXCluster y
 
 ## Setup:
 Go (as Admin) to Admin -> Global Options -> DXCluster and fill in the values:
+* "Provider of DXClusterCache": Enter the suggested url there, or - if you want to use your own DXCluster-Cache - you can download/install a copy from [here](https://github.com/int2001/DXClusterAPI)
+* "Maximum Age of spots": The spots will disappear after that minutes.
+* "Show spots which are spotted...": That continent will be preselected for you and your Users at BandMap/BandList
+
 ![Image of DXCluster-Settings](https://github.com/magicbug/Cloudlog/assets/1410708/0fdf0ced-ec4e-444f-9ab8-dd771038d1af)
 
 If you want to use your own DXCluster-Cache you can download/install a copy from [here](https://github.com/int2001/DXClusterAPI)
