@@ -15,6 +15,7 @@
 ## Usage
 * [[Dashboard]]
 * [[Logbook]]
+* [[DXCluster]]
 * [[Logging]]
     * [[Contesting]]
     * [[QSO details]]
