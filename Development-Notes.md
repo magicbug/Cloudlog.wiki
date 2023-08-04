@@ -9,8 +9,8 @@ Work in progress to try to define some coding standards & rules to make things e
 
 ## Contribution:
 * Is always welcome ;)
-* Must be _based_ on the lastest **dev** (`git clone [your fork]`,`git checkout dev`, `git pull`, `git checkout -b my_contribution`)
-* PullRequests must be created _against_ **dev**
+* Must be _based_ on the lastest **dev** (e.g. `git clone [your fork]`,`git checkout dev`, `git pull`, `git checkout -b my_contribution`)
+* PullRequests must be created _against_ **dev** (e.g. `git request-pull my_contribution https://github.com/magicbug/Cloudlog.git dev` - or via the github gui (recommended))
 
 ## Security guidelines:
 * Never trust userinput. Means: doublecheck posted Variables for scope. e.g.: Page for Logbook-Editing shows only Logbook of logged in User. If you want to edit the book you pass the id of the Log to a function within the controller. the passed ID MUST be checken (if it belongs to the User) before processing
