@@ -7,6 +7,11 @@ Work in progress to try to define some coding standards & rules to make things e
 * SQL queries must be limited and designed to be fast as possible this keeps Cloudlog fast as possible
 * Pull Request must be tested and if they aren't they will be rejected, no time frames given for merging its best efforts only.
 
+## Contribution:
+* Is always welcome ;)
+* Must be _based_ on the lastest **dev** (`git clone [your fork]`,`git checkout dev`, `git pull`, `git checkout -b my_contribution`)
+* PullRequests must be created _against_ **dev**
+
 ## Security guidelines:
 * Never trust userinput. Means: doublecheck posted Variables for scope. e.g.: Page for Logbook-Editing shows only Logbook of logged in User. If you want to edit the book you pass the id of the Log to a function within the controller. the passed ID MUST be checken (if it belongs to the User) before processing
 * All controllers, which modify data and which are invoked only by Users/Admin, MUST check if the User is authorized to call the functions. This is best done at the constructor.
