@@ -19,14 +19,18 @@ Happy printing!
 
 ## Label-Printer / Workflow e.g. for Brother-Printers with 38 x 90 Stickers
 
+Printing with a label-printer is sometimes tricky. there are a few things that should be considered.
+
 1. Go to Labels at User-Menu and click "Create Paper-Type". The following dialog will pop-up. Fill it as shown:
 
 ![Screenshot of create-paper](https://github.com/magicbug/Cloudlog/assets/1410708/f7c5c647-723e-4553-9d1a-b42550edc4cc)
 
 2.) Now save that, and Click on "Create Label-Type". Fill in the values as given and select the previous created Paper-Type at Paper-Type
+You'll recognize, that width <-> length are swapped. That's because the Brother-printer sometimes wants portrait-mode instead of landscape-mode. Otherwise it wont print.
 
 ![Screenshot of create-label](https://github.com/magicbug/Cloudlog/assets/1410708/71345685-c587-4217-b736-157b3f59c698)
 
 3.) Save that also. If there are now QSOs for label-printing in the Queue (The QSO has to be marked as "Requested") you can select the label, by ticking the checkbox next to it and print the labels (at the bottom of the label-page)
+There's one more thing: Use your systems printing dialog. Browsers tend to ignore landscape/portrait-settings of the generated PDF.
 
 
