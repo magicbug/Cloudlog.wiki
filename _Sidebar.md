@@ -58,7 +58,7 @@
 
 ## Developer Information
 * [[Development-Notes]]
-* [[API Interface]]
+* [[Legacy-Api-interface----Deprecated!]]
 * [License](https://github.com/magicbug/Cloudlog/blob/master/LICENSE)
 
 ### Future Development
