@@ -13,6 +13,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
 6 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload &>/dev/null
 
+# Upload QSOs to HRD Logbook (ignore cron job if this integration is not required)
+12 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/hrdlog/upload &>/dev/null
+
 # Upload/download QSOs to/from Eqsl (ignore cron job if this integration is not required)
 9 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
 
@@ -41,7 +44,7 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 These jobs complete the following tasks for Cloudlog:
 * Update Cloudlog at midnight every day.
-* Sync to Club Log every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
+* Sync to Club Log, QRZ and HRDLog every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
 * Update the Logbook of the World (LoTW) active users data every week.
 * Update the Club Log SCP file.
 * Update the DOK File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
