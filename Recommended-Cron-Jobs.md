@@ -19,9 +19,6 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 # Upload/download QSOs to/from Eqsl (ignore cron job if this integration is not required)
 9 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
 
-# Update LOTW Users Database
-@weekly curl --silent https://<URL-To-Cloudlog>/index.php/lotw/load_users &>/dev/null
-
 # Update LOTW Users Activity
 # Update only once a week as data is only provided weekly at ~ 1000z Sundays
 10 1 * * 1 curl --silent https://<URL-To-Cloudlog>/index.php/update/lotw_users &>/dev/null
