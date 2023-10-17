@@ -10,7 +10,6 @@ This page will guide you through the steps required to install Cloudlog onto a L
   * php-mbstring
   * php-mysql
   * php-xml
-  * php-openssl
 
 # Installation
 ## 1. Prepare LAMP Stack
