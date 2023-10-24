@@ -11,3 +11,5 @@ Your ADIF file can also be validated in one of the validators found online:
 https://www.rickmurphy.net/adifvalidator.html
 
 http://hamclubs.info/adif-validator/
+
+If your ADIF file contains too many QSOs, and you get a time out, divide your file into smaller files. You can find a program here that is called Adif Divider: http://sp7dqr.pl/en/converters.php
