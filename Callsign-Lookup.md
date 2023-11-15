@@ -29,7 +29,7 @@ The username and password are the ones you use to login to QRZ.<br>
 
 ... sufficient to populate a few fields in the log!  There may, however, be a limit to the number of lookups you can do, although this may apply to the web pages only and not the XML interface (unconfirmed - at the time of writing I'm up to 246 lookups in the last 24 hrs without a subscription!)
 
-# HamQTH (currently not supported - use QRZ.com)
+### HamQTH (currently not supported - use QRZ.com)
 If you want to use HamQTH you need to configure the following items
 
 In `/application/config/config.php` update the following
