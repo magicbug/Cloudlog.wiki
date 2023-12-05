@@ -32,7 +32,7 @@
 * [[Update Country Files]]
 * [[User Accounts]]
 * [[Global Options]]
-    *[[Version Info]]
+    * [[Version Info]]
 * [[Debug]]
 
 ## User Options
