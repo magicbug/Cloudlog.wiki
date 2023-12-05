@@ -30,6 +30,32 @@ The table has the following fields
 * option_value - the options value
 * autoload - this is either "yes" or "no" and will mean the options loaded for everyone or not, things like usernames and passwords shouldn't be autoloaded.
 
+## Version Info Dialog
+
+The Version Info Dialog is triggered only by the database. Data is stored in two datatables
+
+Datatable `options` - Contains basic configuration of the version dialog
+| option_name    | option_value     | autoload     |
+|--------------|--------------|--------------|
+| version_dialog   | release_notes, custom_text, both or disabled   | yes  |
+| version_dialog_header   | Contains the header, can be edited in admin menu   | yes   |
+| version_dialog_text   | Contains the custom text   | yes   |
+
+Datatable `user_options` - Contains the trigger, if `false` dialog will shown to the user. If the user click's "Don't show again" the `option_value` will be overwritten to `true`
+| option_type | option_name | option_key | option_value |
+|----------|----------|----------|----------|
+| version_dialog  | confirmed   | boolean | true or false     |
+
+
+To trigger/overwrite the database for all users remotely (for an update) just use the following three lines in a migration script in the `functiopn up()`. 
+
+```
+// Trigger Version Info Dialog
+$this->db->where('option_type', 'version_dialog');
+$this->db->where('option_name', 'confirmed');
+$this->db->update('user_options', array('option_value' => 'false'));
+```
+
 ## Page Design
 
 * Page functional headings are H2
