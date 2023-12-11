@@ -11,10 +11,10 @@ Tips
 
 ## Batch Uploading
 
-You can run batch uploading to QRZ, this is useful in case of instances where QRZ.com is down or you have edited a QSO these are uploaded with this process. 
+You can run batch uploading to QRZ, this is useful in case of instances where QRZ.com is down or you have edited a QSO these are uploaded with this process. If you have enabled "Realtime-Upload" at Station-Locations, this one isn't needed. If not enabled, please set it to maximum every hour, like in this example:
 
 ```bash
-*/2 * * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/upload/  &>/dev/null
+30 */1 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/upload/  &>/dev/null
 ```
 
 ## Mark QSOs as uploaded
