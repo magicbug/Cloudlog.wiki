@@ -3,10 +3,6 @@
 * [Installation on Linux server](https://github.com/magicbug/Cloudlog/wiki/Installation)
     * [Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [[Recommended Cron Jobs]]
-* Installation on a Docker container
-  * [Building a Docker image from scratch](https://github.com/magicbug/Cloudlog/wiki/Building-a-Docker-image-from-scratch)
-  * [Using a prebuilt image from Docker Hub](https://github.com/magicbug/Cloudlog/wiki/Use-a-prebuilt-image-from-Docker-Hub)
-  * [Executing the Cloudlog stack](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack)
 * [Installation on Windows server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Updating Cloudlog](https://github.com/magicbug/Cloudlog/wiki/Updating)
 * [Hints & Tips](https://github.com/magicbug/Cloudlog/wiki/Hints-&-Tips)
