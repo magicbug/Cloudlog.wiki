@@ -9,10 +9,6 @@ Cloudlog sits on top of a web server, commonly known as [LAMP](https://en.wikipe
 Hosting options are available at a small cost where LAMP administration and Cloudlog updates are managed by the hosting company. 
 * **Install Guides**
     * [Installation on a Linux Server](https://github.com/magicbug/Cloudlog/wiki/Installation)
-    * Installation on a Docker container (experimental)
-      * [Build image from scratch](https://github.com/magicbug/Cloudlog/wiki/Building-a-Docker-image-from-scratch)
-      * [Using prebuild image from the Hub](https://github.com/magicbug/Cloudlog/wiki/Use-a-prebuilt-image-from-Docker-Hub)
-      * [Executing the Cloudlog stack](https://github.com/magicbug/Cloudlog/wiki/Executing-the-full-standalone-Cloudlog-stack) (best choice)
     * [Installation on a Windows Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-Windows-Server-(WAMP))
     * [Installation on a Raspberry Pi with Diet Pi](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [Installation on a FreeBSD Server](https://github.com/magicbug/Cloudlog/wiki/Installation-on-a-FreeBSD-Server)
