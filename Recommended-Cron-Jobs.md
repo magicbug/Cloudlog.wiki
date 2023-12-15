@@ -12,6 +12,9 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
 6 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/upload &>/dev/null
+# Download QSOs from QRZ Logbook (ignore cron job if this integration is not required)
+18 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/qrz/download &>/dev/null
+
 
 # Upload QSOs to HRD Logbook (ignore cron job if this integration is not required)
 12 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/hrdlog/upload &>/dev/null
