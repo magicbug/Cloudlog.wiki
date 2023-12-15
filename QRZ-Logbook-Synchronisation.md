@@ -8,13 +8,15 @@ Tips
 
 * If you don't know your QRZ Logbook API it can be found at [https://logbook.qrz.com/logbook](https://logbook.qrz.com/logbook)
 
+Cloudlog also supports pulling "confirmations" out of QRZ.com since Version 2.6.0.
 
-## Batch Uploading
+## Batch Down-/Uploading
 
-You can run batch uploading to QRZ, this is useful in case of instances where QRZ.com is down or you have edited a QSO these are uploaded with this process. If you have enabled "Realtime-Upload" at Station-Locations, this one isn't needed. If not enabled, please set it to maximum every hour, like in this example:
+You can run batch down-/uploading to QRZ, this is useful in case of instances where QRZ.com is down or you have edited a QSO these are uploaded with this process. If you have enabled "Realtime-Upload" at Station-Locations, the upload-one isn't needed. If not enabled, please set it to:
 
 ```bash
-30 */1 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/upload/  &>/dev/null
+12 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/upload/  &>/dev/null
+18 */6 * * * curl --silent https://<url-and-path-to-cloudlog>/index.php/qrz/download/  &>/dev/null
 ```
 
 ## Mark QSOs as uploaded
