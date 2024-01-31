@@ -9,14 +9,14 @@ Note: In this case the external server is https while the internal cloudlog serv
 
 ### application/config/config.php 
 ```
-# Modify in the provided section for base_url config.php
+// Modify in the provided section for base_url config.php
 if ($_SERVER['REMOTE_ADDR'] == '<proxy ip address>') {
   $config['base_url'] = 'https://<external domain>/cloudlog/';
 } else {
   $config['base_url'] = 'http://<cloudlog server ip address>';
 }
 
-# Modify in the provided section at the end of config.php
+// Modify in the provided section at the end of config.php
 $config['proxy_ips'] = '<proxy ip address>';
 ```
 
