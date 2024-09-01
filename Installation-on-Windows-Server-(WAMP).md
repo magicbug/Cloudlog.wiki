@@ -115,7 +115,7 @@ Web browser will be open automatically showing the wampserver page. In this page
 
 ![image](https://github.com/user-attachments/assets/84605d2b-6d1a-4fb0-87da-7e2c8c2d70cb)
 
-You should login with user "root" and nothing as password. Just clic on "Start Session" and you will be inside MySQL where you have to create an empty database. Clicking on "DataBases", you have to enter a name for your database (your callsign for example):
+You should login with user "root" and nothing as password. **Just clic on "Start Session"** and you will be inside MySQL where you have to create an empty database. Clicking on "DataBases", you have to enter a name for your database (your callsign for example):
 
 ![image](https://github.com/user-attachments/assets/7fe3131b-c964-4482-a6e4-a4bf5e7f6cfe)
 
