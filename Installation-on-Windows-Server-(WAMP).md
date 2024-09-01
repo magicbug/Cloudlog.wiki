@@ -127,6 +127,36 @@ You will see your new empty database created:
 
 ![image](https://github.com/user-attachments/assets/580c9ec4-30cd-4f0a-8414-b4042c6e96a4)
 
+It's also necessary to create the cloudlog default user. Clic on "Privileges":
+
+![image](https://github.com/user-attachments/assets/cbd8f41b-a903-4da6-b1c9-653aaba0fd9f)
+
+Add user account:
+
+![image](https://github.com/user-attachments/assets/c4c97466-b34a-4c39-8749-6a25fc2d3475)
+
+The default user for Cloudlog is User: m0abc and password: demo (password has to be entered two times in "Password" and "Re-type") and clic on "Check all"
+
+![image](https://github.com/user-attachments/assets/9b344336-99d9-4ba3-8831-34498e86ae18)
+
+Scroll down up to "Go" button and clic on it:
+
+![image](https://github.com/user-attachments/assets/3cbdce4c-ef4f-40e9-b219-4802c3511a89)
+
+After that, you can close phpMyAdmin.
+
+Open a new page on the web browser and type "**localhost/cloudlog/install**" and you will see theCloudlog Install page:
+
+![image](https://github.com/user-attachments/assets/3a868f26-6d8b-4d71-9654-9c4478093308)
+
+You just have to enter the DataBase name previously created in MySQL (in my case "ea5wa") and clic on "Install" button:
+
+![image](https://github.com/user-attachments/assets/ef857269-ed00-403c-aeb4-713a1890a51b)
+
+
+
+
+
 
 
 ***
