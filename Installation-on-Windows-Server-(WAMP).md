@@ -145,7 +145,12 @@ Scroll down up to "Go" button and clic on it:
 
 After that, you can close phpMyAdmin.
 
-Open a new page on the web browser and type "**localhost/cloudlog/install**" and you will see theCloudlog Install page:
+***
+
+
+### _**Fifth step**_: Cloudlog Install:
+
+Now, open a new page on your web browser and type "**localhost/cloudlog/install**" and you will see the Cloudlog Install page:
 
 ![image](https://github.com/user-attachments/assets/3a868f26-6d8b-4d71-9654-9c4478093308)
 
@@ -153,18 +158,20 @@ You just have to enter the DataBase name previously created in MySQL (in my case
 
 ![image](https://github.com/user-attachments/assets/ef857269-ed00-403c-aeb4-713a1890a51b)
 
+At the end you are going to have this message, but don't worry...
+
+![image](https://github.com/user-attachments/assets/8f6770a7-c24f-4e34-a7b9-72ab3945d6fd)
+
+Hit on F5 key on your keyboard (to reload the page) and you will see your Login to Cloudlog page. **First time you have to enter with the user "m0abc" and password "demo"**. Clic on "Login ->" button
+
+![image](https://github.com/user-attachments/assets/34e4134d-f813-4eda-8136-c98640eb9830)
+
+And now, you are inside Cloudlog
 
 
 
 
 
-
-***
-
-
-### _**Fifth step**_: Cloudlog Install:
-
-Now, open "localhost/cloudlog/install/" in your web browser to iniciate the cloudlog installation procedure.
 
 
 
