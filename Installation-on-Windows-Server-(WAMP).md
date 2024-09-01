@@ -182,6 +182,9 @@ After the first login with your credentials you can start using Cloudlog, but fi
 * Create a Logbook
 * Create a Station Location (or several... it depends on your activities) and set it as "Active"
 
+![image](https://github.com/user-attachments/assets/285903d9-f2dc-463a-9bde-4a21d6c146ec)
+
+
 When you had finished this steps, you can import your qso's using "ADIF import/export".
 
 
