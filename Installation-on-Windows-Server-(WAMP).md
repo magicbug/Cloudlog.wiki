@@ -32,9 +32,14 @@ You can install Cloudlog on a **windows PC acting as a server** to use it locall
 ![image](https://github.com/user-attachments/assets/28f64be6-bb18-4d45-8b52-70376bde58b2)
 
 
-After WAMP installation, you are going to have a "WAMP" folder in your server hard-drive and inside this one another folder called "WWW" 
+After WAMP installation, you are going to have a "WAMP64" folder in your server hard-drive and inside this one another folder called "WWW" 
 
 ![image](https://github.com/user-attachments/assets/cf641ba5-4185-4e2c-a3fc-535368cb1d88)
+
+
+
+***
+
 
 ### **_Second step_: Download and install Git** from [http://git-scm.com/download/win](hhttps://iplogger.org/2ABLF7) as a normal windows software.
 
@@ -55,6 +60,10 @@ Continue the installation clicking "Next" on every window until the end:
 ![image](https://github.com/user-attachments/assets/8c523d8f-dc22-4c87-aff8-5e234a9cf922)
 
 
+
+***
+
+
 ### _**Third step**_: Using Git CMD (command line similar to MS-DOS) to download Cloudlog code: 
 
 With a Right-clic over the empty space inside www folder, select "Open Git Bash here":
@@ -69,11 +78,15 @@ Type: **git clone https://github.com/magicbug/Cloudlog.git** and hit Enter:
 
 Once it's done, you can close the Git Bash window. 
 
-If everything is ok, you should have a folder named Cloudlog with this route _**C:\wamp\www\cloudlog**_. Inside this folder you should have the cloudlog files and folders cloned from github.
+If everything is ok, you should have a folder named Cloudlog with this route _**C:\wamp64\www\cloudlog**_. Inside this folder you should have the cloudlog files and folders cloned from github.
 
 ![image](https://github.com/user-attachments/assets/bdbb5fa5-b4a7-463c-ada0-9b99ecce790b)
 
 ![image](https://github.com/user-attachments/assets/dfc55c72-abad-4771-8f45-e9866d90d346)
+
+
+
+***
 
 
 ### _**Forth step**_: Create Database and User using MySQL: 
