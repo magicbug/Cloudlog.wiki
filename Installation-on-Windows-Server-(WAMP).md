@@ -1,19 +1,90 @@
 You can install Cloudlog on a **windows PC acting as a server**. I use my remote shack pc that is always running.
 
-**_First step_: Download and Install WAMP:** 
- There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
-After WAMP installation, you are going to have a "WAMP" folder in your server hard-drive and inside this one another folder called "WWW" when there is normally one folder per host. If you only want Cloudlog in your server, you are going to have a folder inside www, I use to name it "Cloudlog". Therefore, if everything is ok, you are going to have a folder named Cloudlog with this route _**C:\wamp\www\cloudlog**_. Inside this folder you will have the cloudlog files and folders (when you finish the second step).
-Is also necessary to create an empty database in mysql (installed with wamp). Cloudlog will use this database to save all the data displayed in the application. Using the WAMP menu, you can access to phpMyAdmin and create that database.
+### **_First step_: Download and Install WAMP:** 
+ There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/). Is basically like another windows software, download the installer and run it.
+
+### WAMP Download:
+
+![image](https://github.com/user-attachments/assets/0f90aec6-a6b1-4170-902c-0a913bdc5182)
+
+![image](https://github.com/user-attachments/assets/39398656-b9ef-41f8-b68b-502c4aa07d34)
+
+![image](https://github.com/user-attachments/assets/54c18939-9acf-4eba-8482-78fca05a284c)
+
+![image](https://github.com/user-attachments/assets/1fe191f6-8238-4b06-81be-6c03ef406c5d)
+
+### WAMP Installation:
+
+![image](https://github.com/user-attachments/assets/ec9ae31b-6699-458d-9d73-975b121540ef)
+
+![image](https://github.com/user-attachments/assets/5e413356-46d4-4c5f-99f3-4c8ad5a9ff42)
+
+![image](https://github.com/user-attachments/assets/23b54ed9-64b4-4e3a-8585-38f9b443c479)
+
+![image](https://github.com/user-attachments/assets/c521c00b-6520-4bcd-a63c-7cbb0e39489e)
+
+![image](https://github.com/user-attachments/assets/eea84888-2c9c-415f-8789-66b249fd5915)
+
+![image](https://github.com/user-attachments/assets/39e055cc-c613-4ebf-8939-94687644fdd4)
+
+![image](https://github.com/user-attachments/assets/dd0ca0ed-5ab3-4899-96f5-12b08f2b8d98)
+
+![image](https://github.com/user-attachments/assets/28f64be6-bb18-4d45-8b52-70376bde58b2)
+
+
+After WAMP installation, you are going to have a "WAMP" folder in your server hard-drive and inside this one another folder called "WWW" 
+
+![image](https://github.com/user-attachments/assets/cf641ba5-4185-4e2c-a3fc-535368cb1d88)
+
+### **_Second step_: Download and install Git** from [http://git-scm.com/download/win](hhttps://iplogger.org/2ABLF7) as a normal windows software.
+
+![image](https://github.com/user-attachments/assets/7fe5e155-2cd5-4cc1-8e89-812e45ec95ea)
+
+![image](https://github.com/user-attachments/assets/0ff45be8-e96e-494d-be57-4e3df83ee333)
+
+![image](https://github.com/user-attachments/assets/ec25f093-64eb-4a79-ae02-5b30e980d5f3)
+
+Running the installer:
+
+![image](https://github.com/user-attachments/assets/7ab769dd-8ce0-4fee-9acd-85658495b58b)
+
+![image](https://github.com/user-attachments/assets/c359d587-7bd6-4a4c-95ea-9ea8d3fcd452)
+
+Continue the installation clicking "Next" on every window until the end:
+
+![image](https://github.com/user-attachments/assets/8c523d8f-dc22-4c87-aff8-5e234a9cf922)
+
+
+### _**Third step**_: Using Git CMD (command line similar to MS-DOS) to download Cloudlog code: 
+
+With a Right-clic over the empty space inside www folder, select "Open Git Bash here":
+
+![image](https://github.com/user-attachments/assets/a17a38f2-04d3-4c14-a289-edf51762272b)
+
+Type: **git clone https://github.com/magicbug/Cloudlog.git** and hit Enter:
+
+![image](https://github.com/user-attachments/assets/8c9e06b5-f2d7-41c2-9e81-6b37e94a4793)
+
+![image](https://github.com/user-attachments/assets/56c4b165-8354-4b48-8364-1c7fb0f5703c)
+
+Once it's done, you can close the Git Bash window. 
+
+If everything is ok, you should have a folder named Cloudlog with this route _**C:\wamp\www\cloudlog**_. Inside this folder you should have the cloudlog files and folders cloned from github.
+
+![image](https://github.com/user-attachments/assets/bdbb5fa5-b4a7-463c-ada0-9b99ecce790b)
+
+![image](https://github.com/user-attachments/assets/dfc55c72-abad-4771-8f45-e9866d90d346)
+
+
+### _**Forth step**_: Create Database and User using MySQL: 
+
+Is also necessary to create an empty database in MySQL (installed with WAMP). Cloudlog will use this database to save all the data displayed in the application. Using the WAMP menu, you can access to phpMyAdmin and create that database.
 
 If you want to access to your cloudlog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
 
-**_Second step_: Download and install Git** from [http://git-scm.com/download/win](hhttps://iplogger.org/2ABLF7) as a normal windows software.
 
-_**Third step**_: Using Git CMD (command line similar to MS-DOS), move to your c:\wamp\www folder and type: 
 
-    git clone https://github.com/magicbug/Cloudlog.git 
 
-Once is done, you are going to have on your wamp\www folder, a Cloudlog subfolder with all the files. 
 
 Now, with your web browser you can complete Cloudlog installation. You need to run the install wizard, opening **your-url-to-cloudlog/install** using the web browser and follow the instructions. Yo have to fill some data, some of them coming from your mysql database creation. When installation is finished, don't forget to remove or rename the INSTALL folder inside Cloudlog
 
@@ -24,3 +95,4 @@ When you have completed the install wizard, you can open your Cloudlog (typing i
 * Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
 
 When you had finished this steps, you can import your qso's using "ADIF import/export".
+***
