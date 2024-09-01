@@ -170,13 +170,19 @@ And now, you are inside Cloudlog
 
 ![image](https://github.com/user-attachments/assets/2798ec5c-6f30-4a32-b975-ffb19db003e8)
 
+Next step is to modify the Administrator user changing the data from m0abc to yours. Save the changes using the lower button.
 
+And then you can Logout and Login again with your callsign and password
 
+![image](https://github.com/user-attachments/assets/5e7053f3-318a-4357-8316-20d54b951405)
 
+After the first login with your credentialsyou can start using Cloudlog, but first:
 
+* Update Country Files
+* Create a Logbook
+* Create a Station Location (or several... it depends on your activities)
 
-
-
+When you had finished this steps, you can import your qso's using "ADIF import/export".
 
 
 
@@ -190,13 +196,4 @@ If you want to access to your cloudlog from everywhere, **out from your local ne
 
 
 
-Now, with your web browser you can complete Cloudlog installation. You need to run the install wizard, opening **your-url-to-cloudlog/install** using the web browser and follow the instructions. Yo have to fill some data, some of them coming from your mysql database creation. When installation is finished, don't forget to remove or rename the INSTALL folder inside Cloudlog
-
-When you have completed the install wizard, you can open your Cloudlog (typing in your web browser **your-ip/cloudlog**) using the demo acount (m0abc/demo) and do the following:
-
-* Create a new admin account (Admin Dropdown) and delete the demo account (m0abc)
-* Update Country Files (Admin Dropdown)
-* Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
-
-When you had finished this steps, you can import your qso's using "ADIF import/export".
 ***
