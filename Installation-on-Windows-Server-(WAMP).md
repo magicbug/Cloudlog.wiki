@@ -168,6 +168,9 @@ Hit on F5 key on your keyboard (to reload the page) and you will see your Login 
 
 And now, you are inside Cloudlog
 
+![image](https://github.com/user-attachments/assets/2798ec5c-6f30-4a32-b975-ffb19db003e8)
+
+
 
 
 
@@ -181,7 +184,7 @@ And now, you are inside Cloudlog
 
 ***
 
-If you want to access to your cloudlog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
+If you want to access to your cloudlog from everywhere, **out from your local network, you need to open port 80 on your router and a fix IP or a Hostname**. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a hostname provider service like no-ip (free) or dyndns (license).  
 
 
 
