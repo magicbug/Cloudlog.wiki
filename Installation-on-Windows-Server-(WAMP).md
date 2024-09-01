@@ -1,7 +1,7 @@
 You can install Cloudlog on a **windows PC acting as a server** to use it locally (on the same computer) or externally from another device. If you are going to use it externally you need to be familiar with TCP/IP, Ports, and everything related with servers (not an easy job). But to be used locally is not complicated, just following these instructions you should do it.
 
 ### **_First step_: Download and Install WAMP:** 
- There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/). Is basically like another windows software, download the installer and run it.
+ There are lots of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/). Is basically like another windows software, download the installer and run it.
 
 ### WAMP Download:
 
