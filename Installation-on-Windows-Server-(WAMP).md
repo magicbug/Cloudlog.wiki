@@ -91,7 +91,13 @@ If everything is ok, you should have a folder named Cloudlog with this route _**
 
 ### _**Forth step**_: Create Database and User using MySQL: 
 
-Is also necessary to create an empty database in MySQL (installed with WAMP). Cloudlog will use this database to save all the data displayed in the application. Using the WAMP menu, you can access to phpMyAdmin and create that database. Clicking with left button on WAMP green icon:
+Is also necessary to create an empty database in MySQL (installed with WAMP). Cloudlog will use this database to save all the data displayed in the application. 
+
+First, run wampserver clicking on the Wampserver64 icon visible on your desktop and you will see this message:
+
+![image](https://github.com/user-attachments/assets/0ff7c7ea-7c8d-4d03-a077-2832a0463f1a)
+
+When this message dissapears, wampserver is already started and running. Using the WAMP menu, you can access to phpMyAdmin and create that database. Clicking with left button on WAMP green icon:
 
 ![image](https://github.com/user-attachments/assets/7542404f-81c4-4e8e-8213-447463c2d797)
 
@@ -116,6 +122,19 @@ You should login with user "root" and nothing as password. Just clic on "Start S
 You will see your new empty database created:
 
 ![image](https://github.com/user-attachments/assets/580c9ec4-30cd-4f0a-8414-b4042c6e96a4)
+
+
+
+***
+
+
+### _**Fifth step**_: Cloudlog Install:
+
+Now, open "localhost/cloudlog/install/" in your web browser to iniciate the cloudlog installation procedure.
+
+
+
+
 
 
 
