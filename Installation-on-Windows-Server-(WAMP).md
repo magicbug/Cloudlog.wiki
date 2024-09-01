@@ -176,11 +176,11 @@ And then you can Logout and Login again with your callsign and password
 
 ![image](https://github.com/user-attachments/assets/5e7053f3-318a-4357-8316-20d54b951405)
 
-After the first login with your credentialsyou can start using Cloudlog, but first:
+After the first login with your credentials you can start using Cloudlog, but first:
 
 * Update Country Files
 * Create a Logbook
-* Create a Station Location (or several... it depends on your activities)
+* Create a Station Location (or several... it depends on your activities) and set it as "Active"
 
 When you had finished this steps, you can import your qso's using "ADIF import/export".
 
