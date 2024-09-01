@@ -184,9 +184,20 @@ After the first login with your credentials you can start using Cloudlog, but fi
 
 ![image](https://github.com/user-attachments/assets/285903d9-f2dc-463a-9bde-4a21d6c146ec)
 
+![image](https://github.com/user-attachments/assets/17adf250-f57f-4794-a4f2-c083deb8b81c)
 
-When you had finished this steps, you can import your qso's using "ADIF import/export".
+![image](https://github.com/user-attachments/assets/58739b8a-bcbf-477f-8e02-e81936bd0d81)
 
+![image](https://github.com/user-attachments/assets/53c5f4b5-a416-4a46-8c9d-070d3df978cb)
+
+![image](https://github.com/user-attachments/assets/a2166127-7896-4933-986b-7ade1af57a27)
+
+![image](https://github.com/user-attachments/assets/aadb3503-4b67-4fef-926f-6e69b291035c)
+
+![image](https://github.com/user-attachments/assets/ccdc04bb-8001-4b45-8bed-8ea4774841ba)
+
+
+When you had finished this steps, with one Station Logbook and at least one Station Location, you can import your qso's using "ADIF import/export".
 
 
 
