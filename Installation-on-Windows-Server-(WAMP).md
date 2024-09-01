@@ -91,7 +91,35 @@ If everything is ok, you should have a folder named Cloudlog with this route _**
 
 ### _**Forth step**_: Create Database and User using MySQL: 
 
-Is also necessary to create an empty database in MySQL (installed with WAMP). Cloudlog will use this database to save all the data displayed in the application. Using the WAMP menu, you can access to phpMyAdmin and create that database.
+Is also necessary to create an empty database in MySQL (installed with WAMP). Cloudlog will use this database to save all the data displayed in the application. Using the WAMP menu, you can access to phpMyAdmin and create that database. Clicking with left button on WAMP green icon:
+
+![image](https://github.com/user-attachments/assets/7542404f-81c4-4e8e-8213-447463c2d797)
+
+Go to "Your VirtualHosts" and clic on "localhost":
+
+![image](https://github.com/user-attachments/assets/aa5c4bc4-434e-400e-871a-3845a2950807)
+
+Web browser will be open automatically showing the wampserver page. In this page, clic on "PhpMyAdmin 5.2.1":
+
+![image](https://github.com/user-attachments/assets/4018443b-3e1b-43fc-af63-155373045448)
+
+![image](https://github.com/user-attachments/assets/84605d2b-6d1a-4fb0-87da-7e2c8c2d70cb)
+
+You should login with user "root" and nothing as password. Just clic on "Start Session" and you will be inside MySQL where you have to create an empty database. Clicking on "DataBases", you have to enter a name for your database (your callsign for example):
+
+![image](https://github.com/user-attachments/assets/7fe3131b-c964-4482-a6e4-a4bf5e7f6cfe)
+
+![image](https://github.com/user-attachments/assets/94524130-30a6-48b8-9255-c09ede1ac1c3)
+
+![image](https://github.com/user-attachments/assets/754a7ac9-d23f-4c47-9713-37749eb5046d)
+
+You will see your new empty database created:
+
+![image](https://github.com/user-attachments/assets/580c9ec4-30cd-4f0a-8414-b4042c6e96a4)
+
+
+
+***
 
 If you want to access to your cloudlog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
 
