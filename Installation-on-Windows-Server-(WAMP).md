@@ -111,7 +111,7 @@ Go to "Your VirtualHosts" and clic on "localhost":
 
 Web browser will be open automatically showing the wampserver page. In this page, clic on "PhpMyAdmin 5.2.1":
 
-![image](https://github.com/user-attachments/assets/4018443b-3e1b-43fc-af63-155373045448)
+![image](https://github.com/user-attachments/assets/b6646acf-0639-448a-8a7e-a79057e48289)
 
 ![image](https://github.com/user-attachments/assets/84605d2b-6d1a-4fb0-87da-7e2c8c2d70cb)
 
