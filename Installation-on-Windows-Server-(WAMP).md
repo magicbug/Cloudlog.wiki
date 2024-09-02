@@ -213,6 +213,12 @@ Everytime you want to get access into your logbook you just have to type "**loca
 
 If you want to access to your cloudlog from everywhere, **out from your local network, you need to open port 80 on your router and a fix IP or a Hostname**. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a hostname provider service like no-ip (free) or dyndns (license).  
 
+Also you need to configure your Apache server to allow access from everywhere... Is not a job for newbies.
+
+If you need this functionality I suggest you to pay 4 pounds/month using the "[Subscription Button](https://www.magicbug.co.uk/cloudlog/#subscription)" on the cloudlog webpage 
+
+https://www.magicbug.co.uk/cloudlog/ 
+
 
 
 
