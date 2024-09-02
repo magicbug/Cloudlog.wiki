@@ -170,7 +170,7 @@ And now, you are inside Cloudlog
 
 ![image](https://github.com/user-attachments/assets/2798ec5c-6f30-4a32-b975-ffb19db003e8)
 
-Next step is to modify the Administrator user changing the data from m0abc to yours. Save the changes using the lower button.
+Next step is to modify the Administrator user changing the data from m0abc to yours. Clic on "m0abc" and then "Account" you are going to see the "General Information" tab. Here you should enter your personal data and save the changes using the lower button "Save Account".
 
 And then you can Logout and Login again with your callsign and password
 
