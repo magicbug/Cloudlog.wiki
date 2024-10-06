@@ -168,22 +168,4 @@ You can use cron jobs to automate some of the regular Cloudlog maintenance tasks
 
 ## 3. Set-up Callbook Integration
 
-Cloudlog supports two amateur radio callbooks, these being QRZ and HamQTH both setups are similar and require you to edit the `application/config/config.php` file.
-
-Make sure your username and password is the password you use to login to either service.
-
-### QRZ
-
-```php
-$config['callbook'] = "qrz";
-$config['qrz_username'] = "";
-$config['qrz_password'] = "";
-```
-### HamQTH
-
-```php
-$config['callbook'] = "hamqth";
-$config['hamqth_username'] = "";
-$config['hamqth_password'] = "";
-```
-You can find more information on callbook integration at [https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+Cloudloug supports either the QRZ or HamQTH for callbook data lookups you can set this up by going to your account settings (Click your callsign top right and then account) under third party logins.
