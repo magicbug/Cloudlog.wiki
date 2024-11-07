@@ -33,7 +33,7 @@
 
 ## User Options
 * [[API]]
-* [[Station Profiles]]
+* [[Station Locations]]
 * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
 * [[ADIF Import / Export]]
 * [Logbook of The World](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
