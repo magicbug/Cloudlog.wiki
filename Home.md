@@ -27,7 +27,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
     * [[Password Reset]]
 * **User Dropdown**
     * [[API]]
-    * [[Station Profiles]]
+    * [[Station Locations]]
     * [[QSO Modes]]
     * [[Contesting]]
     * [Radio Interface](https://github.com/magicbug/Cloudlog/wiki/Radio-Interface)
