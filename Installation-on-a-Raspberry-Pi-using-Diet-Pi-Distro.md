@@ -21,4 +21,4 @@ Whilst we are in this screen it is worth considering an FTP server and NoIP (If 
 ## Installation
 Installation is all automatic. Go and have a cup of tea. Once it has finished  it will invariably ask for a reboot. Do as it says and you’ll have your Webserver, Database and PHP installed (plus everything else you asked for). You can then continue with the usual [linux installation](https://github.com/magicbug/Cloudlog/wiki/Installation).
 
-Note: There is a brief guide on [Alex, g7kse's website](https://g7kse.co.uk/projects/cloudlog-on-your-rpi/)
+Note: There is a brief guide on [Alex, g7kse's website](https://g7kse.co.uk/projects/cloudlog-on-your-rpi/) ERR:404 - not found
