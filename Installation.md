@@ -14,7 +14,7 @@ This page will guide you through the steps required to install Cloudlog onto a L
 # Installation
 ## 1. Prepare LAMP Stack
 
-Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from Linode to set up either [Debian](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-debian-10/) or [Ubuntu LTS](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-18-04/).
+Installing a suitable operating system, database server and web server (LAMP stack) are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from Linode to set up either [Debian](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-debian-10/) or [Ubuntu LTS](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-18-04/).
 
 Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
 
