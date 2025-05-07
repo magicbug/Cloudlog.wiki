@@ -19,7 +19,7 @@ Installing a suitable operating system, database server and web server (LAMP sta
 Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
 
 ```bash
-sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl
+sudo apt-get install php7.4 php7.4-curl php7.4-mysql php7.4-mbstring php7.4-xml php7.4-openssl
 ```
 
 You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
