@@ -138,6 +138,47 @@ For this to work via V2 of Cloudlog and public access (i.e. not logged in) you n
 
 [https://m0abc.cloudlog.co.uk/index.php/api/station_info/clPutYourApiKeyHere](https://m0abc.cloudlog.co.uk/index.php/api/station_info/clPutYourApiKeyHere)
 
+## Recent QSOS
+
+`GET /api/recent_qsos/{public_slug}/{limit}`
+
+* public_slug (required): Public logbook identifier
+* limit (optional): Number of QSOs to return (1-50, default: 10)
+
+### JSON Response Format
+
+```json:
+{
+  "qsos": [
+    {
+      "date": "2024-01-15",
+      "time": "14:30",
+      "callsign": "W1AW",
+      "mode": "SSB",
+      "band": "20M",
+      "rst_sent": "59",
+      "rst_rcvd": "57",
+      "stx_string": "001",
+      "gridsquare": "FN32",
+      "qth": "Newington",
+      "name": "John"
+    }
+  ],
+  "count": 1,
+  "logbook_slug": "my-club-logbook"
+}
+```
+
+### Usage Examples
+
+```json:
+# Get last 10 QSOs (default)
+curl '/api/recent_qsos/club-logbook'
+
+# Get last 5 QSOs
+curl '/api/recent_qsos/club-logbook/5'
+```
+
 ## Legacy XML Query API
 
 Cloudlog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/magicbug/Cloudlog/wiki/Api-interface)
