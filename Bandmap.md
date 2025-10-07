@@ -7,7 +7,7 @@ How to Open the Bandmap:
 2. Select a connected radio.
 3. Click "Open Bandmap" to launch the separate window.
 
-Features:
+### Features:
 
 ### Auto Track:
 
