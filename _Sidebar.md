@@ -15,6 +15,7 @@
 * [[Logging]]
     * [[Contesting]]
     * [[QSO details]]
+    * [[Bandmap]]
 * [[Notes]]
 * [[Analytics]]
 * [[Awards]]
