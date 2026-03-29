@@ -49,6 +49,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [[Quick Lookup]]
 * [QRB Calculator](https://github.com/magicbug/Cloudlog/wiki/QRB-Calculator-(V2-only))
 * [[Themes]]
+* [[Widgets]]
 
 
 ## Logbook/Callbook Integrations
