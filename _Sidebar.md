@@ -43,7 +43,7 @@
 * [[Clublog Upload]]
 * [QRZ Logbook](https://github.com/magicbug/Cloudlog/wiki/QRZ-Logbook-Synchronisation)
 * [KML Export](https://github.com/magicbug/Cloudlog/wiki/KML-Files)
-* [Widgets]
+* [[Widgets]]
 
 ## Logbook / Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
