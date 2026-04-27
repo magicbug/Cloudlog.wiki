@@ -40,6 +40,7 @@ Hosting options are available at a small cost where LAMP administration and Clou
 * [[Dashboard]]
 * [[Logbook]]
 * [[Logging]]
+    * [[SimpleFLE]]
     * [[QSO details]]
 * [[Notes]]
 * [[Analytics]]
