@@ -16,6 +16,7 @@
     * [[Contesting]]
     * [[QSO details]]
     * [[Bandmap]]
+    * [[SimpleFLE]]
 * [[Notes]]
 * [[Analytics]]
 * [[Awards]]
