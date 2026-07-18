@@ -2,8 +2,6 @@
 
 The eQSL functions synchronise your log with the state in eQSL.cc, so Cloudlog can handle your eQSL tasks without you having to keep logging in to eQSL manually.
 
-This page keeps the original workflow and adds the new mapping setup.
-
 ## Basic Setup
 
 ### Legacy setup (still supported)
