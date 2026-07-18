@@ -1,35 +1,134 @@
-The eQSL functions synchronizes your log with the actual state in eQSL.cc. This means Cloudlog can handle all your eQSL tasks without you needing to login.
+# eQSL
+
+The eQSL functions synchronise your log with the state in eQSL.cc, so Cloudlog can handle your eQSL tasks without you having to keep logging in to eQSL manually.
+
+This page keeps the original workflow and adds the new mapping setup.
 
 ## Basic Setup
-* You must have provided your eQSL login details within your user profile; your eQSL.cc username is your callsign for that account.
-* You must have provided an eQSL QTH Nickname for each station profile you use, using the station locator on both Cloudlog and eQSL.cc is a useful way to distinguish it.
+
+### Legacy setup (still supported)
+
+- Add your eQSL login details in your Cloudlog user profile.
+- Add an eQSL QTH nickname in each station profile you use.
+
+### Recommended setup (new)
+
+Use **eQSL > Mappings** and add one mapping per station location.
+
+Each mapping contains:
+
+- station location
+- eQSL username
+- eQSL password
+- eQSL QTH nickname
+- enabled flag
+- preferred download flag
+
+### How Cloudlog decides what to use
+
+1. If at least one active mapping exists, Cloudlog uses mappings first.
+2. If no active mappings exist, Cloudlog falls back to legacy profile fields.
+
+Tip: Keep nickname text exactly the same as eQSL.cc, including spaces and capitals.
 
 ## Upload QSOs
-When you select **Upload QSOs** you will be presented a list of QSOs that haven't been sent to the eQSL system, check the list and then press **Upload QSOs** once this is successful, the QSO will be marked as sent within the database.
+
+When you open **Upload QSOs**, Cloudlog shows QSOs not yet sent to eQSL.
+
+Press **Upload QSOs** and successful records are marked as sent.
+
+### In mapping mode
+
+- Cloudlog uploads using credentials from the mapping.
+- Cloudlog sends the mapping QTH nickname with each QSO.
+
+### In legacy mode
+
+- Cloudlog uploads using user profile eQSL credentials.
+- Cloudlog uses station profile eQSL nickname.
 
 ### Debugging issues
 
-If you're having problems uploading, you can enable debugging inside Cloudlog by turning it on in `/application/config/config.php` and then checking the log files within `/application/logs`.
+If uploads fail, enable debugging in `application/config/config.php` and check logs in `application/logs`.
+
+Also check:
+
+1. Username and password are correct.
+2. Mapping is enabled.
+3. QTH nickname matches eQSL.cc exactly.
 
 ## Importing
-![Import Screen Shot](https://www.magicbug.co.uk/wp-content/uploads/2020/02/cloudlog_eqsl.png)
 
-The import-functionality can work in two different ways:
+Import can work in two ways:
 
-* You can import an exported "inbox-ADIF-file" from eqsl.cc 
-* **Pull eQSL for me** Button this automatically downloads all your latest matches from eQSL and marks them as received in your logbook.
+1. Upload an exported Inbox ADIF file from eQSL.cc.
+2. Pull directly from eQSL (automatic fetch).
+
+### Direct fetch in mapping mode
+
+- Cloudlog fetches confirmations per active mapping.
+- It uses mapping password and mapping QTH nickname.
+
+### Direct fetch in legacy mode
+
+- Cloudlog uses your user profile eQSL password.
+- It uses station profile nickname.
 
 ## View Digital Cards
-One of the biggest things we heard from users was that eQSLs interface was old and dated and all they really wanted todo was quickly see the card reply, this is why when you click on the received arrow in the logbook area it will download the card and cache it locally on your server.
 
-![Animation of how the Cloudlog eQSL card viewer works](https://www.magicbug.co.uk/wp-content/uploads/2020/02/cloudlog_eqsl_card_view.gif)
+Cloudlog lets you open received eQSL cards from the logbook and caches card images locally for faster viewing.
+
+For card image retrieval by station:
+
+1. Cloudlog tries the preferred mapping for that station.
+2. If no mapping is available, it falls back to legacy password.
 
 ## Tools
 
-* _**Mark All QSOs as Sent to eQSL**_ - Use this to mark QSOs as sent to eQSL when you are manually uploading the exported ADIF file (You might need to do this on a fresh install when you have 1000s of QSOs.
+### Mark All QSOs as Sent to eQSL
+
+Use this when you have uploaded ADIF manually outside Cloudlog and want Cloudlog to mark records as sent.
+
+This is helpful on fresh installs with large historical logs.
+
+### Mappings page
+
+Use **eQSL > Mappings** to:
+
+- add a mapping
+- edit a mapping
+- disable a mapping
+- choose preferred mapping for inbox download
+
+Good practice:
+
+1. Keep one active mapping per station identity unless you need more.
+2. Keep one preferred download mapping per station.
 
 ## Cron Job
+
+Example scheduled job:
+
 ```bash
-# Upload/download QSOs to/from Eqsl (ignore cron job if this integration is not required)
+# Upload/download QSOs to/from eQSL
 9 */6 * * * curl --silent https://<URL-To-Cloudlog>/index.php/eqsl/sync &>/dev/null
 ```
+
+Cron behaviour:
+
+1. Uses mapping mode when mappings exist.
+2. Upload runs for active mappings.
+3. Download runs for mappings marked as preferred for download.
+4. Uses legacy mode only if no mappings exist.
+
+## See More
+
+- [LoTW Import & Export Documentation](https://github.com/magicbug/Cloudlog/wiki/LoTW-Import-&-Export-Documentation)
+
+## Quick Troubleshooting Checklist
+
+1. Mapping enabled?
+2. Username and password correct?
+3. QTH nickname exact match with eQSL.cc?
+4. Preferred download flag set where needed?
+5. Still in fallback mode because no active mappings?
