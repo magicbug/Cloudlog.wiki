@@ -40,6 +40,10 @@ Some Cloudlog tasks are best performed on a regular schedule to keep things runn
 
 # Update POTA File for autocomplete
 @monthly curl --silent https://<URL-To-Cloudlog>/index.php/update/update_pota &>/dev/null
+
+# Run enabled plugin cron hooks (ignore if no plugin needs it)
+0 * * * * curl --silent https://<URL-To-Cloudlog>/index.php/plugins/cron &>/dev/null
+
 ```
 
 These jobs complete the following tasks for Cloudlog:
