@@ -1,174 +1,351 @@
-This page will guide you through the steps required to install Cloudlog onto a FreeBSD web server that is using the FAMP stack (that's FreeBSD, Apache, MySQL, and PHP). The installation procedure does also apply for installing Cloudlog in a Jail.
+# Installing Cloudlog on FreeBSD
 
-# Prerequisites
+This page installs Cloudlog on FreeBSD with Apache, MariaDB, and PHP. The same steps work inside a jail.
 
-* Operating System: [FreeBSD](https://www.freebsd.org/) >= 12
-* Web server: Apache >= 2.4 or Nginx >= 1.20
-* Database: [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
-* [PHP](https://www.php.net) >= 8.0 plus modules:
-  * php-ctype
-  * php-curl
-  * php-filter
-  * php-mbstring
-  * php-mysql
-  * php-session
-  * php-simplexml
-  * php-xml
-  * php-zlib
+Use a 64-bit FreeBSD release that still receives packages. Microwave QSOs need a 64-bit system, because the frequencies do not fit in a 32-bit integer.
 
-# Installation
-## 1. Prepare Server Stack
+Cloudlog is developed against PHP 8.5. Install 8.5.12 or later. That release fixes the PHP2Shell issues (CVE-2026-109618 and CVE-2026-109619). FreeBSD's `php85` package tracks that branch. `pkg upgrade` is how later fixes arrive.
 
-Installing FreeBSD, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at this guide from HowtoForge to set up a [FAMP stack](https://www.howtoforge.com/install-apache-php-mysql-on-freebsd-12/) or a [FEMP stack](https://www.howtoforge.com/how-to-setup-femp-stack-nginx-mysql-php-on-freebsd-12/). Most steps are also valid voor FreeBSD 13 and PHP-8.
+If you would prefer someone else to run the server, [magicbug](https://magicbug.co.uk) offer hosted Cloudlog.
 
-Once you have your server stack installed, make sure that the required PHP modules are available as not all will be installed by default. Example of installing PHP81 and required modules:
+The FreeBSD handbook's [network servers chapter](https://docs.freebsd.org/en/books/handbook/network-servers/) is the background for Apache if you have not run it on FreeBSD before. This page only covers what Cloudlog needs on top.
 
-```bash
-pkg install php81 php81-ctype php81-curl php81-mysqli php81-mbstring php81-session php81-xml
+## What you need
+
+* FreeBSD, 64-bit, with `pkg` working (`pkg update`).
+* Apache 2.4 (`apache24`).
+* MariaDB. Pick the newest 11.x server package `pkg search` lists.
+* PHP 8.5 and these extensions: `php85-mysqli`, `php85-curl`, `php85-mbstring`, `php85-xml`, `php85-zip`, `php85-gd`. OpenSSL and JSON are built into `php85`.
+
+`allow_url_fopen` needs to be on. Country files, LoTW user data, and several award lists are fetched that way.
+
+nginx works as well. The PHP location has to accept `/index.php/...`, which is the same requirement as on the Linux installation page. The rest of this page uses Apache.
+
+## 1. Install the packages
+
+```sh
+pkg update
+pkg search mariadb | grep server
+pkg install apache24 mariadb118-server git curl \
+  php85 php85-mysqli php85-curl php85-mbstring php85-xml php85-zip php85-gd
 ```
 
-You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
+Change `mariadb118-server` if the search lists a newer 11.x server package. The client tools come in with the server.
 
-## 2. Download Cloudlog using Git
+Copy the production PHP settings into place and edit `/usr/local/etc/php.ini`:
 
-For ease of installation and updating, it's recommended to acquire the Cloudlog application files using [Git](https://git-scm.com/). If GIT is not yet installed on your system use `pkg install git` to obtain it.
-
-The `git clone` command is used to fetch the latest build of Cloudlog from the repository on [GitHub](https://github.com/magicbug/Cloudlog). This command downloads the application files in their current state on the _master_ branch:
-
-```bash
-git clone https://github.com/magicbug/Cloudlog.git [output_directory]
-```
-Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). 
-* For an Apache server: If you configured Apache with a site that uses /usr/local/www/apache24/data as its DocumentRoot directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /usr/local/www/apache24/data`. Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration. 
-* For a Nginx server: If you configured Nginx with a site that uses /usr/local/www/nginx as its root directory then the command becomes `git clone https://github.com/magicbug/Cloudlog.git /usr/local/www/nginx`. For more information about configureing Nginx, see [Nginx documentation](https://nginx.org/en/docs/),
-
-## 3. Set Directory Ownership and Permissions
-
-During normal operation, Cloudlog will need to write to certain files and directories within the root Cloudlog directory (i.e. where you extracted the files in the previous step). You'll need to set the permissions and ownership on these directories appropriately.
-
-The following folders need to be writable by PHP:
-
-* /application/config/
-* /application/logs/
-* /assets/qslcard/
-* /backup/
-* /images/eqsl_card_images/
-* /updates/
-* /uploads/
-
-⚠️ **Warning 1**: The following commands assume that you are using the FreeBSD _www_ webserver group. You should verify this is the case and modify the commands below appropriately if it is something different.
-
-⚠️ **Warning 2**: Replace `/usr/local/www/apache24/data` in the below commands with the appropriate directory if you cloned the Git repository somewhere else in the previous step or if you are using a Nginx webserver!
-
-**⚠️ Warning 3**: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Cloudlog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
-
-First, set ownership using:
-```bash
-sudo chown -R www:www /usr/local/www/apache24/data/application/config/
-sudo chown -R www:www /usr/local/www/apache24/data/application/logs/
-sudo chown -R www:www /usr/local/www/apache24/data/assets/qslcard/
-sudo chown -R www:www /usr/local/www/apache24/data/backup/
-sudo chown -R www:www /usr/local/www/apache24/data/images/eqsl_card_images/
-sudo chown -R www:www /usr/local/www/apache24/data/updates/
-sudo chown -R www:www /usr/local/www/apache24/data/uploads/
+```sh
+cp /usr/local/etc/php.ini-production /usr/local/etc/php.ini
 ```
 
-Then grant write permissions on these directories to the group:
-```bash
-sudo chmod -R g+rw /usr/local/www/apache24/data/application/config/
-sudo chmod -R g+rw /usr/local/www/apache24/data/application/logs/
-sudo chmod -R g+rw /usr/local/www/apache24/data/assets/qslcard/
-sudo chmod -R g+rw /usr/local/www/apache24/data/backup/
-sudo chmod -R g+rw /usr/local/www/apache24/data/images/eqsl_card_images/
-sudo chmod -R g+rw /usr/local/www/apache24/data/updates/
-sudo chmod -R g+rw /usr/local/www/apache24/data/uploads/
+```ini
+date.timezone = Europe/London
+memory_limit = 256M
+upload_max_filesize = 32M
+post_max_size = 40M
+max_execution_time = 300
+allow_url_fopen = On
 ```
 
-More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
+Use your own timezone. The list is on [php.net](https://www.php.net/manual/en/timezones.php). `post_max_size` needs to be larger than `upload_max_filesize`.
 
-## 4. Create a SQL Database and User
+The extension packages install their own ini files under `/usr/local/etc/php`. Check the command line build:
 
-Cloudlog needs a MySQL database to store application and user settings, along with user data such as logbooks.
+```sh
+php -v
+php -m | grep -iE 'curl|mysqli|mbstring|xml|openssl|zip|gd|json'
+```
 
-The basic steps for creating a blank database are very similar for both MySQL and MariaDB - we'll cover those here - but the specific steps relating to securing your database and server will differ. As with the Apache configuration, those latter steps are outside the scope of this guide but you can refer to [the MariaDB documentation](https://mariadb.com/kb/en/mysql_secure_installation/) or [the MySQL documentation](https://dev.mysql.com/doc/refman/8.0/en/mysql-secure-installation.html) as a starting point.
+`php -v` should report 8.5.12 or later. The Debug page inside Cloudlog is the check that matters, because it shows the copy Apache is using.
 
-Let's start by using the `mysql` command to connect as the _root_ user. If your server is already configured for something else then you may have another user configured with the ability to create databases - you can substitute that username if so. Read more about connecting with the `mysql` client in [the MySQL documentation](https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-connecting).
+## 2. PHP-FPM and Apache
 
-`sudo mysql -u root -p`
+Edit `/usr/local/etc/php-fpm.d/www.conf`. The pool user and group stay `www`. Set the listen socket and uncomment the socket owner lines:
 
-**Note**: The `mysql` tool has the same name in both the MySQL and MariaDB packages.
+```ini
+listen = /var/run/php-fpm.sock
+listen.owner = www
+listen.group = www
+listen.mode = 0660
+```
 
-Now issue the following command to create a database for Cloudlog, replacing `db_name` with a name of your choice. Note this name down as you'll need it later for the Cloudlog install wizard.
+```sh
+php-fpm -t
+```
+
+In `/usr/local/etc/apache24/httpd.conf`, load the proxy modules if they are still commented out:
+
+```apache
+LoadModule proxy_module libexec/apache24/mod_proxy.so
+LoadModule proxy_fcgi_module libexec/apache24/mod_proxy_fcgi.so
+```
+
+Set the directory index:
+
+```apache
+DirectoryIndex index.php index.html
+```
+
+Create `/usr/local/etc/apache24/Includes/cloudlog.conf`:
+
+```apache
+DocumentRoot "/usr/local/www/cloudlog"
+
+<Directory "/usr/local/www/cloudlog">
+    Options FollowSymLinks
+    AllowOverride All
+    Require all granted
+    AcceptPathInfo On
+    DirectoryIndex index.php index.html
+
+    <FilesMatch "\.php$">
+        SetHandler "proxy:unix:/var/run/php-fpm.sock|fcgi://localhost/"
+    </FilesMatch>
+</Directory>
+
+<Directory "/usr/local/www/cloudlog/application">
+    Require all denied
+</Directory>
+<Directory "/usr/local/www/cloudlog/system">
+    Require all denied
+</Directory>
+<Directory "/usr/local/www/cloudlog/backup">
+    Require all denied
+</Directory>
+<Directory "/usr/local/www/cloudlog/updates">
+    Require all denied
+</Directory>
+```
+
+`AcceptPathInfo On` is what lets addresses such as `/index.php/lotw/load_users` reach PHP. Without it, the install wizard and the cron jobs 404.
+
+Comment out or remove any other `DocumentRoot` that still points at `/usr/local/www/apache24/data`, or Apache will ignore this file's document root depending on which one it reads last. On a box that only hosts Cloudlog, setting `DocumentRoot` in `httpd.conf` to `/usr/local/www/cloudlog` and deleting the `DocumentRoot` line above is the simple version.
+
+Enable the services and start them:
+
+```sh
+sysrc apache24_enable=YES
+sysrc php_fpm_enable=YES
+sysrc mysql_enable=YES
+service mysql-server start
+service php_fpm start
+apachectl configtest
+service apache24 start
+```
+
+The rc script name is `php_fpm`. The package name is `php-fpm`. `service php-fpm start` will not find it.
+
+## 3. MariaDB
+
+```sh
+/usr/local/bin/mysql_secure_installation
+```
+
+Take the UNIX socket authentication for root, remove the anonymous users and the test database, and disallow remote root login.
+
+Then connect. After socket authentication, root on the host does not need a password:
+
+```sh
+mysql
+```
 
 ```sql
-CREATE DATABASE db_name;
-```
-
-Next, create a user and grant it privileges on the Cloudlog database. Creating a new user is optional if you already have a valid non-root user on the MySQL/MariaDB server. Remember to again replace `db_name` with the name you chose previously for the database, `user1` with the name of the user to create and `password1` with a [real, strong password](https://www.lastpass.com/password-generator)! Keep the username and password safe as you'll need these for the Cloudlog install wizard later.
-
-```sql
-CREATE USER 'user1'@localhost IDENTIFIED BY 'password1';
-GRANT ALL PRIVILEGES ON db_name.* TO 'user1'@'localhost';
+CREATE DATABASE cloudlog CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'cloudlog'@'localhost' IDENTIFIED BY 'replace-this-with-a-long-password';
+GRANT ALL PRIVILEGES ON cloudlog.* TO 'cloudlog'@'localhost';
+FLUSH PRIVILEGES;
 QUIT
 ```
 
-## 5. Run the Cloudlog Install Wizard
+Stick to letters, numbers, and underscore in the database name. `'cloudlog'@'localhost'` can only connect from this machine.
 
-You need to run the install wizard. At this point, please open `<url-to-cloudlog>/install` and follow the guide.
+## 4. Download Cloudlog and set the folders
 
-When you have completed the install wizard, do the following:
-
-* Create a new admin account (Admin Dropdown) and delete the demo account
-* Update Country Files (Admin Dropdown)
-* Create a station profile (Admin Dropdown) and set it as active
-
-* If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Cloudlog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
-
-# Post-Install Tasks
-## 1. Create a Bash Script to Update Cloudlog using Git
-
-Create a shell script file on the command line with `nano cloudlog.sh`, or your preferred editor.
-
-Paste the following into the new file:
-
-```bash
-#!/usr/local/bin/bash
-cd <Full-Path-To-Cloudlog-Folder> && git pull
-
-chown -R www:www <Full-Path-To-Cloudlog-Folder>
+```sh
+git clone https://github.com/magicbug/Cloudlog.git /usr/local/www/cloudlog
 ```
 
-**Note** This example uses bash as the shell but other shells as csh or tcsh can also be used.
+That checks out `master`, which is the branch to run.
 
-The full path should be an absolute path, relative to the root filesystem. Do not enter a relative path here.
+PHP runs as `www`. These folders have to be writable by that group:
 
-Allow the shell script file to be executed:
+* `application/config/` (the installer writes the config files here)
+* `application/logs/`
+* `application/cache/`
+* `application/plugins/`
+* `backup/`
+* `updates/`
+* `uploads/`
+* `images/eqsl_card_images/`
+* `assets/qslcard/`
+* `assets/json/`
+* `assets/sstvimages/`
 
-`chmod +x cloudlog.sh`
+**Warning:** this gets Cloudlog running. `application/config` will contain the database password, and `backup` will contain a copy of the log. The Apache blocks above stop visitors downloading them. Review the permissions once the site is up.
 
-You can test it with `./cloudlog.sh`
+```sh
+CLOUDLOG=/usr/local/www/cloudlog
+chown -R root:www "$CLOUDLOG"
 
-## 2. Create Cron Jobs to Automate Cloudlog Tasks
-You can use cron jobs to automate some of the regular Cloudlog maintenance tasks. See [[Recommended Cron Jobs]] for instructions.
-
-## 3. Set-up Callbook Integration
-
-Cloudlog supports two amateur radio callbooks, these being QRZ and HamQTH both setups are similar and require you to edit the `application/config/config.php` file.
-
-Make sure your username and password is the password you use to login to either service.
-
-### QRZ
-
-```php
-$config['callbook'] = "qrz";
-$config['qrz_username'] = "";
-$config['qrz_password'] = "";
+for dir in \
+  application/config \
+  application/logs \
+  application/cache \
+  application/plugins \
+  backup \
+  updates \
+  uploads \
+  images/eqsl_card_images \
+  assets/qslcard \
+  assets/json \
+  assets/sstvimages
+do
+  mkdir -p "$CLOUDLOG/$dir"
+  chown -R root:www "$CLOUDLOG/$dir"
+  chmod -R g+rwX "$CLOUDLOG/$dir"
+done
 ```
-### HamQTH
 
-```php
-$config['callbook'] = "hamqth";
-$config['hamqth_username'] = "";
-$config['hamqth_password'] = "";
+If your web server user is not `www`, change the group in that loop. `ps aux | grep httpd` shows it.
+
+## 5. Run the install wizard
+
+Open `http://<server>/install`.
+
+* **Directory:** leave this empty. This guide sets the document root to the Cloudlog folder.
+* **Website URL:** the address you use in the browser. Use `https://` when a certificate is already in place.
+* **Default gridsquare:** your locator, for example `IO91JS`.
+* **Hostname:** `localhost`
+* **Username, password, database name:** the values from section 3.
+
+The wizard writes `application/config/database.php` and `application/config/config.php`, loads the database, tries to pull the country file, and then deletes the `install` folder. If that folder is still there:
+
+```sh
+rm -rf /usr/local/www/cloudlog/install
 ```
-You can find more information on callbook integration at [https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup](https://github.com/magicbug/Cloudlog/wiki/Callsign-Lookup)
+
+The wizard marks the two config files world writable. Put them back:
+
+```sh
+chown root:www /usr/local/www/cloudlog/application/config/config.php \
+               /usr/local/www/cloudlog/application/config/database.php
+chmod 640 /usr/local/www/cloudlog/application/config/config.php \
+          /usr/local/www/cloudlog/application/config/database.php
+```
+
+If the wizard says the config folder is not writable, the `www` group write bits are missing, or PHP-FPM is not running as `www`. The wizard mentions `chmod 777`. You do not need that.
+
+Hiding `index.php` is optional. Copy `.htaccess.sample` to `.htaccess` and set `$config['index_page'] = '';` in `application/config/config.php`. The cron jobs below keep `index.php` in the address, so they work either way. `AllowOverride All` is already in the directory block.
+
+## 6. First login
+
+Log in with username `m0abc` and password `demo`.
+
+Then:
+
+1. Admin menu, User Accounts: create yourself as an Administrator, log in as that user, and delete `m0abc`.
+2. Admin menu, Update Country Files. The dashboard warns when the country list is empty.
+3. Callsign menu (top right), Station Locations: create a station location and set it active.
+4. Callsign menu, Station Logbooks: create a logbook and attach the station location.
+5. Admin menu, Debug Information: confirm PHP is 8.5.12 or later, the modules are installed, and `backup`, `updates`, and `uploads` are writable.
+
+Callsign menu, Account, third party logins, for QRZ or HamQTH lookups. Uploading QSOs uses the station location: the QRZ logbook API key, Club Log with Upload to Clublog set to Yes (Club Log wants an email address), the HRDLog username and code, eQSL mappings, or a LoTW certificate. The Linux installation page spells those out the same way.
+
+Database migrations run when a page loads. After a `git pull`, open the site once.
+
+## 7. Updates and cron
+
+Save this as `/usr/local/sbin/cloudlog.sh`. FreeBSD's `/bin/sh` is enough. Cron's default path does not include `/usr/local/bin`, so the script and the jobs below use full paths.
+
+```sh
+#!/bin/sh
+CLOUDLOG=/usr/local/www/cloudlog
+URL=https://cloudlog.example.com
+
+cd "$CLOUDLOG" || exit 1
+/usr/local/bin/git pull
+
+for dir in \
+  application/config \
+  application/logs \
+  application/cache \
+  application/plugins \
+  backup \
+  updates \
+  uploads \
+  images/eqsl_card_images \
+  assets/qslcard \
+  assets/json \
+  assets/sstvimages
+do
+  mkdir -p "$CLOUDLOG/$dir"
+  chown -R root:www "$CLOUDLOG/$dir"
+  chmod -R g+rwX "$CLOUDLOG/$dir"
+done
+
+chmod 640 "$CLOUDLOG/application/config/config.php" \
+          "$CLOUDLOG/application/config/database.php"
+
+/usr/local/bin/curl --silent "$URL/index.php/user/login" >/dev/null 2>&1 || true
+```
+
+```sh
+chmod 700 /usr/local/sbin/cloudlog.sh
+```
+
+If git refuses because of the directory owner:
+
+```sh
+git config --global --add safe.directory /usr/local/www/cloudlog
+```
+
+`crontab -e` as root. Skip any service you have not configured. Replace the host name.
+
+```cron
+0 0 * * * /bin/sh /usr/local/sbin/cloudlog.sh
+
+# Club Log. Needs the account login, and Upload to Clublog on a station location.
+0 */6 * * * /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/clublog/upload >/dev/null 2>&1
+
+# LoTW upload, which also downloads matching QSOs. Needs a certificate on the station.
+0 * * * * /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/lotw/lotw_upload >/dev/null 2>&1
+
+# HRDLog. Needs the username and code on the station location.
+0 */6 * * * /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/hrdlog/upload >/dev/null 2>&1
+
+# QRZ logbook. Needs the API key on the station location.
+0 */6 * * * /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/qrz/upload >/dev/null 2>&1
+
+# eQSL upload and download. See the eQSL wiki page for mappings.
+9 */6 * * * /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/eqsl/sync >/dev/null 2>&1
+
+# Reference data
+@weekly  /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/lotw/load_users >/dev/null 2>&1
+@weekly  /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/update/update_clublog_scp >/dev/null 2>&1
+@monthly /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/update/update_dok >/dev/null 2>&1
+@monthly /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/update/update_sota >/dev/null 2>&1
+@monthly /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/update/update_wwff >/dev/null 2>&1
+@monthly /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/update/update_pota >/dev/null 2>&1
+
+# Plugins. Skip this when you have none that use cron.
+0 * * * * /usr/local/bin/curl --silent https://cloudlog.example.com/index.php/plugins/cron >/dev/null 2>&1
+```
+
+Run the LoTW user load once in a browser: `https://cloudlog.example.com/index.php/lotw/load_users`. You should see "LoTW User Data Saved."
+
+## When something is wrong
+
+| What you see | What to check |
+| --- | --- |
+| Wizard says the config folder is not writable | Section 4, and `php_fpm` is running as `www`. |
+| "The database tables could not be created" | The database exists, and the user connects from `localhost`. |
+| "Directory cannot be found" | Directory on the wizard is empty, and Apache's document root is `/usr/local/www/cloudlog`. |
+| Pages or cron URLs 404 | `AcceptPathInfo On` is set, `php_fpm` is running, and the `SetHandler` socket path matches `www.conf`. |
+| Country files stay empty | `allow_url_fopen` and curl are available to PHP-FPM, and `updates/` is writable. `service php_fpm restart` after editing `php.ini`. |
+| Imports die part way through | Raise `memory_limit` in `/usr/local/etc/php.ini` and restart `php_fpm`. The Debug page shows the live value. |
+
+Server setup questions belong on the [discussions board](https://github.com/magicbug/Cloudlog/discussions). Bugs in Cloudlog itself belong in [GitHub issues](https://github.com/magicbug/Cloudlog/issues).
+
+## Keeping PHP patched
+
+`pkg upgrade` pulls the next `php85` security build. Check Admin, Debug Information afterwards and confirm the version changed.
