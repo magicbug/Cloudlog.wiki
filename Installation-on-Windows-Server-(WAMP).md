@@ -1,226 +1,202 @@
-You can install Cloudlog on a **windows PC acting as a server** to use it locally (on the same computer) or externally from another device. If you are going to use it externally you need to be familiar with TCP/IP, Ports, and everything related with servers (not an easy job). But to be used locally is not complicated, just following these instructions you should do it.
+# Installing Cloudlog on Windows (WAMP)
 
-### **_First step_: Download and Install WAMP:** 
- There are lots of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/). Is basically like another windows software, download the installer and run it. In the same process Apache, MySQL and PHP are going to be installed on your computer.
+This page is for running Cloudlog on a Windows PC with [WampServer](https://www.wampserver.com/en/). That gives you Apache, MariaDB or MySQL, and PHP on the same machine, and you open the logbook in a browser on that PC.
 
-### WAMP Download:
+Use a 64-bit copy of Windows. WampServer dropped 32-bit builds, and microwave QSOs need a 64-bit system because the frequencies do not fit in a 32-bit integer.
 
-![image](https://github.com/user-attachments/assets/0f90aec6-a6b1-4170-902c-0a913bdc5182)
+Cloudlog wants PHP 8.5.12 or later. That release fixes the PHP2Shell issues (CVE-2026-109618 and CVE-2026-109619). A full WampServer install often ships an older PHP. Add the current 8.5 addon and switch to it before you install Cloudlog.
 
-![image](https://github.com/user-attachments/assets/39398656-b9ef-41f8-b68b-502c4aa07d34)
+If you would prefer someone else to run the server, [magicbug](https://magicbug.co.uk) offer hosted Cloudlog. Putting a WampServer PC on the public internet means opening a port on your router and looking after every update yourself.
 
-![image](https://github.com/user-attachments/assets/54c18939-9acf-4eba-8482-78fca05a284c)
+## What you need
 
-![image](https://github.com/user-attachments/assets/1fe191f6-8238-4b06-81be-6c03ef406c5d)
+* Windows 10 or 11, 64-bit, on an NTFS drive.
+* [WampServer 3.4](https://www.wampserver.com/en/) or newer, 64-bit. Install it as administrator.
+* The WampServer PHP addon for 8.5.12 or later, from the [PHP addons page](https://www.wampserver.com/en/php-addons/). The same files are listed on [SourceForge](https://sourceforge.net/projects/wampserver/files/WampServer%203/WampServer%203.0.0/Addons/Php/). Use the 64-bit addon, `wampserver3_x64_addon_php8.5.12.exe` or a newer 8.5 build.
+* [Git for Windows](https://git-scm.com/download/win).
 
-### WAMP Installation:
+The examples below use `C:\wamp64`. That is the default folder. If you installed WampServer somewhere else, use that path instead.
 
-![image](https://github.com/user-attachments/assets/ec9ae31b-6699-458d-9d73-975b121540ef)
+## 1. Install WampServer and switch to PHP 8.5
 
-![image](https://github.com/user-attachments/assets/5e413356-46d4-4c5f-99f3-4c8ad5a9ff42)
+Run the WampServer installer, then the PHP 8.5 addon. Both want an administrator prompt.
 
-![image](https://github.com/user-attachments/assets/23b54ed9-64b4-4e3a-8585-38f9b443c479)
+Start WampServer from the desktop shortcut. The tray icon turns green when Apache and the database are both running. Orange or red means one of them failed to start. Port 80 is the usual cause, because IIS or another web server already has it. WampServer's tools menu can show which program is holding the port.
 
-![image](https://github.com/user-attachments/assets/c521c00b-6520-4bcd-a63c-7cbb0e39489e)
+Left click the tray icon, then PHP, then Version, and choose the 8.5.12 (or later) entry.
 
-![image](https://github.com/user-attachments/assets/eea84888-2c9c-415f-8789-66b249fd5915)
+Left click the tray icon, then PHP, then PHP extensions, and make sure these are ticked:
 
-![image](https://github.com/user-attachments/assets/39e055cc-c613-4ebf-8939-94687644fdd4)
+* php_curl
+* php_gd
+* php_mbstring
+* php_mysqli
+* php_openssl
+* php_xml
+* php_zip
 
-![image](https://github.com/user-attachments/assets/dd0ca0ed-5ab3-4899-96f5-12b08f2b8d98)
+Left click the tray icon, then PHP, then php.ini. That opens the file Apache is using. Set:
 
-![image](https://github.com/user-attachments/assets/28f64be6-bb18-4d45-8b52-70376bde58b2)
+```ini
+date.timezone = Europe/London
+memory_limit = 256M
+upload_max_filesize = 32M
+post_max_size = 40M
+max_execution_time = 300
+allow_url_fopen = On
+```
 
+Use your own timezone. The list is on [php.net](https://www.php.net/manual/en/timezones.php). `post_max_size` needs to be larger than `upload_max_filesize`, or PHP refuses the upload.
 
-After WAMP installation, you are going to have a "WAMP64" folder in your server hard-drive and inside this one another folder called "WWW" 
+Save the file, then left click the tray icon and choose Restart All Services.
 
-![image](https://github.com/user-attachments/assets/cf641ba5-4185-4e2c-a3fc-535368cb1d88)
+There is a second php.ini for the command line. The tray menu item is the one the website uses. After Cloudlog is installed, Admin, Debug Information shows the version and limits the site is actually running. It should say 8.5.12 or later.
 
+When a newer 8.5 addon comes out, install it the same way and select it in the PHP version menu. That is how you pick up the next security fix.
 
+## 2. Download Cloudlog
 
-***
+Install Git for Windows, then open Git Bash. The folder name at the end of the clone command keeps the web address in lower case.
 
+```bash
+cd /c/wamp64/www
+git clone https://github.com/magicbug/Cloudlog.git cloudlog
+```
 
-### **_Second step_: Download and install Git** from [http://git-scm.com/download/win](hhttps://iplogger.org/2ABLF7) as a normal windows software.
+The files land in `C:\wamp64\www\cloudlog`. That checks out the `master` branch, which is the branch to run.
 
-![image](https://github.com/user-attachments/assets/7fe5e155-2cd5-4cc1-8e89-812e45ec95ea)
+## 3. Folders PHP must be able to write
 
-![image](https://github.com/user-attachments/assets/0ff45be8-e96e-494d-be57-4e3df83ee333)
+WampServer runs Apache as the local system account, which can usually write inside `C:\wamp64\www`. If the install wizard later says `application\config` is not writable, give the Users group permission to modify these folders:
 
-![image](https://github.com/user-attachments/assets/ec25f093-64eb-4a79-ae02-5b30e980d5f3)
+* `application\config`
+* `application\logs`
+* `application\cache`
+* `application\plugins`
+* `backup`
+* `updates`
+* `uploads`
+* `images\eqsl_card_images`
+* `assets\qslcard`
+* `assets\json`
+* `assets\sstvimages`
 
-Running the installer:
+In File Explorer, right click the folder, Properties, Security, Edit, and allow Modify for Users. Apply it to the folder and the files inside.
 
-![image](https://github.com/user-attachments/assets/7ab769dd-8ce0-4fee-9acd-85658495b58b)
+`application\config` will hold the database password once the wizard has run. The site only needs to write there during install.
 
-![image](https://github.com/user-attachments/assets/c359d587-7bd6-4a4c-95ea-9ea8d3fcd452)
+## 4. Create the database
 
-Continue the installation clicking "Next" on every window until the end:
+Left click the WampServer icon, then open localhost in the browser, and open phpMyAdmin. The database root account on a new WampServer has an empty password. Log in as `root` with no password, then set a root password from the User accounts tab before you do anything else. An empty root password is how a home PC gets emptied out if it is ever reachable from the network.
 
-![image](https://github.com/user-attachments/assets/8c523d8f-dc22-4c87-aff8-5e234a9cf922)
+Create a database:
 
+* Name: `cloudlog` (letters, numbers, and underscore)
+* Collation: `utf8mb4_unicode_ci`
 
+Create a database user that can only see that database. On the User accounts tab, Add user account:
 
-***
+* User name: `cloudlog`
+* Host name: `localhost`
+* Password: a long one you have saved somewhere
+* Grant all privileges on database `cloudlog`
 
+That user is only for Cloudlog to talk to MariaDB or MySQL. It is not the login you type into the Cloudlog website. The website's first login, `m0abc` / `demo`, is created by the install wizard inside the application. Do not create a database account called `m0abc`.
 
-### _**Third step**_: Using Git CMD (command line similar to MS-DOS) to download Cloudlog code: 
+## 5. Run the install wizard
 
-With a Right-clic over the empty space inside www folder, select "Open Git Bash here":
+Open `http://localhost/cloudlog/install`.
 
-![image](https://github.com/user-attachments/assets/a17a38f2-04d3-4c14-a289-edf51762272b)
+* **Directory:** `/cloudlog`. The form fills this in from the address. Cloudlog is a folder under WampServer's web root, so this must stay `/cloudlog`.
+* **Website URL:** `http://localhost/cloudlog`
+* **Default gridsquare:** your locator, for example `IO91JS`. Distance and bearing are worked out from this.
+* **Hostname:** `localhost`
+* **Username, password, database name:** the database user from the previous step.
 
-Type: **git clone https://github.com/magicbug/Cloudlog.git** and hit Enter:
+The wizard writes the config files, loads the database, tries to pull the country file, and then deletes the `install` folder. If that folder is still there afterwards, delete `C:\wamp64\www\cloudlog\install`.
 
-![image](https://github.com/user-attachments/assets/8c9e06b5-f2d7-41c2-9e81-6b37e94a4793)
+If the wizard says the config folder is not writable, go back to section 3. The wizard mentions `chmod 777`. That is a Linux example. On Windows, Modify for the Users group is the equivalent, and you can tighten it again after the config files exist.
 
-![image](https://github.com/user-attachments/assets/56c4b165-8354-4b48-8364-1c7fb0f5703c)
+### Hiding index.php in the URL
 
-Once it's done, you can close the Git Bash window. 
+This is optional. Cloudlog works with `index.php` in the address.
 
-If everything is ok, you should have a folder named Cloudlog with this route _**C:\wamp64\www\cloudlog**_. Inside this folder you should have the cloudlog files and folders cloned from github.
+WampServer needs `AllowOverride All` for `C:\wamp64\www`. Left click the tray icon, Apache, httpd.conf, and check the Directory block for the www folder. Then copy `C:\wamp64\www\cloudlog\.htaccess.sample` to `C:\wamp64\www\cloudlog\.htaccess`.
 
-![image](https://github.com/user-attachments/assets/bdbb5fa5-b4a7-463c-ada0-9b99ecce790b)
+In `C:\wamp64\www\cloudlog\application\config\config.php` set:
 
-![image](https://github.com/user-attachments/assets/dfc55c72-abad-4771-8f45-e9866d90d346)
+```php
+$config['index_page'] = '';
+```
 
+The sample rewrite file assumes Cloudlog is the whole site. Installed under `/cloudlog`, the rule has to be relative to that folder. If the links break after you do this, put `index.php` back and rename `.htaccess` out of the way. The logbook works either way.
 
+## 6. First login
 
-***
+Open `http://localhost/cloudlog` and log in with:
 
+* Username: `m0abc`
+* Password: `demo`
 
-### _**Forth step**_: Create Database and User using MySQL: 
+Then, before you do anything else:
 
-Is also necessary to create an empty database in MySQL (installed with WAMP). Cloudlog will use this database to save all the data displayed in the application. 
+1. Admin menu, User Accounts: create yourself as an Administrator, log in as that user, and delete `m0abc`.
+2. Admin menu, Update Country Files. The dashboard shows a warning when the country list is empty.
+3. Callsign menu (top right), Station Locations: create a station location and set it active.
+4. Callsign menu, Station Logbooks: create a logbook and attach the station location.
+5. Admin menu, Debug Information: confirm PHP is 8.5.12 or later, curl, mysqli, mbstring, xml, zip, gd, and openssl are installed, and `backup`, `updates`, and `uploads` show as writable.
 
-First, run wampserver clicking on the Wampserver64 icon visible on your desktop:
+You can import an existing log from ADIF import/export once a station location and a logbook exist.
 
-![image](https://github.com/user-attachments/assets/ecd9c0ec-e260-43a0-8405-b287a18062ff)
+### Callbook lookup
 
-and you will see this message:
+Callsign menu, Account, third party logins. Cloudlog can look up calls on QRZ or HamQTH.
 
-![image](https://github.com/user-attachments/assets/0ff7c7ea-7c8d-4d03-a077-2832a0463f1a)
+That login is for lookups. Uploading QSOs somewhere else uses the station location:
 
-When that message dissapears, wampserver is already started and running. Using the WAMP menu, you can access to phpMyAdmin and create that database. Clicking with left button on WAMP green icon:
+* QRZ logbook: the QRZ.com Logbook API Key on the station location. QRZ require a subscription for this.
+* Club Log: your Club Log email and password on the account, and Upload to Clublog set to Yes on at least one station location. Club Log wants the email address.
+* HRDLog: the HRDLog username and code on the station location.
+* eQSL: use eQSL, Mappings, one mapping per station location. The eQSL page on this wiki covers that setup.
+* LoTW: upload the certificate on the LoTW page.
 
-![image](https://github.com/user-attachments/assets/7542404f-81c4-4e8e-8213-447463c2d797)
+## 7. Updates and scheduled jobs
 
-Go to "Your VirtualHosts" and clic on "localhost":
+To update the files, open Git Bash:
 
-![image](https://github.com/user-attachments/assets/aa5c4bc4-434e-400e-871a-3845a2950807)
+```bash
+cd /c/wamp64/www/cloudlog
+git pull
+```
 
-Web browser will be open automatically showing the wampserver page. In this page, clic on "PhpMyAdmin 5.2.1":
+Open `http://localhost/cloudlog` once afterwards. Database migrations run when a page loads.
 
-![image](https://github.com/user-attachments/assets/b6646acf-0639-448a-8a7e-a79057e48289)
+Windows has no cron. Task Scheduler can hit the same addresses the Linux page lists. Create a task that runs whether or not you are logged on, with the action:
 
-![image](https://github.com/user-attachments/assets/84605d2b-6d1a-4fb0-87da-7e2c8c2d70cb)
+* Program: `curl.exe`
+* Arguments: `--silent http://localhost/cloudlog/index.php/lotw/load_users`
 
-You should login with user "root" and nothing as password. **Just clic on "Start Session"** and you will be inside MySQL where you have to create an empty database. Clicking on "DataBases", you have to enter a name for your database (your callsign for example):
+`curl.exe` is included with Windows. Repeat for the jobs you use. The full list, and what each one needs, is on the Linux installation page. On this PC the address prefix is `http://localhost/cloudlog/index.php`.
 
-![image](https://github.com/user-attachments/assets/7fe3131b-c964-4482-a6e4-a4bf5e7f6cfe)
+Run the LoTW user load once in a browser so you can see the result: `http://localhost/cloudlog/index.php/lotw/load_users`. You should see "LoTW User Data Saved."
 
-![image](https://github.com/user-attachments/assets/94524130-30a6-48b8-9255-c09ede1ac1c3)
+Skip any job for a service you have not configured.
 
-![image](https://github.com/user-attachments/assets/754a7ac9-d23f-4c47-9713-37749eb5046d)
+## Using it from other devices
 
-You will see your new empty database created:
+On the same house network, other PCs can use `http://` plus this PC's local address, plus `/cloudlog`, once Windows Firewall allows Apache on private networks. WampServer can put that online for you from its menu.
 
-![image](https://github.com/user-attachments/assets/580c9ec4-30cd-4f0a-8414-b4042c6e96a4)
+Opening the logbook to the internet is a different job. The router has to forward a port, the PC needs a fixed address or a hostname, and the database root password cannot be empty. The Linux installation page is the better guide if that is the plan, on a machine that is there to be a server. For a home PC, the hosted service is the simpler option.
 
-It's also necessary to create the cloudlog default user. Clic on "Privileges":
+## When something is wrong
 
-![image](https://github.com/user-attachments/assets/cbd8f41b-a903-4da6-b1c9-653aaba0fd9f)
+| What you see | What to check |
+| --- | --- |
+| Tray icon stays orange or red | Another program has port 80. WampServer's tools menu names it. |
+| Wizard says the config folder is not writable | Section 3. Restart All Services after changing permissions. |
+| "The database tables could not be created" | The database exists, and the user and password match what you typed. Hostname is `localhost`. |
+| "Directory cannot be found" | Directory on the wizard is `/cloudlog`. |
+| Debug page shows an old PHP | Tray menu, PHP, Version. Restart All Services. |
+| Country files stay empty | `allow_url_fopen` and php_curl are on, and `updates` can be written. |
 
-Add user account:
-
-![image](https://github.com/user-attachments/assets/c4c97466-b34a-4c39-8749-6a25fc2d3475)
-
-The default user for Cloudlog is User: m0abc and password: demo (password has to be entered two times in "Password" and "Re-type") and clic on "Check all"
-
-![image](https://github.com/user-attachments/assets/9b344336-99d9-4ba3-8831-34498e86ae18)
-
-Scroll down up to "Go" button and clic on it:
-
-![image](https://github.com/user-attachments/assets/3cbdce4c-ef4f-40e9-b219-4802c3511a89)
-
-After that, you can close phpMyAdmin.
-
-***
-
-
-### _**Fifth step**_: Cloudlog Install:
-
-Now, open a new page on your web browser and type "**localhost/cloudlog/install**" and you will see the Cloudlog Install page:
-
-![image](https://github.com/user-attachments/assets/3a868f26-6d8b-4d71-9654-9c4478093308)
-
-You just have to enter the DataBase name previously created in MySQL (in my case "ea5wa") and clic on "Install" button:
-
-![image](https://github.com/user-attachments/assets/ef857269-ed00-403c-aeb4-713a1890a51b)
-
-At the end you are going to have this message, but don't worry...
-
-![image](https://github.com/user-attachments/assets/8f6770a7-c24f-4e34-a7b9-72ab3945d6fd)
-
-Hit on F5 key on your keyboard (to reload the page) and you will see your Login to Cloudlog page. **First time you have to enter with the user "m0abc" and password "demo"**. Clic on "Login ->" button
-
-![image](https://github.com/user-attachments/assets/34e4134d-f813-4eda-8136-c98640eb9830)
-
-And now, you are inside Cloudlog
-
-![image](https://github.com/user-attachments/assets/2798ec5c-6f30-4a32-b975-ffb19db003e8)
-
-Next step is to **modify the Administrator user** changing the data from m0abc to yours. Clic on "**m0abc**" and then "**Account**" you are going to see the "**General Information**" tab. Here you should enter your personal data and save the changes using the lower button "**Save Account**".
-
-And then you can Logout and Login again with your callsign and password
-
-![image](https://github.com/user-attachments/assets/5e7053f3-318a-4357-8316-20d54b951405)
-
-After the first login with your credentials you can start using Cloudlog, but first:
-
-* Update Country Files
-* Create a Logbook
-* Create a Station Location (or several... it depends on your activities) and set it as "Active"
-
-![image](https://github.com/user-attachments/assets/285903d9-f2dc-463a-9bde-4a21d6c146ec)
-
-![image](https://github.com/user-attachments/assets/17adf250-f57f-4794-a4f2-c083deb8b81c)
-
-![image](https://github.com/user-attachments/assets/58739b8a-bcbf-477f-8e02-e81936bd0d81)
-
-![image](https://github.com/user-attachments/assets/53c5f4b5-a416-4a46-8c9d-070d3df978cb)
-
-![image](https://github.com/user-attachments/assets/a2166127-7896-4933-986b-7ade1af57a27)
-
-![image](https://github.com/user-attachments/assets/aadb3503-4b67-4fef-926f-6e69b291035c)
-
-![image](https://github.com/user-attachments/assets/ccdc04bb-8001-4b45-8bed-8ea4774841ba)
-
-
-When you had finished this steps, with one Station Logbook and at least one Station Location, you can import your qso's using "ADIF import/export".
-
-
-
-
-
-Everytime you want to get access into your logbook you just have to type "**localhost/cloudlog**" in your web browser:
-
-![image](https://github.com/user-attachments/assets/1bc0f75c-1f88-4b2c-9981-3db898ad35f2)
-
-
-
-***
-
-If you want to access to your cloudlog from everywhere, **out from your local network, you need to open port 80 on your router and a fix IP or a Hostname**. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a hostname provider service like no-ip (free) or dyndns (license).  
-
-Also you need to configure your Apache server to allow access from everywhere... Is not a job for newbies.
-
-If you need this functionality I suggest you to pay 4 pounds/month using the "[Subscription Button](https://www.magicbug.co.uk/cloudlog/#subscription)" on the cloudlog webpage 
-
-https://www.magicbug.co.uk/cloudlog/ 
-
-
-
-
-
-***
+Server setup questions belong on the [discussions board](https://github.com/magicbug/Cloudlog/discussions). Bugs in Cloudlog itself belong in [GitHub issues](https://github.com/magicbug/Cloudlog/issues).
